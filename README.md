@@ -1,4 +1,4 @@
-# Indus Computational Lab — Path A Open-Science Release (v1.0)
+# Indus Computational Lab — Open-Science Release (v1.0)
 
 **Title:** *Compositional Formula Grammar of the Indus Script: Cross-Script Benchmarking Against Proto-Elamite, Ur III, and Linear B*  
 **Author:** Indus Computational Lab (Independent Research — pseudonymous)  
