@@ -788,7 +788,7 @@ def render_cycle2_append_md(c2_rep: dict[str, Any]) -> str:
         "",
         f"- **Generated (UTC):** `{m['timestamp_utc']}` | **Seed:** `{m['seed']}` | **Permutations:** `n = {m['n_perm']}` | **BH-FDR:** `q_BH <= {m['q_fdr']}`",
         "",
-        "### Autonomous Rationale & Pre-Registered Hypotheses (`H2a` & `H2b`)",
+        "### Autonomous Rationale & Sequential Hypotheses (`H2a` & `H2b`)",
         "Cycle 1 revealed that `R_core` across `ICIT:741`, `002`, and `001` shares high overlap (`J = 0.24–0.38`) and identical right-side structural enrichment (`Fish`, `NonFish-13`, `TAB:C`, `stroke_all`, `YV_all_modified`), whereas `L_imm` separates sharply (`060/390` before `741` vs `861/817/820` before `002` vs `820/740` before `001`). Accordingly, Neon formulates:",
         "- **`H2a` (Asymmetric Header × Core Architecture):** Left contexts (`L_block`, `L_imm`) carry significantly higher mutual information, out-of-fold 5-fold CV classification accuracy, and pairwise `JSD` across `{741, 002, 001}` than Right cores (`R_core`, `R_imm`).",
         "- **`H2b` (`[Stem + 741]` vs. `[Stem + 740]` Chained-Clause Linker):** Because `ICIT:741` (`M77:343`) is `ICIT:740` (`M77:342`) + `Mod 905`, medial `741` converts a seal-final clause (`Stem + 740`) into a non-final clause linker (`[Stem + 741] + [Core + Closer]`), predicting higher `L_imm` proximity and verbatim `L_block` reuse with `740`-final stems than `002`/`001` controls.",

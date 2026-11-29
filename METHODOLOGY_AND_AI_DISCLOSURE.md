@@ -8,13 +8,13 @@ To prevent confirmation bias, silent parser bugs, and post-hoc p-hacking in AI-a
 | :--- | :--- | :--- |
 | **Computational Lead** | `Neon` | Hypothesis formulation grounded in primary archaeological PDFs, statistical experiment design, direct visual inspection of rendered glyph contact sheets (`Sheets 01–12`), and qualitative synthesis separating `[Primary Evidence]`, `[Structural Inference]`, and `[Testable Hypothesis]`. |
 | **Execution Workers** | `Hydrogen` | Deterministic corpus parsing, schema validation, plate rendering, fixed-seed `n = 2,000` Monte Carlo permutation execution, and automated table/release packaging. |
-| **Independent Referee** | `Carbon` | **Fresh-context adversarial peer reviewer** with zero shared conversation state from experiment construction. Re-reads raw CSVs/ATF dumps/plates, executes independent verification scripts, audits null-model exchangeability, and issues `CONDITIONAL PASS` / `FAIL` / `PASS` gates. No phase result was accepted into synthesis until all Carbon mandatory fixes were patched, re-run, and verified (`0` `NaN`/`Inf`). |
+| **Independent Referee** | `Carbon` | **Fresh-context automated adversarial AI auditor (internal QA, not external human peer review)** with zero shared conversation state from experiment construction. Re-reads raw CSVs/ATF dumps/plates, executes independent verification scripts, audits null-model exchangeability, and issues `CONDITIONAL PASS` / `FAIL` / `PASS` gates. No phase result was accepted into synthesis until all Carbon mandatory fixes were patched, re-run, and verified (`0` `NaN`/`Inf`). |
 
 ---
 
 ## 2. Complete Ledger of Defects Caught and Fixed by `Carbon` Across Phases 5–10
 
-Rather than hiding pre-fix errors, we publish every material defect exposed by fresh-context Carbon peer review:
+Rather than hiding pre-fix errors, we publish every material defect exposed by fresh-context Carbon internal QA audits:
 
 | Phase & Audit | Defect Exposed by Carbon | Impact on Pre-Fix Claim | Permanent Fix Applied |
 | :--- | :--- | :--- | :--- |

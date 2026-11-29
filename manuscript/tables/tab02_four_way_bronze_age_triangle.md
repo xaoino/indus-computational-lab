@@ -1,4 +1,4 @@
-**Table 2. 4-Way Bronze Age typological benchmark across Indus, Proto-Elamite, Ur III, Linear B, and Null 3 (Exp 14, 18, 19, 24A).**
+**Table 2. 4-Way Bronze Age typological benchmark across Indus, Proto-Elamite, Ur III, Linear B, Raw_M77 (~417-sign) sensitivity, and Null 3 (Exp 14, 18, 19, 24A).**
 
 | Corpus | n (L=3..8) / V | >=3-gram Collapse | ExactCellPerm Full / Coll (q_BH) | I_bnd vs Null3 (q_BH) | MA rho_seq (q_BH) | L=6 final_cliff | Affix_Conc_Asym (q_BH) | Branch_H_Asym (q_BH) | Delta_bridge (q_BH) |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -11,6 +11,8 @@
 | UR3S_UrIII_Signs | 969 / 408 | 75.6% | +0.0782 (0.0009) / -0.0075 (1.0000) | 2.832 vs 2.755 (0.0815) | +0.155 (0.4475) | -0.119 | -0.359 (0.0008) | -0.116 (0.0008) | -0.066 (0.0405) |
 | UR3W_UrIII_Words | 2769 / 1935 | 43.3% | +0.0459 (0.0009) / -0.0198 (1.0000) | 6.302 vs 6.054 (0.0009) | +0.398 (0.0012) | - | +0.038 (0.0008) | +0.360 (0.0008) | -0.003 (0.5902) |
 | LB_SYLL_LinearB | 307 / 75 | 34.2% | +0.0284 (0.0009) / -0.0039 (1.0000) | 2.629 vs 2.384 (0.0036) | +0.359 (0.0011) | +0.117 | +0.194 (0.0008) | -0.176 (0.0008) | +0.223 (0.0488) |
+| Raw_M77_SingleFace | 873 / 302 (L=4..8) | - | - | - | - | - | +0.276 (0.0007) | +0.376 (0.0007) | +0.235 (0.0090) |
+| M77_Proj_SEAL_S | 525 / 209 (L=4..8) | - | - | - | - | - | +0.284 (0.0007) | +0.380 (0.0007) | +0.082 (0.4873) |
 | Null3_SEAL_S (200x) | L=4..8 synth | - | - | - | - | +0.287 | +0.344 ± 0.021 | +0.366 ± 0.020 | +0.363 ± 0.051 |
 
-*ExactCellPerm Full/Coll and I_bnd vs Null 3 run on L=3..8 (n_perm=2,000); 3-axis polarity (Affix_Conc_Asym, Branch_H_Asym, Delta_bridge) runs on L=4..8.*
+*ExactCellPerm Full/Coll and I_bnd vs Null 3 run on L=3..8 (n_perm=2,000); 3-axis polarity (Affix_Conc_Asym, Branch_H_Asym, Delta_bridge) runs on L=4..8. Raw_M77_SingleFace pools single-face .0 records (SEAL:S+SEAL:R; native M77 CSV lacks object_type); M77_Proj_SEAL_S isolates SEAL:S via canonical ICIT->M77 projection (75.9% seq retention; named M77:343/099/097 Delta_bridge=+0.385, p=0.0005, while blind Top-3 includes M77:086 at mf=26).*

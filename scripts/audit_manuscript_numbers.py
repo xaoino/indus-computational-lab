@@ -14,6 +14,8 @@ BIB_FILE = ROOT / "manuscript" / "references.bib"
 TABLES_DIR = ROOT / "manuscript" / "tables"
 EXEC_BRIEF = ROOT / "EXECUTIVE_BRIEF.md"
 ROADMAP = ROOT / "FUTURE_ROADMAP.md"
+README_MD = ROOT / "README.md"
+REVIEWER_GUIDE = ROOT / "REVIEWER_GUIDE.md"
 
 
 def load_json(name: str) -> dict:
@@ -37,6 +39,7 @@ def check_live_numbers() -> list[str]:
     e22 = load_json("exp22_contact_orphans_and_biscript_audit.json")
     e23 = load_json("exp23_late_harappan_megalithic_anti_pareidolia.json")
     e24 = load_json("exp24_typological_constraint_falsifier.json")
+    e24m = load_json("exp24a_m77_sensitivity.json")
 
     # Authoritative live JSON assertions
     reg_map = {r["register"]: r for r in e13["inventories"]["Raw_ICIT"]["summary_table"]}
@@ -64,17 +67,29 @@ def check_live_numbers() -> list[str]:
     assert round(p24a["affix_polarity"]["Branch_H_Asym"], 3) == 0.407
     assert round(p24a["bridge_directionality_blind_top3"]["Delta_bridge"], 3) == 0.376
 
+    assert e24m["n_perm"] == 2000
+    m77_sf = e24m["corpora"]["Raw_M77_SingleFace"]
+    m77_proj = e24m["corpora"]["M77_Projected_SEAL_S_Canonical"]
+    assert m77_sf["affix_polarity"]["n_seqs"] == 873
+    assert round(m77_sf["affix_polarity"]["Affix_Conc_Asym"], 3) == 0.276
+    assert round(m77_sf["affix_polarity"]["Branch_H_Asym"], 3) == 0.376
+    assert round(m77_sf["bridge_directionality_blind_top3"]["Delta_bridge"], 3) == 0.235
+    assert m77_proj["affix_polarity"]["n_seqs"] == 525
+    assert round(m77_proj["affix_polarity"]["Affix_Conc_Asym"], 3) == 0.284
+    assert round(m77_proj["affix_polarity"]["Branch_H_Asym"], 3) == 0.380
+    assert round(m77_proj["bridge_directionality_blind_top3"]["Delta_bridge"], 3) == 0.082
+
     p24b_090 = [x for x in e24["exp24B_medial_740_anatomy"]["Raw_ICIT"]["perm_tests"] if x["control_type"] == "position_L_i_matched" and x["metric"] == "P_090"][0]
     assert round(p24b_090["obs"], 3) == 0.464
 
     # Check required tokens in generated tables
     tab_checks = {
         "tab01_corpus_and_registers.md": ["1132", "247", "146", "31", "1385", "389"],
-        "tab02_four_way_bronze_age_triangle.md": ["+0.324", "+0.407", "+0.376", "38.1%", "11.6%", "75.6%"],
+        "tab02_four_way_bronze_age_triangle.md": ["+0.324", "+0.407", "+0.376", "+0.276", "+0.235", "+0.284", "+0.082", "38.1%", "11.6%", "75.6%"],
         "tab03_compositional_bridge_grammar.md": ["0.771", "0.388", "46.4%", "0.0935"],
         "tab04_external_gulf_and_orphans.md": ["9.20", "5.43", "8.75", "50.0%"],
         "tab05_falsified_hypotheses_and_confounds.md": ["0.822", "0.963", "0.024", "0.0090"],
-        "tab06_six_family_constraint_matrix.md": ["Proto-Dravidian", "Para-Munda", "Non-Linguistic"],
+        "tab06_six_family_constraint_matrix.md": ["Proto-Dravidian", "Para-Munda", "Non-Linguistic", "DIRECT SPOKEN-MORPHOLOGY"],
     }
     for tname, needles in tab_checks.items():
         tp = TABLES_DIR / tname
@@ -119,13 +134,21 @@ def check_live_numbers() -> list[str]:
         (r"Gadd No\. 7[^.\n]{0,30}without Indus script", "stale Phase 9 Gadd No. 7 misdescription"),
         (r"Bridge\s*\\?[x×]\s*Motif[^.\n]{0,30}0\.0962", "stale Phase 9 Bridge x Motif q=0.0962"),
     ]
-    for path in (MANUSCRIPT_MD, MANUSCRIPT_TEX, EXEC_BRIEF, ROADMAP, *sorted(TABLES_DIR.glob("tab*.*"))):
+    for path in (MANUSCRIPT_MD, MANUSCRIPT_TEX, EXEC_BRIEF, ROADMAP, README_MD, REVIEWER_GUIDE, *sorted(TABLES_DIR.glob("tab*.*"))):
         if not path.exists():
             continue
         txt = path.read_text(encoding="utf-8")
         for pat, desc in stale_patterns:
             if re.search(pat, txt, flags=re.I):
                 errors.append(f"Stale pre-fix text in {path.name}: {desc}")
+        if re.search(r"pre-?registered", txt, flags=re.I):
+            errors.append(f"Forbidden 'pre-registered' phrasing in {path.name}")
+
+    if REVIEWER_GUIDE.exists():
+        rg_txt = REVIEWER_GUIDE.read_text(encoding="utf-8")
+        for tok in ("+0.276", "+0.376", "+0.235", "+0.284", "+0.380", "+0.082", "0.4873", "+0.385"):
+            if tok not in rg_txt:
+                errors.append(f"REVIEWER_GUIDE.md missing Raw_M77 sensitivity anchor '{tok}'")
 
     # Quick sanity check on e10, e14, e17, e18, e19, e22, e23 so unused imports aren't flagged
     assert e10["metadata"]["n_perm"] == 2000

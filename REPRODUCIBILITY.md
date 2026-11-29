@@ -6,7 +6,7 @@ This repository supports three deterministic verification tiers via [`reproduce.
 
 - **Python:** `3.11+` (developed and verified on Python `3.14`)
 - **Dependencies:** Pinned in [`requirements.txt`](requirements.txt) (`numpy==2.5.5`, `scipy==1.18.1`, `pandas==3.1.1`, `matplotlib==3.11.2`, `Pillow==13.0.0`, `pytest==9.2.0`).
-- **LaTeX Note:** Local release packaging was verified using the programmatic LaTeX/BibTeX structural linter inside [`scripts/audit_manuscript_numbers.py`](scripts/audit_manuscript_numbers.py) because no local TeX compiler (`pdflatex`/`xelatex`) was installed in the build environment. Any standard TeX Live / MiKTeX installation with `natbib`, `booktabs`, and `graphicx` can compile [`manuscript/manuscript.tex`](manuscript/manuscript.tex) directly from `manuscript/`.
+- **LaTeX Note:** [`manuscript/manuscript.tex`](manuscript/manuscript.tex) compiles cleanly with `Tectonic` (`0` errors, `0` `Overfull \hbox` warnings) as well as any standard TeX Live / MiKTeX installation with `natbib`, `booktabs`, and `graphicx`; [`scripts/audit_manuscript_numbers.py`](scripts/audit_manuscript_numbers.py) additionally enforces structural LaTeX/BibTeX linting inside `--smoke`.
 
 ```bash
 pip install -r requirements.txt
@@ -14,14 +14,14 @@ pip install -r requirements.txt
 
 ---
 
-## Tier 1: Fast Smoke & Integrity Verification (`< 30s`, Zero Upstream Downloads Required)
+## Tier 1: Fast Smoke & Integrity Verification (`< 10s`, Committed Outputs Only — Zero Upstream Downloads Required)
 
 ```bash
 python reproduce.py --smoke
 ```
 
-Executes four automated gates:
-1. **Strict JSON Integrity Scan:** Parses all `45` JSON files in `data/`, `results/json/`, and `results/master_experiment_registry.json` with constant rejection (`NaN`/`Infinity`), confirming `0` invalid floats.
+Executes four automated gates on the **committed** release artifacts (without recomputing the Monte Carlo experiments from raw corpora; use `--full` for end-to-end recomputation):
+1. **Strict JSON Integrity Scan:** Parses all `46` JSON files in `data/`, `results/json/`, and `results/master_experiment_registry.json` with constant rejection (`NaN`/`Infinity`), confirming `0` invalid floats.
 2. **Schema & Prefix Isolation Check:** Runs `python scripts/validate_parsed_data.py --check-only` confirming `0` unprefixed sign tokens and strict `GEMINI.md` Rule 2 quarantine.
 3. **Manuscript, Table & LaTeX/BibTeX Audit:** Runs `python scripts/audit_manuscript_numbers.py` verifying authoritative post-Carbon anchors, forbidden stale-number guards, balanced LaTeX braces/environments, clean underscore escaping, `100%` figure/table target resolution, and `100%` 1:1 BibTeX key resolution.
 4. **Pytest Suite:** Runs `pytest -q tests/test_release_integrity.py`, asserting `0` absolute paths, `0` bundled PDFs, `0` files `> 25 MB`, `100%` relative Markdown links, and `py_compile` across every `.py` file.

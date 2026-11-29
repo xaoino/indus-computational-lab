@@ -3,7 +3,7 @@
 Experiment 21: Bounded 3-Cycle Autonomous Structural Explorer (Phase 9 Track 3)
 Decoding the Disjoint Left/Right Vocabularies of Medial Bridges `ICIT:741`, `002`, `001`.
 
-Cycle 1 (Pre-Registered Baseline Partition Test):
+Cycle 1 (Sequential Hypothesis-Driven Baseline Partition Test):
   Tests Left-of-Bridge (`L_block = seq[:i]`) vs. Right-of-Bridge (`R_block = seq[i+1:]`)
   AND Left-of-Bridge vs. Right-Core (`R_core = seq[i+1:-1]`, stripping terminal closer)
   across Raw_ICIT and HYB (n_perm = 2,000, BH-FDR q_BH <= 0.01, TOL = 1e-12) on:
@@ -428,9 +428,9 @@ def render_cycle1_log(rep: dict[str, Any]) -> str:
         "",
         f"- **Generated (UTC):** `{m['timestamp_utc']}` | **Seed:** `{m['seed']}` | **Permutations:** `n = {m['n_perm']}` | **BH-FDR:** `q_BH <= {m['q_fdr']}`",
         "",
-        "## Cycle 1: Pre-Registered Baseline Partition Test (`L_block` vs. `R_block` & `R_core`)",
+        "## Cycle 1: Sequential Hypothesis-Driven Baseline Partition Test (`L_block` vs. `R_block` & `R_core`)",
         "",
-        "### Pre-Registered Hypothesis (`H1`)",
+        "### Sequential Hypothesis (`H1`)",
         "Across globally deduplicated `SEAL:S` (`L >= 4`, `Raw_ICIT` and `HYB`), the nearly disjoint Left-of-Bridge (`seq[:i]`) and Right-of-Bridge (`seq[i+1:]`, plus `R_core = seq[i+1:-1]` excluding the final closer) vocabularies around `ICIT:741`, `ICIT:002`, and `ICIT:001` partition along functional/morphological classes (`BNGL` `L=1` bare cores, `Fish` vs `NonFish-13`, Yadav & Vahia Table-6 compounds vs `Mod-905`/modified/unmodified, stroke numerals, cross-register enrichment, block length, internal PMI, and terminal closer attachment).",
         "",
     ]

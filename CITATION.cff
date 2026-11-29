@@ -5,8 +5,8 @@ type: software
 authors:
   - name: "Indus Computational Lab"
     affiliation: "Independent Research"
-version: "1.0.0"
-date-released: "2026-11-28"
+version: "1.0.1"
+date-released: "2026-11-29"
 doi: "10.5281/zenodo.24650854"
 license: MIT
 repository-code: "https://github.com/xaoino/indus-computational-lab"

@@ -496,7 +496,7 @@ def render_cycle3_append_md(c3_rep: dict[str, Any]) -> str:
         "",
         f"- **Generated (UTC):** `{m['timestamp_utc']}` | **Seed:** `{m['seed']}` | **Permutations:** `n = {m['n_perm']}` | **BH-FDR:** `q_BH <= {m['q_fdr']}`",
         "",
-        "### Autonomous Rationale & Pre-Registered Hypotheses (`H3a` & `H3b`)",
+        "### Autonomous Rationale & Sequential Hypotheses (`H3a` & `H3b`)",
         "Cycle 2 proved `H2a` (Left headers `920>060` / `861,817,820` predict the bridge `2x` more strongly than `R_core`) and falsified verbatim `standalone_740` chaining (`H2b`). Cycle 3 tests:",
         "- **`H3a` (`SEAL:R` Fate):** Since `SEAL:R` bans `741` (`0%`), do its left headers (`920>060`, `060`, `861/817/820`) drop out, shift right-successor to `742` (`Mod905` 2-stroke) / `013`, or connect directly to `Core`?",
         "- **`H3b` (Archaeological & Core Grounding):** Inside `SEAL:S`, do `{741, 002, 001}` and their header families partition by `Site`, `Animal Motif`, or `R_core` sub-community (`Fish_only` vs `NonFish13_only`)?",

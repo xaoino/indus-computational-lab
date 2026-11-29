@@ -1,0 +1,587 @@
+{
+  "experiment": "exp24a_m77_sensitivity",
+  "generated_utc": "2026-11-29T12:48:52Z",
+  "seed": 20262425,
+  "n_perm": 2000,
+  "q_fdr": 0.01,
+  "tol": 1e-12,
+  "length_window": [
+    4,
+    8
+  ],
+  "m77_counts_summary": {
+    "multiline_1side_objs": 107,
+    "single_face_0_damaged": 460,
+    "single_face_0_intact": 1550,
+    "multiline_1side_intact_objs": 82,
+    "tablets_2face_intact": 351,
+    "single_dot10_intact": 235,
+    "mixed_or_subface_multiface_objs": 13,
+    "multiface_damaged_objs": 155,
+    "prisms_3side_intact": 18,
+    "external_objs": 17
+  },
+  "corpora": {
+    "Raw_M77_SingleFace": {
+      "affix_polarity": {
+        "n_seqs": 873,
+        "vocab_size": 302,
+        "top5_init_conc": 0.38258877434135163,
+        "top5_final_conc": 0.6586483390607102,
+        "Affix_Conc_Asym": 0.27605956471935855,
+        "H_right_top5_init": 0.15135617930157957,
+        "H_left_top5_final": 0.5272340507447123,
+        "Branch_H_Asym": 0.3758778714431327,
+        "Affix_Conc_Asym_test": {
+          "obs": 0.27605956471935855,
+          "null_mean": -8.132875143184348e-05,
+          "null_sd": 0.02280560513434597,
+          "z_score": 12.108465960191225,
+          "p_perm": 0.0004997501249375312,
+          "flag": "OK",
+          "q_BH": 0.0007496251874062968,
+          "q_BH_all3": 0.0007496251874062968
+        },
+        "Branch_H_Asym_test": {
+          "obs": 0.3758778714431327,
+          "null_mean": -0.0013649802029833374,
+          "null_sd": 0.028541125290100142,
+          "z_score": 13.217518503973197,
+          "p_perm": 0.0004997501249375312,
+          "flag": "OK",
+          "q_BH": 0.0007496251874062968,
+          "q_BH_all3": 0.0007496251874062968
+        }
+      },
+      "blind_top3_bridges": [
+        "M77:343",
+        "M77:097",
+        "M77:086"
+      ],
+      "blind_top5_candidates": [
+        {
+          "tok": "M77:343",
+          "medial_freq": 89,
+          "B_geom": 0.5824924673497663,
+          "D_disjoint": 0.9753086419753086,
+          "BD_score": 0.5681099372917474,
+          "S_bridge": 0.5681099372917474
+        },
+        {
+          "tok": "M77:097",
+          "medial_freq": 50,
+          "B_geom": 0.5507775135884359,
+          "D_disjoint": 0.9107142857142857,
+          "BD_score": 0.5016009498751827,
+          "S_bridge": 0.4760829061078044
+        },
+        {
+          "tok": "M77:086",
+          "medial_freq": 39,
+          "B_geom": 0.5012396625586351,
+          "D_disjoint": 0.9090909090909091,
+          "BD_score": 0.45567242050785006,
+          "S_bridge": 0.45567242050785006
+        },
+        {
+          "tok": "M77:099",
+          "medial_freq": 337,
+          "B_geom": 0.5382079479856694,
+          "D_disjoint": 0.8217054263565892,
+          "BD_score": 0.4422483913680694,
+          "S_bridge": 0.4385672336729628
+        },
+        {
+          "tok": "M77:344",
+          "medial_freq": 18,
+          "B_geom": 0.43288169088896455,
+          "D_disjoint": 1.0,
+          "BD_score": 0.43288169088896455,
+          "S_bridge": 0.43288169088896455
+        }
+      ],
+      "bridge_directionality_blind_top3": {
+        "bridges": [
+          "M77:086",
+          "M77:097",
+          "M77:343"
+        ],
+        "n_exclusive_occs": 158,
+        "MI_L_imm": 1.130723286621181,
+        "MI_R_imm": 0.8955849849062705,
+        "Delta_bridge": 0.23513830171491046,
+        "side_flip_test": {
+          "obs": 0.23513830171491046,
+          "null_mean": 0.001958546661252075,
+          "null_sd": 0.0899434496649709,
+          "z_score": 2.592515140593633,
+          "p_perm": 0.0074962518740629685,
+          "flag": "OK",
+          "q_BH": 0.008995502248875561,
+          "q_BH_all3": 0.009638038123795245
+        },
+        "label_perm_MI_L": {
+          "obs": 1.130723286621181,
+          "null_mean": 0.6364424120515618,
+          "z_score": 11.514728664539945,
+          "p_perm": 0.0004997501249375312,
+          "flag": "OK"
+        },
+        "label_perm_MI_R": {
+          "obs": 0.8955849849062705,
+          "null_mean": 0.6953749424109521,
+          "z_score": 4.438787998116033,
+          "p_perm": 0.0004997501249375312,
+          "flag": "OK"
+        }
+      },
+      "bridge_directionality_named": {
+        "bridges": [
+          "M77:097",
+          "M77:098",
+          "M77:099",
+          "M77:100",
+          "M77:343"
+        ],
+        "n_exclusive_occs": 478,
+        "MI_L_imm": 0.9793548698103404,
+        "MI_R_imm": 0.5817948146378028,
+        "Delta_bridge": 0.39756005517253756,
+        "side_flip_test": {
+          "obs": 0.39756005517253756,
+          "null_mean": 0.0006418076109400854,
+          "null_sd": 0.06081878745793702,
+          "z_score": 6.526244013597126,
+          "p_perm": 0.0004997501249375312,
+          "flag": "OK"
+        },
+        "label_perm_MI_L": {
+          "obs": 0.9793548698103404,
+          "null_mean": 0.40816716012887,
+          "z_score": 21.3419236287866,
+          "p_perm": 0.0004997501249375312,
+          "flag": "OK"
+        },
+        "label_perm_MI_R": {
+          "obs": 0.5817948146378028,
+          "null_mean": 0.4577610357353601,
+          "z_score": 4.411571845622713,
+          "p_perm": 0.0004997501249375312,
+          "flag": "OK"
+        }
+      },
+      "provenance_note": "Native M77 single-face .0 intact records (globally deduplicated, L=4..8). Note: M77 CSV assigns object_type='unknown' and pools square SEAL:S and rectangular SEAL:R."
+    },
+    "M77_Projected_SEAL_S_Canonical": {
+      "affix_polarity": {
+        "n_seqs": 525,
+        "vocab_size": 209,
+        "top5_init_conc": 0.44952380952380955,
+        "top5_final_conc": 0.7333333333333333,
+        "Affix_Conc_Asym": 0.28380952380952373,
+        "H_right_top5_init": 0.14892523573253627,
+        "H_left_top5_final": 0.5293168231461689,
+        "Branch_H_Asym": 0.38039158741363266,
+        "Affix_Conc_Asym_test": {
+          "obs": 0.28380952380952373,
+          "null_mean": 0.0003714285714285709,
+          "null_sd": 0.02997752597350328,
+          "z_score": 9.455019586627067,
+          "p_perm": 0.0004997501249375312,
+          "flag": "OK",
+          "q_BH": 0.0007496251874062968,
+          "q_BH_all3": 0.0007496251874062968
+        },
+        "Branch_H_Asym_test": {
+          "obs": 0.38039158741363266,
+          "null_mean": -0.0013031256323325301,
+          "null_sd": 0.03940958823402951,
+          "z_score": 9.685326088141624,
+          "p_perm": 0.0004997501249375312,
+          "flag": "OK",
+          "q_BH": 0.0007496251874062968,
+          "q_BH_all3": 0.0007496251874062968
+        }
+      },
+      "blind_top3_bridges": [
+        "M77:343",
+        "M77:097",
+        "M77:086"
+      ],
+      "blind_top5_candidates": [
+        {
+          "tok": "M77:343",
+          "medial_freq": 67,
+          "B_geom": 0.5640300196352881,
+          "D_disjoint": 0.9166666666666666,
+          "BD_score": 0.517027517999014,
+          "S_bridge": 0.517027517999014
+        },
+        {
+          "tok": "M77:097",
+          "medial_freq": 37,
+          "B_geom": 0.553859145121317,
+          "D_disjoint": 0.8571428571428572,
+          "BD_score": 0.474736410103986,
+          "S_bridge": 0.474736410103986
+        },
+        {
+          "tok": "M77:086",
+          "medial_freq": 26,
+          "B_geom": 0.5125191212443704,
+          "D_disjoint": 0.9166666666666666,
+          "BD_score": 0.46980919447400615,
+          "S_bridge": 0.46980919447400604
+        },
+        {
+          "tok": "M77:099",
+          "medial_freq": 219,
+          "B_geom": 0.549841766112129,
+          "D_disjoint": 0.8181818181818181,
+          "BD_score": 0.44987053590992365,
+          "S_bridge": 0.4408840306977904
+        },
+        {
+          "tok": "M77:059",
+          "medial_freq": 78,
+          "B_geom": 0.5190498622569963,
+          "D_disjoint": 0.851063829787234,
+          "BD_score": 0.4417445636229756,
+          "S_bridge": 0.43728922136827236
+        }
+      ],
+      "bridge_directionality_blind_top3": {
+        "bridges": [
+          "M77:086",
+          "M77:097",
+          "M77:343"
+        ],
+        "n_exclusive_occs": 114,
+        "MI_L_imm": 1.0841907531006585,
+        "MI_R_imm": 1.0022258414394176,
+        "Delta_bridge": 0.08196491166124087,
+        "side_flip_test": {
+          "obs": 0.08196491166124087,
+          "null_mean": 0.0006580327802713147,
+          "null_sd": 0.12105580206875301,
+          "z_score": 0.6716479300578402,
+          "p_perm": 0.487256371814093,
+          "flag": "OK",
+          "q_BH": 0.487256371814093,
+          "q_BH_all3": 0.487256371814093
+        },
+        "label_perm_MI_L": {
+          "obs": 1.0841907531006585,
+          "null_mean": 0.6180501957216739,
+          "z_score": 9.282768279999573,
+          "p_perm": 0.0004997501249375312,
+          "flag": "OK"
+        },
+        "label_perm_MI_R": {
+          "obs": 1.0022258414394176,
+          "null_mean": 0.7613448090278921,
+          "z_score": 4.570241819016921,
+          "p_perm": 0.0004997501249375312,
+          "flag": "OK"
+        }
+      },
+      "bridge_directionality_named": {
+        "bridges": [
+          "M77:097",
+          "M77:099",
+          "M77:343"
+        ],
+        "n_exclusive_occs": 311,
+        "MI_L_imm": 0.7986432433990385,
+        "MI_R_imm": 0.41406670977490656,
+        "Delta_bridge": 0.3845765336241319,
+        "side_flip_test": {
+          "obs": 0.3845765336241319,
+          "null_mean": 0.00018394104237771957,
+          "null_sd": 0.06908656850316651,
+          "z_score": 5.563926547663689,
+          "p_perm": 0.0004997501249375312,
+          "flag": "OK"
+        },
+        "label_perm_MI_L": {
+          "obs": 0.7986432433990385,
+          "null_mean": 0.3276311319754432,
+          "z_score": 17.03452226954888,
+          "p_perm": 0.0004997501249375312,
+          "flag": "OK"
+        },
+        "label_perm_MI_R": {
+          "obs": 0.41406670977490656,
+          "null_mean": 0.35284456495464483,
+          "z_score": 2.0939517558069785,
+          "p_perm": 0.02498750624687656,
+          "flag": "OK"
+        }
+      },
+      "projection_metadata": {
+        "input_icit_dedup_L4_8": 710,
+        "projected_pre_dedup": 539,
+        "projected_dedup": 525,
+        "retention_frac_pre_dedup": 0.7591549295774648,
+        "exact_unambig_seqs": 175,
+        "canonical_candidate0_seqs": 364,
+        "dropped_seqs": 171,
+        "top_unmapped_icit_tokens": [
+          [
+            "ICIT:617",
+            13
+          ],
+          [
+            "ICIT:585",
+            11
+          ],
+          [
+            "ICIT:065",
+            8
+          ],
+          [
+            "ICIT:495",
+            7
+          ],
+          [
+            "ICIT:320",
+            7
+          ],
+          [
+            "ICIT:250",
+            6
+          ],
+          [
+            "ICIT:298",
+            5
+          ],
+          [
+            "ICIT:844",
+            5
+          ],
+          [
+            "ICIT:824",
+            5
+          ],
+          [
+            "ICIT:132",
+            4
+          ]
+        ]
+      },
+      "provenance_note": "Pure Raw_ICIT SEAL:S (L=4..8) projected deterministically to M77:NNN via icit_to_m77_unambiguous + icit_to_m77_candidates[0] for 1-to-many signs (e.g. ICIT:002->M77:099, ICIT:001->M77:097, ICIT:390->M77:161)."
+    },
+    "M77_Projected_SEAL_S_StrictUnambig": {
+      "affix_polarity": {
+        "n_seqs": 174,
+        "vocab_size": 129,
+        "top5_init_conc": 0.367816091954023,
+        "top5_final_conc": 0.7471264367816092,
+        "Affix_Conc_Asym": 0.3793103448275862,
+        "H_right_top5_init": 0.1488752598169303,
+        "H_left_top5_final": 0.4603887846363125,
+        "Branch_H_Asym": 0.3115135248193822,
+        "Affix_Conc_Asym_test": {
+          "obs": 0.3793103448275862,
+          "null_mean": -0.001997126436781609,
+          "null_sd": 0.05362464527857017,
+          "z_score": 7.110675870834122,
+          "p_perm": 0.0004997501249375312,
+          "flag": "OK",
+          "q_BH_all3": 0.0007496251874062968
+        },
+        "Branch_H_Asym_test": {
+          "obs": 0.3115135248193822,
+          "null_mean": -0.0012236001954534412,
+          "null_sd": 0.060714899174963914,
+          "z_score": 5.150912366890569,
+          "p_perm": 0.0004997501249375312,
+          "flag": "OK",
+          "q_BH_all3": 0.0007496251874062968
+        }
+      },
+      "blind_top3_bridges": [
+        "M77:343",
+        "M77:342",
+        "M77:067"
+      ],
+      "blind_top5_candidates": [
+        {
+          "tok": "M77:343",
+          "medial_freq": 37,
+          "B_geom": 0.5607052936215372,
+          "D_disjoint": 0.9767441860465116,
+          "BD_score": 0.5476656356303387,
+          "S_bridge": 0.5476656356303387
+        },
+        {
+          "tok": "M77:342",
+          "medial_freq": 28,
+          "B_geom": 0.46232970758564745,
+          "D_disjoint": 0.9230769230769231,
+          "BD_score": 0.4267658839252131,
+          "S_bridge": 0.4267658839252131
+        },
+        {
+          "tok": "M77:067",
+          "medial_freq": 34,
+          "B_geom": 0.5068556430632826,
+          "D_disjoint": 0.8214285714285714,
+          "BD_score": 0.4163457068019821,
+          "S_bridge": 0.4163457068019821
+        },
+        {
+          "tok": "M77:059",
+          "medial_freq": 30,
+          "B_geom": 0.4321938684266858,
+          "D_disjoint": 0.9545454545454546,
+          "BD_score": 0.41254869258910914,
+          "S_bridge": 0.4055196847206185
+        },
+        {
+          "tok": "M77:072",
+          "medial_freq": 23,
+          "B_geom": 0.42001366988192335,
+          "D_disjoint": 0.8888888888888888,
+          "BD_score": 0.3733454843394874,
+          "S_bridge": 0.34963135748404767
+        }
+      ],
+      "bridge_directionality_blind_top3": {
+        "bridges": [
+          "M77:067",
+          "M77:342",
+          "M77:343"
+        ],
+        "n_exclusive_occs": 61,
+        "MI_L_imm": 1.1017640767953352,
+        "MI_R_imm": 1.2393783084596435,
+        "Delta_bridge": -0.1376142316643083,
+        "side_flip_test": {
+          "obs": -0.1376142316643083,
+          "null_mean": -0.0006283368491867314,
+          "null_sd": 0.16286515357707745,
+          "z_score": -0.8411000868291432,
+          "p_perm": 0.39430284857571213,
+          "flag": "OK",
+          "q_BH_all3": 0.44359070464767614
+        },
+        "label_perm_MI_L": {
+          "obs": 1.1017640767953352,
+          "null_mean": 0.6611733326398357,
+          "z_score": 6.728762683338889,
+          "p_perm": 0.0004997501249375312,
+          "flag": "OK"
+        },
+        "label_perm_MI_R": {
+          "obs": 1.2393783084596435,
+          "null_mean": 0.9929198426736116,
+          "z_score": 3.6926441456239036,
+          "p_perm": 0.0009995002498750624,
+          "flag": "OK"
+        }
+      },
+      "bridge_directionality_named": {
+        "bridges": [
+          "M77:343"
+        ],
+        "n_exclusive_occs": 37,
+        "MI_L_imm": 0.0,
+        "MI_R_imm": 0.0,
+        "Delta_bridge": 0.0,
+        "side_flip_test": {
+          "obs": 0.0,
+          "null_mean": 0.0,
+          "z_score": 0.0,
+          "p_perm": 1.0,
+          "flag": "INSUFFICIENT_OCCS"
+        },
+        "label_perm_MI_L": {
+          "obs": 0.0,
+          "null_mean": 0.0,
+          "z_score": 0.0,
+          "p_perm": 1.0,
+          "flag": "INSUFFICIENT_OCCS"
+        },
+        "label_perm_MI_R": {
+          "obs": 0.0,
+          "null_mean": 0.0,
+          "z_score": 0.0,
+          "p_perm": 1.0,
+          "flag": "INSUFFICIENT_OCCS"
+        }
+      },
+      "projection_metadata": {
+        "input_icit_dedup_L4_8": 710,
+        "projected_pre_dedup": 175,
+        "projected_dedup": 174,
+        "retention_frac_pre_dedup": 0.24647887323943662,
+        "exact_unambig_seqs": 175,
+        "canonical_candidate0_seqs": 0,
+        "dropped_seqs": 535,
+        "top_unmapped_icit_tokens": [
+          [
+            "ICIT:002",
+            307
+          ],
+          [
+            "ICIT:390",
+            96
+          ],
+          [
+            "ICIT:001",
+            52
+          ],
+          [
+            "ICIT:760",
+            43
+          ],
+          [
+            "ICIT:003",
+            40
+          ],
+          [
+            "ICIT:061",
+            21
+          ],
+          [
+            "ICIT:350",
+            20
+          ],
+          [
+            "ICIT:017",
+            18
+          ],
+          [
+            "ICIT:004",
+            15
+          ],
+          [
+            "ICIT:617",
+            13
+          ]
+        ]
+      },
+      "caveat": "Diagnostic only: strict 1:1 icit_to_m77_unambiguous drops ICIT:002 (307 tokens), ICIT:390 (96 tokens), and ICIT:001 (52 tokens), retaining only 24.6% of SEAL:S L=4..8 sequences and removing two of the three primary bridges plus a top-5 closer."
+    }
+  },
+  "Null3_Raw_M77_SingleFace_summary": {
+    "n_realizations": 200,
+    "null3_diag": {
+      "total_block_steps": 755519,
+      "fallback_block_steps": 0,
+      "fallback_step_rate": 0.0,
+      "total_drawn": 220140,
+      "total_accepted_unique": 174600,
+      "rejection_rate": 0.2068683565004088,
+      "unique_fallback_sequences_filled": 0
+    },
+    "Affix_Conc_Asym_mean": 0.29095074455899195,
+    "Affix_Conc_Asym_sd": 0.019635466059304576,
+    "Branch_H_Asym_mean": 0.35374730093171747,
+    "Branch_H_Asym_sd": 0.0199842011077838,
+    "Delta_bridge_blind3_mean": 0.20803562090503327,
+    "Delta_bridge_blind3_sd": 0.06884878413363282
+  },
+  "elapsed_sec": 13.0
+}

@@ -190,11 +190,13 @@ def build_tab02() -> None:
     e14 = load_json("exp14_bronze_age_comparanda_benchmark.json")
     e19 = load_json("exp19_proto_elamite_4way_triangle.json")
     e24 = load_json("exp24_typological_constraint_falsifier.json")
+    e24m = load_json("exp24a_m77_sensitivity.json")
 
     t19a = e19["exp19A_unrestricted_L3_8"]
     t14a = e14["track_a_unrestricted_L3_8"]
     t19c = e19["exp19C_entropy_unrestricted"]
     t24a = e24["exp24A_cross_script_polarity"]["corpora"]
+    m77c = e24m["corpora"]
 
     spec = [
         ("SEAL_S_Raw_ICIT", t19a["SEAL_S_Raw_ICIT"], t19c["SEAL_S_Raw_ICIT"], t24a["SEAL_S_Raw_ICIT"]),
@@ -242,6 +244,26 @@ def build_tab02() -> None:
             f"{bd['Delta_bridge']:+.3f} ({bd['side_flip_test']['q_BH']:.4f})",
         ])
 
+    for label_m, key_m in [
+        ("Raw_M77_SingleFace", "Raw_M77_SingleFace"),
+        ("M77_Proj_SEAL_S", "M77_Projected_SEAL_S_Canonical"),
+    ]:
+        dm = m77c[key_m]
+        ap_m = dm["affix_polarity"]
+        bd_m = dm["bridge_directionality_blind_top3"]
+        rows.append([
+            label_m,
+            f"{ap_m['n_seqs']} / {ap_m['vocab_size']} (L=4..8)",
+            "-",
+            "-",
+            "-",
+            "-",
+            "-",
+            f"{ap_m['Affix_Conc_Asym']:+.3f} ({ap_m['Affix_Conc_Asym_test']['q_BH']:.4f})",
+            f"{ap_m['Branch_H_Asym']:+.3f} ({ap_m['Branch_H_Asym_test']['q_BH']:.4f})",
+            f"{bd_m['Delta_bridge']:+.3f} ({bd_m['side_flip_test']['q_BH']:.4f})",
+        ])
+
     n3s = e24["exp24A_cross_script_polarity"]["Null3_SEAL_S_summary"]
     rows.append([
         "Null3_SEAL_S (200x)",
@@ -261,9 +283,9 @@ def build_tab02() -> None:
         headers,
         rows,
         "lrrrrrrrrr",
-        "Table 2. 4-Way Bronze Age typological benchmark across Indus, Proto-Elamite, Ur III, Linear B, and Null 3 (Exp 14, 18, 19, 24A).",
+        "Table 2. 4-Way Bronze Age typological benchmark across Indus, Proto-Elamite, Ur III, Linear B, Raw_M77 (~417-sign) sensitivity, and Null 3 (Exp 14, 18, 19, 24A).",
         "tab:bronze_age_triangle",
-        "ExactCellPerm Full/Coll and I_bnd vs Null 3 run on L=3..8 (n_perm=2,000); 3-axis polarity (Affix_Conc_Asym, Branch_H_Asym, Delta_bridge) runs on L=4..8.",
+        "ExactCellPerm Full/Coll and I_bnd vs Null 3 run on L=3..8 (n_perm=2,000); 3-axis polarity (Affix_Conc_Asym, Branch_H_Asym, Delta_bridge) runs on L=4..8. Raw_M77_SingleFace pools single-face .0 records (SEAL:S+SEAL:R; native M77 CSV lacks object_type); M77_Proj_SEAL_S isolates SEAL:S via canonical ICIT->M77 projection (75.9% seq retention; named M77:343/099/097 Delta_bridge=+0.385, p=0.0005, while blind Top-3 includes M77:086 at mf=26).",
         tex_colspec=">{\\raggedright\\arraybackslash}p{2.5cm}>{\\raggedleft\\arraybackslash}p{1.65cm}>{\\raggedleft\\arraybackslash}p{1.3cm}>{\\raggedleft\\arraybackslash}X>{\\raggedleft\\arraybackslash}p{2.7cm}>{\\raggedleft\\arraybackslash}p{2.05cm}>{\\raggedleft\\arraybackslash}p{1.35cm}>{\\raggedleft\\arraybackslash}p{2.15cm}>{\\raggedleft\\arraybackslash}p{2.15cm}>{\\raggedleft\\arraybackslash}p{2.15cm}",
         tex_font="\\scriptsize",
         tex_tabcolsep="2.5pt",
@@ -487,8 +509,13 @@ def build_tab06() -> None:
         "C6 Chron/Arch",
         "Overall Verdict",
     ]
+    verdict_overrides = {
+        "2. Para-Munda / Proto-Austroasiatic": "FALSIFIED AS DIRECT SPOKEN-MORPHOLOGY MODEL (POLARITY)",
+        "4. Proto-Indo-Aryan / BMAC Layer": "FALSIFIED AS DIRECT SPOKEN-MORPHOLOGY MODEL (CHRONOLOGY & STEM-LOCK)",
+    }
     rows: list[list[str]] = []
     for r in e24["exp24D_6_family_matrix"]:
+        verdict = verdict_overrides.get(r["family_or_model"], r["overall_verdict"])
         rows.append([
             r["family_or_model"],
             r["C1_right_closer_cliff_and_polarity"],
@@ -497,7 +524,7 @@ def build_tab06() -> None:
             r["C4_bngl_core_and_closer_recombination"],
             r["C5_logo_syllabic_scale_V400"],
             r["C6_chronology_and_archaeology"],
-            r["overall_verdict"],
+            verdict,
         ])
 
     write_pair(
@@ -507,8 +534,8 @@ def build_tab06() -> None:
         "llllllll",
         "Table 6. Six-family constraint-satisfaction matrix evaluating candidate linguistic and non-linguistic models (Exp 24D).",
         "tab:six_family_matrix",
-        "Evaluated strictly on structural, morphological, and chronological constraints with zero invented phonetic readings (GEMINI.md Rule 1).",
-        tex_colspec=">{\\raggedright\\arraybackslash}p{2.45cm}*{6}{>{\\raggedright\\arraybackslash}X}>{\\raggedright\\arraybackslash}p{2.75cm}",
+        "Evaluated strictly on structural, morphological, and chronological constraints with zero invented phonetic readings (GEMINI.md Rule 1). Falsifications of Para-Munda and Proto-Indo-Aryan apply specifically to directly encoded spoken-morphology models of Mature seals (Proto-Indo-Aryan also faces external archaeological chronology constraints); because a non-linguistic administrative slot code (Null 3) remains tied on L=4..8, structural statistics alone cannot rule out any spoken language among users operating a non-linguistic code.",
+        tex_colspec=">{\\raggedright\\arraybackslash}p{2.45cm}*{6}{>{\\raggedright\\arraybackslash}X}>{\\raggedright\\arraybackslash}p{2.95cm}",
         tex_font="\\scriptsize",
         tex_tabcolsep="3pt",
         tex_landscape=True,

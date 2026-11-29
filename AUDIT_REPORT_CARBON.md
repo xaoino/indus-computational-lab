@@ -58,3 +58,31 @@ Initial Carbon review (`CONDITIONAL PASS`) identified two mandatory fixes and th
 ---
 
 **VERDICT: PASS**
+
+---
+
+## 4. `v1.0.1` Verification Addendum (Peer-Review Hardening Pass)
+
+**Audit Date:** `2026-11-29`  
+**Scope:** Fresh-context, read-only adversarial diff audit of `v1.0.1` hardening additions (`exp24a_m77_sensitivity.py`/`.json`, `REVIEWER_GUIDE.md`, conditional falsification wording, preprint/internal-QA disclosure, `"pre-registered"` removal, and `release_artifacts/manuscript.pdf`).
+
+### 4.1 Verified `v1.0.1` Gates & Checks
+1. **Reproducibility & SHA-256 Gates:**
+   - `python release_v1/scripts/fetch_open_data.py --verify-sha256` -> `Verified 137 present files against SHA256SUMS.txt (0 mismatches).` (`exit 0`).
+   - `python release_v1/reproduce.py --smoke` -> `SMOKE GATE PASSED in 7.17s (exit 0)` (`46` JSONs verified with `0` `NaN`/`Inf`; `Schema Validation PASSED`; `MANUSCRIPT AUDIT PASSED`; `8 passed in 5.24s`).
+   - `python release_v1/reproduce.py --full --dry-run` -> `exit 0` (`35` ordered pipeline steps).
+   - In-memory execution of `scripts/generate_manuscript_tables.py` matches all `12` committed `.md`/`.tex` files in `manuscript/tables/` byte-for-byte after LF normalization (`0` diffs).
+2. **`Exp 24A-M77` Granularity Sensitivity Audit (`exp24a_m77_sensitivity.py` -> `exp24a_m77_sensitivity.json`):**
+   - `seed = 20262425`, `n_perm = 2000`, `q_fdr = 0.01`, `tol = 1e-12`, `0` `NaN`/`Inf`, strict `M77:NNN` token prefixing verified, `Null 3` `fallback_block_steps = 0` and `unique_fallback_sequences_filled = 0` (`755,519` block steps; `0` fallbacks across all `exp10`/`exp18`/`exp19`/`exp24`/`exp24a` JSONs).
+   - `Raw_M77_SingleFace` (`n = 873`, `V = 302`): `Affix_Conc_Asym = +0.276` (`q_BH = 0.0007`), `Branch_H_Asym = +0.376` (`q_BH = 0.0007`), blind Top-3 `Delta_bridge = +0.235` (`q_BH = 0.0090`, `q_BH_all3 = 0.0096`).
+   - `M77_Projected_SEAL_S_Canonical` (`n = 525`, `V = 209`, `75.9%` retention): `Affix_Conc_Asym = +0.284` (`q_BH = 0.0007`), `Branch_H_Asym = +0.380` (`q_BH = 0.0007`), blind Top-3 `Delta_bridge = +0.082` (`q_BH = 0.4873` NS, honestly reported alongside named-bridge `M77:343/099/097` `+0.385`, `p = 0.0005`).
+   - All `Exp 24A-M77` values match `tab02`, `README.md`, `EXECUTIVE_BRIEF.md`, `manuscript.md`, `manuscript.tex`, `REVIEWER_GUIDE.md`, and `results/master_experiment_registry.json`. `results/json/exp24_typological_constraint_falsifier.json` is unmodified (`0` git diff).
+3. **Wording, Links & Epistemic Hygiene:**
+   - `0` remaining `"pre-registered"` / `"preregistered"` claims across `.md`, `.tex`, `.py`, and `.cff` in `release_v1/` (outside the regex guard in `scripts/audit_manuscript_numbers.py:145`).
+   - Conditional spoken-morphology falsification wording for `Para-Munda` and `Proto-Indo-Aryan` and explicit un-peer-reviewed preprint / internal-QA disclosures verified across `README.md`, `EXECUTIVE_BRIEF.md`, `METHODOLOGY_AND_AI_DISCLOSURE.md`, `REVIEWER_GUIDE.md`, `manuscript.md`, `manuscript.tex`, and `tab06`.
+   - `REVIEWER_GUIDE.md`: `18/18` links resolve (`0` broken); all counts (`46` JSONs, `43` scripts in `scripts/experiments/`, `35` `--full` steps, `8` integrity tests, `33` quarantined orphans, `21` non-verified Gulf `v4` rows) and statistics verified against live JSONs.
+4. **Compiled Release PDF (`release_artifacts/manuscript.pdf`):**
+   - `0` `.pdf` files inside `release_v1/`.
+   - `release_artifacts/manuscript.pdf` (`2,338,403` bytes, `20` pages): `author = "Indus Computational Lab"`, `0` `Administrator` or `@mtcc` bytes, clean extraction of Page 1 (Status/Abstract), Page 6 (`Table 2`), and Page 17 (`Table 6`).
+
+**`v1.0.1` VERDICT: PASS**

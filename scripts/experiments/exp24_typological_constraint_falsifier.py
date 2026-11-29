@@ -830,7 +830,7 @@ def render_pivots_md(res_24c: dict[str, Any]) -> str:
         "# Experiment 24C: Bounded 2-Cycle Autonomous Discovery Loop Log",
         "",
         "## Pivot 1: Morphological Concord (Elamite) & Stem-Lock (Indo-Aryan) Falsifier",
-        "- **Pre-Registered Hypotheses:**",
+        "- **Sequential Hypotheses:**",
         "  - *H_Elamite:* If Indus uses Elamite-style nominal-class suffix copying, medial `ICIT:740` should co-occur with elevated repeated terminal `ICIT:740` rather than terminating cleanly via a closed enclitic (`ICIT:090`).",
         "  - *H_Fusional_StemLock:* If terminal closers represent fusional Indo-Aryan stem-class declensions, `BNGL L=1` bare cores and top pre-final stems should lock onto single closers (`H -> 0`), whereas agglutinative/compositional slot tagging predicts multi-closer recombination (`q > 0.01` vs. free independence).",
         f"- **Results (`n_perm = {N_PERM}`):**",
@@ -838,7 +838,7 @@ def render_pivots_md(res_24c: dict[str, Any]) -> str:
         f"  - `BNGL L=1` cores (`n = {b1['n_cores_ge3']}` with `n >= 3`): observed mean closer entropy `H = {b1['obs_mean_H_closer_given_core']:.3f}` bits vs. free-independence null `{b1['null_free_indep_mean_H']:.3f}` (`z = {b1['z_vs_free_indep']:+.2f}`, `q_BH = {b1['q_vs_free_indep']:.4f}` — statistically structured closer preferences vs. random, YET far above `H = 0.000` strict 1-to-1 fusional stem-lock, with `{min(p['distinct_top5_closers_SEAL_S'] for p in b1['core_profiles'] if p['n_pre_final_SEAL_S']>=3)}–{max(p['distinct_top5_closers_SEAL_S'] for p in b1['core_profiles'] if p['n_pre_final_SEAL_S']>=3)}` top-5 closers per core!). On Top-10 pre-final stems, `obs H = {b1['top10_prefinal_stems_obs_mean_H']:.3f}` vs. null `{b1['top10_prefinal_stems_null_indep_H']:.3f}` (`z = {b1['top10_prefinal_stems_z']:+.2f}`, `q_BH = {b1['top10_prefinal_stems_q']:.4f}`).",
         "",
         "## Pivot 2: Cross-Regional 4-Slot Invariance (Sindh, Punjab, Gujarat, Ghaggar vs. Gulf `v4`)",
-        "- **Pre-Registered Hypothesis:** If domestic Indus seals encoded multiple divergent regional languages phonetically, terminal closers (`top5_S`, `740`) and bridge rates should vary significantly across Harappan macro-regions (`Sindh`, `Punjab`, `Gujarat`, `Ghaggar_Haryana`).",
+        "- **Sequential Hypothesis:** If domestic Indus seals encoded multiple divergent regional languages phonetically, terminal closers (`top5_S`, `740`) and bridge rates should vary significantly across Harappan macro-regions (`Sindh`, `Punjab`, `Gujarat`, `Ghaggar_Haryana`).",
         "- **Results (`n_perm = 2,000`):**",
     ]
     for rname, rd in p2["regional_profiles"].items():

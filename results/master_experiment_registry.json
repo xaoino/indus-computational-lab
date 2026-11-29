@@ -481,6 +481,34 @@
         "bngl_core_h_bits": 1.482
       },
       "carbon_audit_notes": "Post-Fix Carbon PASS (10b). Sheet 12 BNGL closer range fixed dynamically to 1-3 top-5 / 1-9 total closers/core; non-circular (L,i) controls on medial 740->090 enclitic tail."
+    },
+    {
+      "exp_id": "Exp 24A-M77",
+      "phase": 10,
+      "title": "Exp 24A Sign-List Granularity Sensitivity Check (Raw_M77 ~417-sign vs. ICIT ~700-sign)",
+      "script_path": "scripts/experiments/exp24a_m77_sensitivity.py",
+      "json_artifacts": [
+        "results/json/exp24a_m77_sensitivity.json"
+      ],
+      "seed": 20262425,
+      "n_perm": 2000,
+      "authoritative_verdict": "Mixed",
+      "key_post_carbon_metrics": {
+        "raw_m77_sf0_n": 873,
+        "raw_m77_sf0_v": 302,
+        "raw_m77_sf0_affix_conc_asym": 0.2761,
+        "raw_m77_sf0_branch_h_asym": 0.3759,
+        "raw_m77_sf0_delta_bridge_blind3": 0.2351,
+        "raw_m77_sf0_delta_bridge_q": 0.009,
+        "m77_proj_seal_s_n": 525,
+        "m77_proj_seal_s_v": 209,
+        "m77_proj_seal_s_affix_conc_asym": 0.2838,
+        "m77_proj_seal_s_branch_h_asym": 0.3804,
+        "m77_proj_seal_s_delta_bridge_blind3": 0.082,
+        "m77_proj_seal_s_delta_bridge_blind3_q": 0.4873,
+        "m77_proj_seal_s_delta_bridge_named3": 0.3846
+      },
+      "carbon_audit_notes": "Raw_M77_SingleFace (n=873, V=302, pooling SEAL:S+SEAL:R) preserves all 3 axes at q_BH<=0.0090 (+0.276, +0.376, +0.235). On M77_Projected_SEAL_S_Canonical (n=525, 75.9% ICIT->M77 coverage), Affix_Conc_Asym (+0.284) and Branch_H_Asym (+0.380) hold (q_BH=0.0007), while blind Top-3 Delta_bridge drops to +0.082 (q_BH=0.4873 NS) as M77:086 (mf=26) displaces M77:099 (ICIT:002, mf=219) to rank #4; named M77 bridges (343/099/097) remain +0.385 bits (p=0.0005)."
     }
   ]
 }

@@ -111,6 +111,7 @@ def mode_full(dry_run: bool = False) -> int:
         ("scripts/experiments/exp22_contact_orphans_and_biscript_audit.py", "Exp 22: Contact orphans & biscript ledger"),
         ("scripts/experiments/exp23_late_harappan_megalithic_anti_pareidolia.py", "Exp 23: Zhang-Suen anti-pareidolia"),
         ("scripts/experiments/exp24_typological_constraint_falsifier.py", "Exp 24: 3-axis polarity & 6-family falsifier"),
+        ("scripts/experiments/exp24a_m77_sensitivity.py", "Exp 24A-M77: Raw_M77 (~417-sign) sensitivity check"),
         ("scripts/generate_manuscript_tables.py", "Regenerate manuscript tables"),
         ("scripts/audit_manuscript_numbers.py", "Audit manuscript numbers & LaTeX"),
     ]
