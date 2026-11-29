@@ -16,7 +16,7 @@
 
 ## Key Reader Entry Points
 
-- **Preprint Manuscript:** [manuscript.pdf (Latest Release Asset)](https://github.com/xaoino/indus-computational-lab/releases/latest/download/manuscript.pdf) | [`manuscript/manuscript.md`](manuscript/manuscript.md) | [`manuscript/manuscript.tex`](manuscript/manuscript.tex) | [`manuscript/references.bib`](manuscript/references.bib)
+- **Preprint Manuscript:** [manuscript.pdf (Latest Release PDF)](https://github.com/xaoino/indus-computational-lab/releases/latest/download/manuscript.pdf) | [`manuscript/manuscript.md`](manuscript/manuscript.md) | [`manuscript/manuscript.tex`](manuscript/manuscript.tex) | [`manuscript/references.bib`](manuscript/references.bib)
 - **Skeptical Audit & Reviewer Guide (5-Minute Verification):** [`REVIEWER_GUIDE.md`](REVIEWER_GUIDE.md)
 - **Executive Field Brief (2025–2026 Context & Epistemic Boundaries):** [`EXECUTIVE_BRIEF.md`](EXECUTIVE_BRIEF.md)
 - **Future Research Roadmap (Open & Museum-Locked Targets):** [`FUTURE_ROADMAP.md`](FUTURE_ROADMAP.md)
