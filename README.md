@@ -1,11 +1,15 @@
 # Indus Computational Lab — Open-Science Release (v1.0)
 
-[![DOI](https://zenodo.org/badge/github/1475999025.svg)](https://doi.org/10.5281/zenodo.24650854)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24650854-blue.svg)](https://doi.org/10.5281/zenodo.24650854)
 
 **Title:** *Compositional Formula Grammar of the Indus Script: Cross-Script Benchmarking Against Proto-Elamite, Ur III, and Linear B*  
 **Author:** Indus Computational Lab (Independent Research — pseudonymous)  
 **Repository:** [https://github.com/xaoino/indus-computational-lab](https://github.com/xaoino/indus-computational-lab) | **Contact:** [GitHub Issues](https://github.com/xaoino/indus-computational-lab/issues)  
 **Licensing:** Code `MIT`; Original Manuscript, Derived JSONs & Figures `CC-BY-4.0` (see [`LICENSE`](LICENSE) and [`DATA_AND_LICENSING.md`](DATA_AND_LICENSING.md))
+
+> **What this project is:** An open-science computational investigation of the Bronze Age Indus script across 24 pre-registered experiments, 11 Harappan artifact registers, and four real comparative scripts (Ur III cuneiform seals, Proto-Elamite accounting tablets, and Mycenaean Linear B).
+>
+> **What it is not:** This is not a phonetic decipherment and makes zero speculative sound or translation claims. Instead, it maps the script's internal 4-slot compositional grammar, exposes widely repeated statistical confounds, and narrows six competing linguistic/non-linguistic hypotheses down to two surviving models. Everything—including all falsified hypotheses and our adversarial AI-referee audit trail—is reproducible locally in under 10 seconds.
 
 ---
 
