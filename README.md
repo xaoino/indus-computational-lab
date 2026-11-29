@@ -1,5 +1,7 @@
 # Indus Computational Lab — Open-Science Release (v1.0)
 
+[![DOI](https://zenodo.org/badge/github/1475999025.svg)](https://doi.org/10.5281/zenodo.24650854)
+
 **Title:** *Compositional Formula Grammar of the Indus Script: Cross-Script Benchmarking Against Proto-Elamite, Ur III, and Linear B*  
 **Author:** Indus Computational Lab (Independent Research — pseudonymous)  
 **Repository:** [https://github.com/xaoino/indus-computational-lab](https://github.com/xaoino/indus-computational-lab) | **Contact:** [GitHub Issues](https://github.com/xaoino/indus-computational-lab/issues)  
@@ -9,7 +11,7 @@
 
 ## Key Reader Entry Points
 
-- **Preprint Manuscript:** [`manuscript/manuscript.md`](manuscript/manuscript.md) | [`manuscript/manuscript.tex`](manuscript/manuscript.tex) | [`manuscript/references.bib`](manuscript/references.bib)
+- **Preprint Manuscript:** [manuscript.pdf (v1.0.0 Release Asset)](https://github.com/xaoino/indus-computational-lab/releases/download/v1.0.0/manuscript.pdf) | [`manuscript/manuscript.md`](manuscript/manuscript.md) | [`manuscript/manuscript.tex`](manuscript/manuscript.tex) | [`manuscript/references.bib`](manuscript/references.bib)
 - **Executive Field Brief (2025–2026 Context & Epistemic Boundaries):** [`EXECUTIVE_BRIEF.md`](EXECUTIVE_BRIEF.md)
 - **Future Research Roadmap (Open & Museum-Locked Targets):** [`FUTURE_ROADMAP.md`](FUTURE_ROADMAP.md)
 - **AI Collaboration & Adversarial Referee Protocol:** [`METHODOLOGY_AND_AI_DISCLOSURE.md`](METHODOLOGY_AND_AI_DISCLOSURE.md) | [`AUDIT_REPORT_CARBON.md`](AUDIT_REPORT_CARBON.md)
