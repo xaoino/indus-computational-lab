@@ -1,0 +1,49 @@
+# Indus Computational Lab — Path A Open-Science Release (v1.0)
+
+**Title:** *Compositional Formula Grammar of the Indus Script: Cross-Script Benchmarking Against Proto-Elamite, Ur III, and Linear B*  
+**Author:** Indus Computational Lab (Independent Research — pseudonymous)  
+**Repository:** [https://github.com/xaoino/indus-computational-lab](https://github.com/xaoino/indus-computational-lab) | **Contact:** [GitHub Issues](https://github.com/xaoino/indus-computational-lab/issues)  
+**Licensing:** Code `MIT`; Original Manuscript, Derived JSONs & Figures `CC-BY-4.0` (see [`LICENSE`](LICENSE) and [`DATA_AND_LICENSING.md`](DATA_AND_LICENSING.md))
+
+---
+
+## Key Reader Entry Points
+
+- **Preprint Manuscript:** [`manuscript/manuscript.md`](manuscript/manuscript.md) | [`manuscript/manuscript.tex`](manuscript/manuscript.tex) | [`manuscript/references.bib`](manuscript/references.bib)
+- **Executive Field Brief (2025–2026 Context & Epistemic Boundaries):** [`EXECUTIVE_BRIEF.md`](EXECUTIVE_BRIEF.md)
+- **Future Research Roadmap (Open & Museum-Locked Targets):** [`FUTURE_ROADMAP.md`](FUTURE_ROADMAP.md)
+- **AI Collaboration & Adversarial Referee Protocol:** [`METHODOLOGY_AND_AI_DISCLOSURE.md`](METHODOLOGY_AND_AI_DISCLOSURE.md) | [`AUDIT_REPORT_CARBON.md`](AUDIT_REPORT_CARBON.md)
+- **Reproduction & Upstream Data Fetching:** [`REPRODUCIBILITY.md`](REPRODUCIBILITY.md) | [`DATA_AND_LICENSING.md`](DATA_AND_LICENSING.md) | [`figures/FIGURES_MANIFEST.md`](figures/FIGURES_MANIFEST.md)
+
+---
+
+## Core Scientific Takeaways (Phases 1–10, `Exp 01`–`Exp 24`)
+
+1. **Unique 3-Axis Bronze Age Typological Position (`Exp 14`, `18`, `19`, `24A`):** Across `8` attested Bronze Age corpora/registers (`L = 4..8`) and the synthetic `Null 3` modular-block baseline, Mature Harappan square seals (`SEAL:S`, `n = 1,132` globally deduplicated) uniquely combine a strong right-edge concentration cliff (`Affix_Conc_Asym = +0.324`, `q_BH = 0.0008`), high left-branching openness into right closers (`Branch_H_Asym = +0.407`, `q_BH = 0.0008`), and asymmetric left-to-bridge mutual information (`Delta_bridge = +0.376` bits, `q_BH = 0.0008`). This cleanly separates Indus from numeral-terminal Proto-Elamite (`PE_FULL:` `Branch_H_Asym = 0.000`, cliff collapses on numeral removal `PE_NONNUM:` `q_BH = 0.0092`), patronymic-final Ur III seal legends (`UR3S:` `Affix_Conc_Asym = -0.359`), and Linear B (`LB_SYLL:` `Branch_H_Asym = -0.176`).
+2. **Compositional Product Grammar & Medial `ICIT:740 -> 090` Enclitic Tail (`Exp 4B`, `8A/C`, `12A`, `15C`, `17B`, `21`, `24B`):** Inside `SEAL:S`, short unmodified left headers (`ICIT:920>060`, `861/817/820`, `BNGL` `L = 1` monograms) select specific medial bridges (`ICIT:741, 002, 001`; `MI_L_imm = 0.771` vs. `MI_R_imm = 0.388` bits, `q_BH = 0.0008`), which recombine freely across sites, animal motifs, and a shared right core (`Fish` vs. `NonFish-13` sub-communities, `q_BH >= 0.0935` for grounding dependence). Unmodified medial `ICIT:740` (`n = 97`) takes a closed 1-sign enclitic tail (`46.4%` `ICIT:090` vs. `0.3%` position-matched controls, `q_BH = 0.0008`) while suppressing a second `740` (`6.2%` vs. `55.2%`, `q_BH = 0.0008`).
+3. **Register Decoupling, Diachronic Evolution & Contact-Zone Divergence (`Exp 11`, `13`, `15`–`17`, `20`, `22`, `23`):**
+   - Two-face miniature tablets (`TAB:I/B`) segregate `SEAL:S`-like issuer stems from `[Stroke 1–4]+700` measure formulas (`n_both_measure = 0`, `XOR` `q_BH = 0.0011`), clay `TAG`s mirror `SEAL:S`, `BNGL` `L = 1` bare cores project into `SEAL:S` with `92.6%` right wrappers (`q_BH = 0.0015`), and Late Harappan rectangular bar seals (`SEAL:R`, `n = 247`) eliminate `ICIT:741` (`0.0%`), swap `002 -> 013/001`, and elevate exact 28-sign `Yadav & Vahia (2011)` Table-6 compound ligatures (`26.25%` vs. `15.24%`, `q_BH = 0.0035`).
+   - External square `SEAL:S` seals (`Gonur`, `Kish`, `Salūt`) preserve domestic grammar (`60.0%` top-5 closers), whereas Tier-1 Gulf `v4` circular seals (`n = 7` `SEAL:C`, `n = 8` `+CY`) drop **both** institutional edges (`init_surprisal_S = 9.20 vs 6.26`, `final_surprisal_S = 5.43 vs 1.62`, `q_BH = 0.0054`) and surge in `ICIT:001` (`50.0%` in `C+CY`, `q_BH = 0.0054`).
+   - Post-1900 BCE Late Harappan strata and Tamil Nadu Megalithic graffiti deplete Tier-3 compounds (`q_BH = 0.0024`), falsifying multi-sign phonetic/syntactic descent (`Sulur` Dish `n_seq = 1`, `4!` `p = 0.2500`).
+4. **Honest Two-Model Frontier (`Exp 10B`, `14`, `24D`):** `Para-Munda` and `Proto-Indo-Aryan` are falsified structurally and chronologically. On `L = 4..8` open sequences, **Head-Final Agglutinative (`Proto-Dravidian` / `SOV Suffixing Isolate`)** and **Non-Linguistic Administrative Slot Code** (`Null 3`) remain tied, with zero invented phonetic readings (`GEMINI.md` Rule 1).
+
+---
+
+## Visual Overview
+
+![4-Way Bronze Age Typological Triangle and Bridge Anatomy](figures/main/fig04_proto_elamite_and_bridge_anatomy.png)
+
+![Two-Tier Contact-Zone Behavior, Anti-Pareidolia Complexity Controls, and 3-Axis Polarity](figures/main/fig05_cross_silo_bridges_and_typology.png)
+
+---
+
+## Quickstart (< 30 Seconds)
+
+```bash
+pip install -r requirements.txt
+python reproduce.py --smoke
+```
+
+- `python reproduce.py --smoke` validates all `45` JSONs (`12` under `data/`, `32` under `results/json/`, plus `results/master_experiment_registry.json`; `0` `NaN`/`Inf`), checks strict catalog prefix isolation (`validate_parsed_data.py --check-only`), audits every manuscript statistic and LaTeX/BibTeX target (`scripts/audit_manuscript_numbers.py`), and runs `pytest tests/test_release_integrity.py`.
+- `python reproduce.py --tables` deterministically regenerates all `12` table files under [`manuscript/tables/`](manuscript/tables/tab01_corpus_and_registers.md) directly from `results/json/`.
+- `python scripts/fetch_open_data.py --list` inspects all open upstream corpora and primary PDFs excluded from the Git bundle for copyright hygiene.

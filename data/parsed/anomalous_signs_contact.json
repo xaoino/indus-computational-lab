@@ -1,0 +1,140 @@
+{
+  "source": "knowledge_base/02_gulf_contact_seals_and_anomalies.md (v2 Reconciled, Part II)",
+  "record_count": 11,
+  "records": [
+    {
+      "Seal_Ref": "Laursen No. 11 (Karzakkan, Bahrain)",
+      "Anomalous_or_Rare_Sign": "Initial 'twins' (Parpola:016 variant) + random curved strokes",
+      "Description_of_Deviation": "Pseudo-Script: Only the opening right-hand 'twins' sign is recognizable; the remainder of the arc is filled with non-canonical, arbitrary strokes mimicking Indus ductus along the rim",
+      "deviation_category": "pseudo_script",
+      "mentioned_signs": [
+        "Parpola:016"
+      ],
+      "Scholarly_Interpretation": "Acculturation / Loss of Literacy: Confirms that local Dilmunites/acculturated descendants recognized the visual prestige of the 'twins' opener without full command of Indus orthography, confirming a non-Harappan linguistic milieu",
+      "Primary_Source": "Laursen 2010: 98, Fig. 1b",
+      "audit_status": "verified"
+    },
+    {
+      "Seal_Ref": "Laursen No. 56 (Karzakkan, Bahrain; Al-Sindi 1999: 160)",
+      "Anomalous_or_Rare_Sign": "Two modified 'V' signs evoking Parpola:311 (M77:342)",
+      "Description_of_Deviation": "Modified Stroke/Projection Variant + Filler: Standard homeland Parpola:311 features paired/fringed projections at the rim, whereas No. 56's two 'V' signs display single projections and are deployed purely as space-filling motifs evoking an inscription",
+      "deviation_category": "iconographic_or_graphic_filler",
+      "mentioned_signs": [
+        "Parpola:311",
+        "M77:342"
+      ],
+      "Scholarly_Interpretation": "Acculturation / Aestheticization: Graphic reinterpretation of the most visually iconic Indus grapheme (Parpola:311) stripped of its grammatical terminal function and reduced to an ornamental badge of trade authority",
+      "Primary_Source": "Laursen 2010: 98–99, Fig. 1c",
+      "audit_status": "verified"
+    },
+    {
+      "Seal_Ref": "Laursen No. 10 (Janabiyah, Bahrain)",
+      "Anomalous_or_Rare_Sign": "Parpola:016, 145, 364, 125/126/128?, 053?/060?",
+      "Description_of_Deviation": "Modified Ligature / Near Eastern Lexical Cluster: Right-hand 'man' of the 'twins' pair initially resembles 'bowman' (Parpola:038), but Parpola analyzes it as overlapping strokes of Parpola:145 (4th vertical stroke of bottom row) + roughly drawn Parpola:125 or 128; rare sequence Parpola:016–145 (paralleled only on Kalibangan sealings K-69–K-75)",
+      "deviation_category": "hapax_or_modified_ligature",
+      "mentioned_signs": [
+        "Parpola:016",
+        "Parpola:038",
+        "Parpola:145",
+        "Parpola:125"
+      ],
+      "Scholarly_Interpretation": "Acculturation / Western Trade Idiom: Parpola notes Parpola:016, 145, 364, and 125 form a diagnostic cluster strongly associated with Near Eastern trade contacts (e.g., Luristan seal No. 15 shares 016 & 364)",
+      "Primary_Source": "Parpola pers. comm. in Laursen 2010: 98 n. 2",
+      "audit_status": "verified"
+    },
+    {
+      "Seal_Ref": "Laursen No. 28 (Western Iranian Plateau; Winkelmann 1999: Abb. 2)",
+      "Anomalous_or_Rare_Sign": "Linear Elamite Text V (3 Linear Elamite signs) + altered manger (stylized tulip/flower/pomegranate)",
+      "Description_of_Deviation": "Foreign Script Substitution + Iconographic Modification: Replaces the expected Indus curved legend entirely with 3 Linear Elamite syllabograms while retaining the circular Gulf Type morphology and bull; replaces Harappan manger with a floral/pomegranate motif",
+      "deviation_category": "biscript_substitution",
+      "mentioned_signs": [],
+      "Scholarly_Interpretation": "Linear Elamite / Direct Contact: Demonstrates contemporary coexistence (c. 2200–2000 BCE) of Gulf/Indus glyptic workshops and Linear Elamite literacy; Desset [2014: 89–90] interprets the 3 LE signs as rendering the seal owner's personal name (anthroponym)",
+      "Primary_Source": "Winkelmann 1999; Laursen 2010: 111, 126; Desset 2014: 89–90; Desset et al. 2022; Fuls 2024",
+      "audit_status": "verified"
+    },
+    {
+      "Seal_Ref": "Gadd No. 1 (Ur, BM 120573 / U. 7683)",
+      "Anomalous_or_Rare_Sign": "Archaic Cuneiform (3–4 signs: sag/ka — ku/lu/ma — zi/ba — ?)",
+      "Description_of_Deviation": "Foreign Script Substitution: Standard Harappan rectangular steatite stamp seal with short-horned bull, but the upper register bears archaic Mesopotamian cuneiform instead of Indus script; boss is tubular and ungrooved",
+      "deviation_category": "biscript_substitution",
+      "mentioned_signs": [],
+      "Scholarly_Interpretation": "Cuneiform / Acculturated Meluhhan: Represents a Meluhhan or Mesopotamia-based merchant retaining an Indus stamp seal and bovine corporate emblem while switching to cuneiform for local legal legibility in Ur",
+      "Primary_Source": "Gadd 1932: 5–6; Mitchell 1986: 280–281; Parpola 1994b: 131; Frenez, Marchesi & Vidale (in press)",
+      "audit_status": "verified"
+    },
+    {
+      "Seal_Ref": "Sibri Sb-4 (Baluchistan) & Susa Text O (Louvre Sb 9382)",
+      "Anomalous_or_Rare_Sign": "Sign pair: Indus 'man' (ICIT:095) + Linear Elamite Desset Sign 2",
+      "Description_of_Deviation": "Cross-Script Graphic Hybrid: Desset Sign 2 does not exist in the canonical Indus signary; its pairing immediately left of Indus ICIT:095 occurs on both Sibri Sb-4 and Susa clay tablet Text O (which mixes Indus-style signs with 3 LE signs)",
+      "deviation_category": "biscript_substitution",
+      "mentioned_signs": [
+        "ICIT:095"
+      ],
+      "Scholarly_Interpretation": "Linear Elamite / Biscript Contact Invention: Fuls [2024] proposes an active contact-zone invention (c. 2100–1900 BCE) and suggests Susa Text O may use Indus/hybrid graphemes to write the Elamite language",
+      "Primary_Source": "Fuls 2024: 10–14, Fig. 10 (*IJAS* 14.1)",
+      "audit_status": "verified"
+    },
+    {
+      "Seal_Ref": "Jalalabad Cylinder NMI 2698 (Fars, Iran)",
+      "Anomalous_or_Rare_Sign": "Uncertain right-initial Parpola:311/312 (ICIT:740/741?) + multiple 'man'/stroke variants (Parpola:013, 031/042, 033/041)",
+      "Description_of_Deviation": "Directional Anomaly / Compound 'Man' Clustering: If the effaced right-initial sign is indeed a 'fringed V' (Parpola:311/ICIT:740), which normally terminates texts on the left, the reading direction would be reversed (L→R), or else it represents minor graphic variant Parpola:312/ICIT:741 which has distinct positional behavior; clusters multiple 'man' + stroke compounds",
+      "deviation_category": "directional_and_compound_anomaly",
+      "mentioned_signs": [
+        "Parpola:311",
+        "ICIT:740",
+        "Parpola:013",
+        "Parpola:312",
+        "ICIT:741"
+      ],
+      "Scholarly_Interpretation": "Patronymic / Gulf-Iranian Network: Vidale, Desset & Frenez [2021] link the epigraphic grammar directly to 2nd–3rd generation Bahrain Gulf Type seals (Laursen 2020), indicating an Iranian/Persian Gulf entrepreneur bridging local Halil Rud cult identity and Indus trade networks",
+      "Primary_Source": "Vidale, Desset & Frenez 2021: 274–276, Figs. 3–4",
+      "audit_status": "verified"
+    },
+    {
+      "Seal_Ref": "Laursen No. 23 (Babylon, BM 120228, Gadd No. 17)",
+      "Anomalous_or_Rare_Sign": "Doubled 'jar' sign (Parpola:311 + Parpola:311)",
+      "Description_of_Deviation": "Syntactic Anomaly (Reduplication): The canonical homeland terminal 'jar' sign (Parpola:311 / M77:342) is anomalously doubled within the inscription",
+      "deviation_category": "terminal_reduplication",
+      "mentioned_signs": [
+        "Parpola:311",
+        "M77:342"
+      ],
+      "Scholarly_Interpretation": "Foreign-Syntax Adaptation: Violates strict Indus homeland morphological closure rules, reinforcing Parpola's model of Indus signs redeployed phonetically/non-canonically in Mesopotamia",
+      "Primary_Source": "Parpola 1994b: 132; Laursen 2010: Table 1",
+      "audit_status": "verified"
+    },
+    {
+      "Seal_Ref": "Laursen No. 20 (Ur PG 401, U. 8685, Gadd No. 15)",
+      "Anomalous_or_Rare_Sign": "Scorpion placed above bull in the text/upper field",
+      "Description_of_Deviation": "Iconographic Filler Substituting/Sharing Text Field: Incorporates a Mesopotamian/Dilmunite scorpion motif directly above the Indus bull",
+      "deviation_category": "iconographic_or_graphic_filler",
+      "mentioned_signs": [],
+      "Scholarly_Interpretation": "Acculturation / Dilmun-Mesopotamian Filler: Early transitional blend of Harappan bull heraldry with Gulf/Near Eastern astral/apotropaic fillers (cf. Gadd No. 6 cylinder)",
+      "Primary_Source": "Gadd 1932: pl. III/15; Ratnagar 1981; Laursen 2010: Fig. 9/20",
+      "audit_status": "verified"
+    },
+    {
+      "Seal_Ref": "Bactrian Copper Cylinder/Token (National Museum of Finland)",
+      "Anomalous_or_Rare_Sign": "Unique ligature: Parpola:311 (\"jar\") + ultra-rare Parpola:342",
+      "Description_of_Deviation": "Hapax Ligature + Foreign Reverse: Compound ligature completely unattested in the entire Indus homeland corpus, paired on the reverse with a BMAC eagle and edge dot-in-square + 3 strokes",
+      "deviation_category": "hapax_or_modified_ligature",
+      "mentioned_signs": [
+        "Parpola:311",
+        "Parpola:342"
+      ],
+      "Scholarly_Interpretation": "Harappan–BMAC Contact Zone: Reflects localized epigraphic innovation near Shortughai/Bactria combining a core Harappan identity marker with a rare/specialized borderland grapheme",
+      "Primary_Source": "Parpola 2005 (*SAA 2001*): Fig. 9",
+      "audit_status": "verified"
+    },
+    {
+      "Seal_Ref": "Late / Epi-Dilmun Style III Seals (Al-Sindi 1999: nos. 118, 265; Kjærum 1983: no. 350)",
+      "Anomalous_or_Rare_Sign": "Linear/geometric symbolic markings, stylized palm-arrows, swastika-like arcs",
+      "Description_of_Deviation": "Post-Harappan Symbolic Pseudo-Script: Appear on uni-/bifacial Style III seals and A'ali Royal Mound pottery (c. 1850–1650 BCE) after true Indus script ceased",
+      "deviation_category": "pseudo_script",
+      "mentioned_signs": [],
+      "Scholarly_Interpretation": "Late/Post-Harappan Gujarat Inspiration: Laursen proposes a primitive royal/temple communication system inspired by Late/Post-Harappan Gujarat graffiti/potmarks rather than Mature Harappan seals",
+      "Primary_Source": "Laursen, *Symbols of Dilmun's Royal House* (Harappa.com)",
+      "audit_status": "verified"
+    }
+  ]
+}

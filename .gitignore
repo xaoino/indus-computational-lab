@@ -1,0 +1,26 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# Downloaded third-party raw corpora, PDFs & huge dumps (staged via scripts/fetch_open_data.py)
+external_corpora/
+knowledge_base/primary_pdfs/
+*.pdf
+
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/

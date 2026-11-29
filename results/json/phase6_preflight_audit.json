@@ -1,0 +1,884 @@
+{
+  "generated_utc": "2026-11-28T11:29:50.404720+00:00",
+  "unit_tests_passed": true,
+  "assertions_verified": [
+    "0_nonlinear_in_linear_corpus",
+    "seal_s_1137_pre_nl_and_1132_post_nl",
+    "0_cross_site_or_subtype_duplicate_leaks",
+    "0_truncated_multiface_icit_objects",
+    "0_m77_multiline_dot1_dot2_in_tablets",
+    "strict_prefix_isolation_and_hyb2_817_861_merge"
+  ],
+  "excluded_nonlinear_domestic_intact": [
+    {
+      "id": "110.1",
+      "site": "Chanhu-daro",
+      "region": "Lower Indus",
+      "raw_type": "SEAL",
+      "dir_clean": "BUS",
+      "seq": [
+        "ICIT:388",
+        "ICIT:003",
+        "ICIT:857",
+        "ICIT:128",
+        "ICIT:350",
+        "ICIT:310",
+        "ICIT:817",
+        "ICIT:129"
+      ]
+    },
+    {
+      "id": "120.1",
+      "site": "Chanhu-daro",
+      "region": "Lower Indus",
+      "raw_type": "ROD",
+      "dir_clean": "T/B",
+      "seq": [
+        "ICIT:540",
+        "ICIT:540",
+        "ICIT:909"
+      ]
+    },
+    {
+      "id": "1051.2",
+      "site": "Harappa",
+      "region": "Inter-Riverine",
+      "raw_type": "TAB:I",
+      "dir_clean": "SYM",
+      "seq": [
+        "ICIT:033",
+        "ICIT:033"
+      ]
+    },
+    {
+      "id": "1059.1",
+      "site": "Harappa",
+      "region": "Inter-Riverine",
+      "raw_type": "MISC",
+      "dir_clean": "SYM",
+      "seq": [
+        "ICIT:034",
+        "ICIT:033"
+      ]
+    },
+    {
+      "id": "1924.1",
+      "site": "Kalibangan",
+      "region": "Inter-Riverine",
+      "raw_type": "SEAL:CY",
+      "dir_clean": "T/B",
+      "seq": [
+        "ICIT:003",
+        "ICIT:390"
+      ]
+    },
+    {
+      "id": "1965.1",
+      "site": "Kalibangan",
+      "region": "Inter-Riverine",
+      "raw_type": "ROD",
+      "dir_clean": "T/B",
+      "seq": [
+        "ICIT:440",
+        "ICIT:032",
+        "ICIT:240",
+        "ICIT:740",
+        "ICIT:090"
+      ]
+    },
+    {
+      "id": "1965.2",
+      "site": "Kalibangan",
+      "region": "Inter-Riverine",
+      "raw_type": "ROD",
+      "dir_clean": "T/B",
+      "seq": [
+        "ICIT:575",
+        "ICIT:480"
+      ]
+    },
+    {
+      "id": "1966.1",
+      "site": "Kalibangan",
+      "region": "Inter-Riverine",
+      "raw_type": "IMPL",
+      "dir_clean": "T/B",
+      "seq": [
+        "ICIT:817",
+        "ICIT:628",
+        "ICIT:266"
+      ]
+    },
+    {
+      "id": "2362.2",
+      "site": "Mohenjo-daro",
+      "region": "Lower Indus",
+      "raw_type": "IMPL",
+      "dir_clean": "T/B",
+      "seq": [
+        "ICIT:006",
+        "ICIT:911"
+      ]
+    },
+    {
+      "id": "2370.1",
+      "site": "Mohenjo-daro",
+      "region": "Lower Indus",
+      "raw_type": "IMPL",
+      "dir_clean": "T/B",
+      "seq": [
+        "ICIT:391",
+        "ICIT:595",
+        "ICIT:850",
+        "ICIT:480",
+        "ICIT:001",
+        "ICIT:821"
+      ]
+    },
+    {
+      "id": "2370.2",
+      "site": "Mohenjo-daro",
+      "region": "Lower Indus",
+      "raw_type": "IMPL",
+      "dir_clean": "T/B",
+      "seq": [
+        "ICIT:803",
+        "ICIT:151",
+        "ICIT:004",
+        "ICIT:005",
+        "ICIT:913"
+      ]
+    },
+    {
+      "id": "2387.1",
+      "site": "Mohenjo-daro",
+      "region": "Lower Indus",
+      "raw_type": "SEAL:S",
+      "dir_clean": "SYM",
+      "seq": [
+        "ICIT:003",
+        "ICIT:003"
+      ]
+    },
+    {
+      "id": "2421.1",
+      "site": "Mohenjo-daro",
+      "region": "Lower Indus",
+      "raw_type": "IMPL",
+      "dir_clean": "T/B",
+      "seq": [
+        "ICIT:817",
+        "ICIT:002",
+        "ICIT:645",
+        "ICIT:017",
+        "ICIT:898"
+      ]
+    },
+    {
+      "id": "2594.1",
+      "site": "Mohenjo-daro",
+      "region": "Lower Indus",
+      "raw_type": "SEAL:S",
+      "dir_clean": "BUS",
+      "seq": [
+        "ICIT:350",
+        "ICIT:309",
+        "ICIT:374",
+        "ICIT:002",
+        "ICIT:235",
+        "ICIT:590",
+        "ICIT:390",
+        "ICIT:740"
+      ]
+    },
+    {
+      "id": "2977.1",
+      "site": "Mohenjo-daro",
+      "region": "Lower Indus",
+      "raw_type": "SEAL:C",
+      "dir_clean": "BUS",
+      "seq": [
+        "ICIT:700",
+        "ICIT:003",
+        "ICIT:692",
+        "ICIT:900",
+        "ICIT:003",
+        "ICIT:140",
+        "ICIT:592",
+        "ICIT:400"
+      ]
+    },
+    {
+      "id": "3297.1",
+      "site": "Mohenjo-daro",
+      "region": "Lower Indus",
+      "raw_type": "SEAL:S",
+      "dir_clean": "BUS",
+      "seq": [
+        "ICIT:032",
+        "ICIT:706",
+        "ICIT:742",
+        "ICIT:350",
+        "ICIT:463",
+        "ICIT:798",
+        "ICIT:740"
+      ]
+    },
+    {
+      "id": "3530.1",
+      "site": "Mohenjo-daro",
+      "region": "Lower Indus",
+      "raw_type": "SEAL:S",
+      "dir_clean": "T/B",
+      "seq": [
+        "ICIT:403",
+        "ICIT:390"
+      ]
+    },
+    {
+      "id": "3858.1",
+      "site": "Nindowari-damb",
+      "region": "Iranian Plateau",
+      "raw_type": "SEAL:S",
+      "dir_clean": "BUS",
+      "seq": [
+        "ICIT:257",
+        "ICIT:060",
+        "ICIT:026",
+        "ICIT:760",
+        "ICIT:740",
+        "ICIT:066",
+        "ICIT:632",
+        "ICIT:220",
+        "ICIT:817"
+      ]
+    },
+    {
+      "id": "4144.1",
+      "site": "Harappa",
+      "region": "Inter-Riverine",
+      "raw_type": "MISC",
+      "dir_clean": "T/B",
+      "seq": [
+        "ICIT:904",
+        "ICIT:003"
+      ]
+    },
+    {
+      "id": "5242.2",
+      "site": "Lakhanjo-daro",
+      "region": "Lower Indus",
+      "raw_type": "TAB:B",
+      "dir_clean": "SYM",
+      "seq": [
+        "ICIT:382",
+        "ICIT:382",
+        "ICIT:382"
+      ]
+    },
+    {
+      "id": "5290.1",
+      "site": "Kalibangan",
+      "region": "Inter-Riverine",
+      "raw_type": "POT:T:g",
+      "dir_clean": "SYM",
+      "seq": [
+        "ICIT:031",
+        "ICIT:032"
+      ]
+    },
+    {
+      "id": "5308.1",
+      "site": "Kalibangan",
+      "region": "Inter-Riverine",
+      "raw_type": "POT:T:g",
+      "dir_clean": "SYM",
+      "seq": [
+        "ICIT:033",
+        "ICIT:033",
+        "ICIT:034"
+      ]
+    }
+  ],
+  "icit_artifact_classes_raw": {
+    "SEAL:S": {
+      "full_count": 1225,
+      "dedup_global_count": 1132,
+      "dedup_L1": 43,
+      "dedup_L2_plus": 1089,
+      "dedup_mean_L": 4.627208480565371,
+      "dedup_max_L": 13,
+      "power_tier": "POWERED (n>=15)"
+    },
+    "TAB:B": {
+      "full_count": 773,
+      "dedup_global_count": 335,
+      "dedup_L1": 17,
+      "dedup_L2_plus": 318,
+      "dedup_mean_L": 3.7134328358208957,
+      "dedup_max_L": 11,
+      "power_tier": "POWERED (n>=15)"
+    },
+    "TAB:I": {
+      "full_count": 577,
+      "dedup_global_count": 194,
+      "dedup_L1": 6,
+      "dedup_L2_plus": 188,
+      "dedup_mean_L": 3.1237113402061856,
+      "dedup_max_L": 7,
+      "power_tier": "POWERED (n>=15)"
+    },
+    "POT": {
+      "full_count": 287,
+      "dedup_global_count": 146,
+      "dedup_L1": 46,
+      "dedup_L2_plus": 100,
+      "dedup_mean_L": 2.0205479452054793,
+      "dedup_max_L": 6,
+      "power_tier": "POWERED (n>=15)"
+    },
+    "SEAL:R": {
+      "full_count": 255,
+      "dedup_global_count": 247,
+      "dedup_L1": 7,
+      "dedup_L2_plus": 240,
+      "dedup_mean_L": 4.854251012145749,
+      "dedup_max_L": 13,
+      "power_tier": "POWERED (n>=15)"
+    },
+    "TAB:C": {
+      "full_count": 196,
+      "dedup_global_count": 68,
+      "dedup_L1": 11,
+      "dedup_L2_plus": 57,
+      "dedup_mean_L": 4.073529411764706,
+      "dedup_max_L": 8,
+      "power_tier": "POWERED (n>=15)"
+    },
+    "TAG": {
+      "full_count": 77,
+      "dedup_global_count": 41,
+      "dedup_L1": 1,
+      "dedup_L2_plus": 40,
+      "dedup_mean_L": 4.170731707317073,
+      "dedup_max_L": 8,
+      "power_tier": "POWERED (n>=15)"
+    },
+    "MISC": {
+      "full_count": 47,
+      "dedup_global_count": 35,
+      "dedup_L1": 19,
+      "dedup_L2_plus": 16,
+      "dedup_mean_L": 2.142857142857143,
+      "dedup_max_L": 9,
+      "power_tier": "POWERED (n>=15)"
+    },
+    "BNGL": {
+      "full_count": 42,
+      "dedup_global_count": 31,
+      "dedup_L1": 10,
+      "dedup_L2_plus": 21,
+      "dedup_mean_L": 2.064516129032258,
+      "dedup_max_L": 5,
+      "power_tier": "POWERED (n>=15)"
+    },
+    "ROD": {
+      "full_count": 20,
+      "dedup_global_count": 17,
+      "dedup_L1": 2,
+      "dedup_L2_plus": 15,
+      "dedup_mean_L": 3.176470588235294,
+      "dedup_max_L": 5,
+      "power_tier": "POWERED (n>=15)"
+    },
+    "SEAL": {
+      "full_count": 14,
+      "dedup_global_count": 14,
+      "dedup_L1": 1,
+      "dedup_L2_plus": 13,
+      "dedup_mean_L": 3.5714285714285716,
+      "dedup_max_L": 7,
+      "power_tier": "DESCRIPTIVE_UNDERPOWERED (5<=n<15)"
+    },
+    "IMPL": {
+      "full_count": 11,
+      "dedup_global_count": 7,
+      "dedup_L1": 1,
+      "dedup_L2_plus": 6,
+      "dedup_mean_L": 3.857142857142857,
+      "dedup_max_L": 8,
+      "power_tier": "DESCRIPTIVE_UNDERPOWERED (5<=n<15)"
+    },
+    "SEAL:C": {
+      "full_count": 4,
+      "dedup_global_count": 4,
+      "dedup_L1": 1,
+      "dedup_L2_plus": 3,
+      "dedup_mean_L": 3.0,
+      "dedup_max_L": 5,
+      "power_tier": "SPARSE (n<5)"
+    },
+    "SEAL:CY": {
+      "full_count": 3,
+      "dedup_global_count": 3,
+      "dedup_L1": 0,
+      "dedup_L2_plus": 3,
+      "dedup_mean_L": 4.333333333333333,
+      "dedup_max_L": 7,
+      "power_tier": "SPARSE (n<5)"
+    },
+    "BEAD": {
+      "full_count": 2,
+      "dedup_global_count": 2,
+      "dedup_L1": 2,
+      "dedup_L2_plus": 0,
+      "dedup_mean_L": 1.0,
+      "dedup_max_L": 1,
+      "power_tier": "SPARSE (n<5)"
+    },
+    "SEAL:L": {
+      "full_count": 1,
+      "dedup_global_count": 1,
+      "dedup_L1": 0,
+      "dedup_L2_plus": 1,
+      "dedup_mean_L": 5.0,
+      "dedup_max_L": 5,
+      "power_tier": "SPARSE (n<5)"
+    }
+  },
+  "icit_artifact_classes_hyb": {
+    "SEAL:S": {
+      "full_count": 1225,
+      "dedup_global_count": 1128,
+      "dedup_L1": 43,
+      "dedup_L2_plus": 1085,
+      "dedup_mean_L": 4.632978723404255,
+      "dedup_max_L": 13,
+      "power_tier": "POWERED (n>=15)"
+    },
+    "TAB:B": {
+      "full_count": 773,
+      "dedup_global_count": 334,
+      "dedup_L1": 17,
+      "dedup_L2_plus": 317,
+      "dedup_mean_L": 3.718562874251497,
+      "dedup_max_L": 11,
+      "power_tier": "POWERED (n>=15)"
+    },
+    "TAB:I": {
+      "full_count": 577,
+      "dedup_global_count": 191,
+      "dedup_L1": 6,
+      "dedup_L2_plus": 185,
+      "dedup_mean_L": 3.130890052356021,
+      "dedup_max_L": 7,
+      "power_tier": "POWERED (n>=15)"
+    },
+    "POT": {
+      "full_count": 287,
+      "dedup_global_count": 146,
+      "dedup_L1": 46,
+      "dedup_L2_plus": 100,
+      "dedup_mean_L": 2.0205479452054793,
+      "dedup_max_L": 6,
+      "power_tier": "POWERED (n>=15)"
+    },
+    "SEAL:R": {
+      "full_count": 255,
+      "dedup_global_count": 246,
+      "dedup_L1": 7,
+      "dedup_L2_plus": 239,
+      "dedup_mean_L": 4.857723577235772,
+      "dedup_max_L": 13,
+      "power_tier": "POWERED (n>=15)"
+    },
+    "TAB:C": {
+      "full_count": 196,
+      "dedup_global_count": 67,
+      "dedup_L1": 11,
+      "dedup_L2_plus": 56,
+      "dedup_mean_L": 4.059701492537314,
+      "dedup_max_L": 8,
+      "power_tier": "POWERED (n>=15)"
+    },
+    "TAG": {
+      "full_count": 77,
+      "dedup_global_count": 41,
+      "dedup_L1": 1,
+      "dedup_L2_plus": 40,
+      "dedup_mean_L": 4.170731707317073,
+      "dedup_max_L": 8,
+      "power_tier": "POWERED (n>=15)"
+    },
+    "MISC": {
+      "full_count": 47,
+      "dedup_global_count": 35,
+      "dedup_L1": 19,
+      "dedup_L2_plus": 16,
+      "dedup_mean_L": 2.142857142857143,
+      "dedup_max_L": 9,
+      "power_tier": "POWERED (n>=15)"
+    },
+    "BNGL": {
+      "full_count": 42,
+      "dedup_global_count": 31,
+      "dedup_L1": 10,
+      "dedup_L2_plus": 21,
+      "dedup_mean_L": 2.064516129032258,
+      "dedup_max_L": 5,
+      "power_tier": "POWERED (n>=15)"
+    },
+    "ROD": {
+      "full_count": 20,
+      "dedup_global_count": 17,
+      "dedup_L1": 2,
+      "dedup_L2_plus": 15,
+      "dedup_mean_L": 3.176470588235294,
+      "dedup_max_L": 5,
+      "power_tier": "POWERED (n>=15)"
+    },
+    "SEAL": {
+      "full_count": 14,
+      "dedup_global_count": 14,
+      "dedup_L1": 1,
+      "dedup_L2_plus": 13,
+      "dedup_mean_L": 3.5714285714285716,
+      "dedup_max_L": 7,
+      "power_tier": "DESCRIPTIVE_UNDERPOWERED (5<=n<15)"
+    },
+    "IMPL": {
+      "full_count": 11,
+      "dedup_global_count": 7,
+      "dedup_L1": 1,
+      "dedup_L2_plus": 6,
+      "dedup_mean_L": 3.857142857142857,
+      "dedup_max_L": 8,
+      "power_tier": "DESCRIPTIVE_UNDERPOWERED (5<=n<15)"
+    },
+    "SEAL:C": {
+      "full_count": 4,
+      "dedup_global_count": 4,
+      "dedup_L1": 1,
+      "dedup_L2_plus": 3,
+      "dedup_mean_L": 3.0,
+      "dedup_max_L": 5,
+      "power_tier": "SPARSE (n<5)"
+    },
+    "SEAL:CY": {
+      "full_count": 3,
+      "dedup_global_count": 3,
+      "dedup_L1": 0,
+      "dedup_L2_plus": 3,
+      "dedup_mean_L": 4.333333333333333,
+      "dedup_max_L": 7,
+      "power_tier": "SPARSE (n<5)"
+    },
+    "BEAD": {
+      "full_count": 2,
+      "dedup_global_count": 2,
+      "dedup_L1": 2,
+      "dedup_L2_plus": 0,
+      "dedup_mean_L": 1.0,
+      "dedup_max_L": 1,
+      "power_tier": "SPARSE (n<5)"
+    },
+    "SEAL:L": {
+      "full_count": 1,
+      "dedup_global_count": 1,
+      "dedup_L1": 0,
+      "dedup_L2_plus": 1,
+      "dedup_mean_L": 5.0,
+      "dedup_max_L": 5,
+      "power_tier": "SPARSE (n<5)"
+    }
+  },
+  "icit_artifact_classes_hyb2": {
+    "SEAL:S": {
+      "full_count": 1225,
+      "dedup_global_count": 1118,
+      "dedup_L1": 43,
+      "dedup_L2_plus": 1075,
+      "dedup_mean_L": 4.629695885509839,
+      "dedup_max_L": 13,
+      "power_tier": "POWERED (n>=15)"
+    },
+    "TAB:B": {
+      "full_count": 773,
+      "dedup_global_count": 334,
+      "dedup_L1": 17,
+      "dedup_L2_plus": 317,
+      "dedup_mean_L": 3.718562874251497,
+      "dedup_max_L": 11,
+      "power_tier": "POWERED (n>=15)"
+    },
+    "TAB:I": {
+      "full_count": 577,
+      "dedup_global_count": 191,
+      "dedup_L1": 6,
+      "dedup_L2_plus": 185,
+      "dedup_mean_L": 3.130890052356021,
+      "dedup_max_L": 7,
+      "power_tier": "POWERED (n>=15)"
+    },
+    "POT": {
+      "full_count": 287,
+      "dedup_global_count": 146,
+      "dedup_L1": 46,
+      "dedup_L2_plus": 100,
+      "dedup_mean_L": 2.0205479452054793,
+      "dedup_max_L": 6,
+      "power_tier": "POWERED (n>=15)"
+    },
+    "SEAL:R": {
+      "full_count": 255,
+      "dedup_global_count": 246,
+      "dedup_L1": 7,
+      "dedup_L2_plus": 239,
+      "dedup_mean_L": 4.857723577235772,
+      "dedup_max_L": 13,
+      "power_tier": "POWERED (n>=15)"
+    },
+    "TAB:C": {
+      "full_count": 196,
+      "dedup_global_count": 67,
+      "dedup_L1": 11,
+      "dedup_L2_plus": 56,
+      "dedup_mean_L": 4.059701492537314,
+      "dedup_max_L": 8,
+      "power_tier": "POWERED (n>=15)"
+    },
+    "TAG": {
+      "full_count": 77,
+      "dedup_global_count": 41,
+      "dedup_L1": 1,
+      "dedup_L2_plus": 40,
+      "dedup_mean_L": 4.170731707317073,
+      "dedup_max_L": 8,
+      "power_tier": "POWERED (n>=15)"
+    },
+    "MISC": {
+      "full_count": 47,
+      "dedup_global_count": 35,
+      "dedup_L1": 19,
+      "dedup_L2_plus": 16,
+      "dedup_mean_L": 2.142857142857143,
+      "dedup_max_L": 9,
+      "power_tier": "POWERED (n>=15)"
+    },
+    "BNGL": {
+      "full_count": 42,
+      "dedup_global_count": 31,
+      "dedup_L1": 10,
+      "dedup_L2_plus": 21,
+      "dedup_mean_L": 2.064516129032258,
+      "dedup_max_L": 5,
+      "power_tier": "POWERED (n>=15)"
+    },
+    "ROD": {
+      "full_count": 20,
+      "dedup_global_count": 17,
+      "dedup_L1": 2,
+      "dedup_L2_plus": 15,
+      "dedup_mean_L": 3.176470588235294,
+      "dedup_max_L": 5,
+      "power_tier": "POWERED (n>=15)"
+    },
+    "SEAL": {
+      "full_count": 14,
+      "dedup_global_count": 14,
+      "dedup_L1": 1,
+      "dedup_L2_plus": 13,
+      "dedup_mean_L": 3.5714285714285716,
+      "dedup_max_L": 7,
+      "power_tier": "DESCRIPTIVE_UNDERPOWERED (5<=n<15)"
+    },
+    "IMPL": {
+      "full_count": 11,
+      "dedup_global_count": 7,
+      "dedup_L1": 1,
+      "dedup_L2_plus": 6,
+      "dedup_mean_L": 3.857142857142857,
+      "dedup_max_L": 8,
+      "power_tier": "DESCRIPTIVE_UNDERPOWERED (5<=n<15)"
+    },
+    "SEAL:C": {
+      "full_count": 4,
+      "dedup_global_count": 4,
+      "dedup_L1": 1,
+      "dedup_L2_plus": 3,
+      "dedup_mean_L": 3.0,
+      "dedup_max_L": 5,
+      "power_tier": "SPARSE (n<5)"
+    },
+    "SEAL:CY": {
+      "full_count": 3,
+      "dedup_global_count": 3,
+      "dedup_L1": 0,
+      "dedup_L2_plus": 3,
+      "dedup_mean_L": 4.333333333333333,
+      "dedup_max_L": 7,
+      "power_tier": "SPARSE (n<5)"
+    },
+    "BEAD": {
+      "full_count": 2,
+      "dedup_global_count": 2,
+      "dedup_L1": 2,
+      "dedup_L2_plus": 0,
+      "dedup_mean_L": 1.0,
+      "dedup_max_L": 1,
+      "power_tier": "SPARSE (n<5)"
+    },
+    "SEAL:L": {
+      "full_count": 1,
+      "dedup_global_count": 1,
+      "dedup_L1": 0,
+      "dedup_L2_plus": 1,
+      "dedup_mean_L": 5.0,
+      "dedup_max_L": 5,
+      "power_tier": "SPARSE (n<5)"
+    }
+  },
+  "pot_subtypes_raw": {
+    "POT:M": {
+      "full": 3,
+      "dedup": 2,
+      "L1": 2,
+      "L2_plus": 0
+    },
+    "POT:T:g": {
+      "full": 227,
+      "dedup": 112,
+      "L1": 38,
+      "L2_plus": 74
+    },
+    "POT:T:p": {
+      "full": 6,
+      "dedup": 6,
+      "L1": 3,
+      "L2_plus": 3
+    },
+    "POT:T:s": {
+      "full": 50,
+      "dedup": 27,
+      "L1": 5,
+      "L2_plus": 22
+    },
+    "POsT:T:g": {
+      "full": 1,
+      "dedup": 1,
+      "L1": 0,
+      "L2_plus": 1
+    }
+  },
+  "icit_multiface_intact": {
+    "2face_full": 491,
+    "2face_dedup": 375,
+    "2face_types_full": {
+      "SEAL:S": 15,
+      "TAB:B": 239,
+      "TAB:I": 191,
+      "SEAL:R": 7,
+      "SEAL:CY": 1,
+      "POT": 2,
+      "TAB:C": 33,
+      "MISC": 1,
+      "BNGL": 1,
+      "IMPL": 1
+    },
+    "2face_types_dedup": {
+      "SEAL:S": 15,
+      "TAB:B": 196,
+      "TAB:I": 132,
+      "SEAL:R": 5,
+      "SEAL:CY": 1,
+      "POT": 2,
+      "TAB:C": 21,
+      "MISC": 1,
+      "BNGL": 1,
+      "IMPL": 1
+    },
+    "2face_mound_provenance_full": {
+      "Site:Farmana": 1,
+      "Harappa:Unrecorded": 79,
+      "Harappa:Mound_F": 160,
+      "Harappa:Mound_AB": 10,
+      "Harappa:Mound_E": 130,
+      "Harappa:Mound_ET": 10,
+      "Harappa:Mound_D": 24,
+      "Harappa:Mound_H": 3,
+      "Harappa:Other(J-)": 1,
+      "Harappa:Mound_G": 1,
+      "Site:Kalibangan": 2,
+      "Site:Mohenjo-daro": 68,
+      "Site:Kanmer": 1,
+      "Site:Rajanpur": 1
+    },
+    "3face_full": 37,
+    "3face_dedup": 17,
+    "3face_types_full": {
+      "TAB:I": 30,
+      "TAB:B": 7
+    },
+    "3face_types_dedup": {
+      "TAB:I": 11,
+      "TAB:B": 6
+    },
+    "3face_mound_provenance_full": {
+      "Harappa:Mound_F": 4,
+      "Harappa:Mound_E": 27,
+      "Harappa:Unrecorded": 3,
+      "Site:Mohenjo-daro": 3
+    },
+    "4plus_full": 0
+  },
+  "m77_clean_counts": {
+    "multiline_1side_objs": 107,
+    "single_face_0_damaged": 460,
+    "single_face_0_intact": 1550,
+    "multiline_1side_intact_objs": 82,
+    "tablets_2face_intact": 351,
+    "single_dot10_intact": 235,
+    "mixed_or_subface_multiface_objs": 13,
+    "multiface_damaged_objs": 155,
+    "prisms_3side_intact": 18,
+    "external_objs": 17,
+    "single_face_0_dedup": 1331,
+    "tablets_2face_dedup": 245,
+    "prisms_3side_dedup": 14,
+    "external_intact_faces": 14,
+    "provenance_note": "Raw M77 CSV sets site='unknown' and object_type='unknown' for all 3,573 rows."
+  },
+  "staged_linguistic_comparanda": {
+    "positive_control_data_open_files": {
+      "dcs_SHA256SUMS": 58983,
+      "m77_line_length_distribution.json": 292,
+      "oracc_SHA256SUMS": 554
+    },
+    "oracc_akkadian_raw_staged": false,
+    "dcs_sanskrit_raw_staged": false,
+    "note": "positive_control/data_open contains only SHA256SUMS and m77_line_length_distribution.json; raw ORACC and DCS sequences are not locally staged. Short-text comparanda wiki_titles_{sa,ta,fi}.txt (6,000 titles each) ARE locally staged under data_open/comparanda_short/.",
+    "staged_short_comparanda": {
+      "wiki_titles_sa": {
+        "exists": true,
+        "path": "external_corpora/indus-valley-script/data_open/comparanda_short/wiki_titles_sa.txt",
+        "n_lines": 6000,
+        "mean_words": 1.5928333333333333,
+        "n_ge2_words": 2451
+      },
+      "wiki_titles_ta": {
+        "exists": true,
+        "path": "external_corpora/indus-valley-script/data_open/comparanda_short/wiki_titles_ta.txt",
+        "n_lines": 6000,
+        "mean_words": 2.383166666666667,
+        "n_ge2_words": 4950
+      },
+      "wiki_titles_fi": {
+        "exists": true,
+        "path": "external_corpora/indus-valley-script/data_open/comparanda_short/wiki_titles_fi.txt",
+        "n_lines": 6000,
+        "mean_words": 2.079833333333333,
+        "n_ge2_words": 4316
+      }
+    }
+  }
+}

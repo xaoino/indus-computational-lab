@@ -1,0 +1,2696 @@
+{
+  "metadata": {
+    "script": "scripts/phase8_stratigraphy_audit.py",
+    "note": "Harappa HARP `time` and Mohenjo-daro `period` strictly separated; dedup applied within artifact class.",
+    "power_threshold_n": 15
+  },
+  "class_totals": {
+    "SEAL:S": {
+      "raw": 1225,
+      "dedup_Lge1": 1132,
+      "dedup_Lge2": 1089
+    },
+    "SEAL:R": {
+      "raw": 255,
+      "dedup_Lge1": 247,
+      "dedup_Lge2": 240
+    },
+    "TAB:I": {
+      "raw": 577,
+      "dedup_Lge1": 194,
+      "dedup_Lge2": 188
+    },
+    "TAB:B": {
+      "raw": 773,
+      "dedup_Lge1": 335,
+      "dedup_Lge2": 318
+    },
+    "TAB:C": {
+      "raw": 196,
+      "dedup_Lge1": 68,
+      "dedup_Lge2": 57
+    },
+    "POT": {
+      "raw": 287,
+      "dedup_Lge1": 146,
+      "dedup_Lge2": 100
+    },
+    "POT:T:g": {
+      "raw": 227,
+      "dedup_Lge1": 112,
+      "dedup_Lge2": 74
+    },
+    "POT:T:s": {
+      "raw": 50,
+      "dedup_Lge1": 27,
+      "dedup_Lge2": 22
+    },
+    "BNGL": {
+      "raw": 42,
+      "dedup_Lge1": 31,
+      "dedup_Lge2": 21
+    }
+  },
+  "harappa_grouped_time": {
+    "SEAL:S": {
+      "Period 1-2": {
+        "raw": 0,
+        "dedup_Lge1": 0,
+        "dedup_Lge2": 0,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 3A": {
+        "raw": 0,
+        "dedup_Lge1": 0,
+        "dedup_Lge2": 0,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 3B": {
+        "raw": 5,
+        "dedup_Lge1": 4,
+        "dedup_Lge2": 4,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 3B/C": {
+        "raw": 45,
+        "dedup_Lge1": 44,
+        "dedup_Lge2": 43,
+        "power_Lge2": "POWERED (n >= 15)",
+        "power_Lge1": "POWERED (n >= 15)"
+      },
+      "Period 3C": {
+        "raw": 93,
+        "dedup_Lge1": 89,
+        "dedup_Lge2": 88,
+        "power_Lge2": "POWERED (n >= 15)",
+        "power_Lge1": "POWERED (n >= 15)"
+      },
+      "Period 4+": {
+        "raw": 4,
+        "dedup_Lge1": 4,
+        "dedup_Lge2": 4,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Other_Time": {
+        "raw": 0,
+        "dedup_Lge1": 0,
+        "dedup_Lge2": 0,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Unrecorded": {
+        "raw": 53,
+        "dedup_Lge1": 50,
+        "dedup_Lge2": 48,
+        "power_Lge2": "POWERED (n >= 15)",
+        "power_Lge1": "POWERED (n >= 15)"
+      }
+    },
+    "SEAL:R": {
+      "Period 1-2": {
+        "raw": 0,
+        "dedup_Lge1": 0,
+        "dedup_Lge2": 0,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 3A": {
+        "raw": 0,
+        "dedup_Lge1": 0,
+        "dedup_Lge2": 0,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 3B": {
+        "raw": 0,
+        "dedup_Lge1": 0,
+        "dedup_Lge2": 0,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 3B/C": {
+        "raw": 14,
+        "dedup_Lge1": 12,
+        "dedup_Lge2": 11,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 3C": {
+        "raw": 29,
+        "dedup_Lge1": 28,
+        "dedup_Lge2": 26,
+        "power_Lge2": "POWERED (n >= 15)",
+        "power_Lge1": "POWERED (n >= 15)"
+      },
+      "Period 4+": {
+        "raw": 4,
+        "dedup_Lge1": 4,
+        "dedup_Lge2": 4,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Other_Time": {
+        "raw": 0,
+        "dedup_Lge1": 0,
+        "dedup_Lge2": 0,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Unrecorded": {
+        "raw": 21,
+        "dedup_Lge1": 20,
+        "dedup_Lge2": 20,
+        "power_Lge2": "POWERED (n >= 15)",
+        "power_Lge1": "POWERED (n >= 15)"
+      }
+    },
+    "TAB:I": {
+      "Period 1-2": {
+        "raw": 0,
+        "dedup_Lge1": 0,
+        "dedup_Lge2": 0,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 3A": {
+        "raw": 0,
+        "dedup_Lge1": 0,
+        "dedup_Lge2": 0,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 3B": {
+        "raw": 49,
+        "dedup_Lge1": 13,
+        "dedup_Lge2": 12,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 3B/C": {
+        "raw": 267,
+        "dedup_Lge1": 84,
+        "dedup_Lge2": 82,
+        "power_Lge2": "POWERED (n >= 15)",
+        "power_Lge1": "POWERED (n >= 15)"
+      },
+      "Period 3C": {
+        "raw": 95,
+        "dedup_Lge1": 38,
+        "dedup_Lge2": 38,
+        "power_Lge2": "POWERED (n >= 15)",
+        "power_Lge1": "POWERED (n >= 15)"
+      },
+      "Period 4+": {
+        "raw": 2,
+        "dedup_Lge1": 2,
+        "dedup_Lge2": 2,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Other_Time": {
+        "raw": 60,
+        "dedup_Lge1": 5,
+        "dedup_Lge2": 5,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Unrecorded": {
+        "raw": 89,
+        "dedup_Lge1": 41,
+        "dedup_Lge2": 40,
+        "power_Lge2": "POWERED (n >= 15)",
+        "power_Lge1": "POWERED (n >= 15)"
+      }
+    },
+    "TAB:B": {
+      "Period 1-2": {
+        "raw": 0,
+        "dedup_Lge1": 0,
+        "dedup_Lge2": 0,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 3A": {
+        "raw": 0,
+        "dedup_Lge1": 0,
+        "dedup_Lge2": 0,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 3B": {
+        "raw": 50,
+        "dedup_Lge1": 12,
+        "dedup_Lge2": 12,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 3B/C": {
+        "raw": 231,
+        "dedup_Lge1": 109,
+        "dedup_Lge2": 106,
+        "power_Lge2": "POWERED (n >= 15)",
+        "power_Lge1": "POWERED (n >= 15)"
+      },
+      "Period 3C": {
+        "raw": 135,
+        "dedup_Lge1": 56,
+        "dedup_Lge2": 54,
+        "power_Lge2": "POWERED (n >= 15)",
+        "power_Lge1": "POWERED (n >= 15)"
+      },
+      "Period 4+": {
+        "raw": 10,
+        "dedup_Lge1": 5,
+        "dedup_Lge2": 5,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Other_Time": {
+        "raw": 27,
+        "dedup_Lge1": 11,
+        "dedup_Lge2": 11,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Unrecorded": {
+        "raw": 214,
+        "dedup_Lge1": 82,
+        "dedup_Lge2": 76,
+        "power_Lge2": "POWERED (n >= 15)",
+        "power_Lge1": "POWERED (n >= 15)"
+      }
+    },
+    "TAB:C": {
+      "Period 1-2": {
+        "raw": 0,
+        "dedup_Lge1": 0,
+        "dedup_Lge2": 0,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 3A": {
+        "raw": 0,
+        "dedup_Lge1": 0,
+        "dedup_Lge2": 0,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 3B": {
+        "raw": 0,
+        "dedup_Lge1": 0,
+        "dedup_Lge2": 0,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 3B/C": {
+        "raw": 0,
+        "dedup_Lge1": 0,
+        "dedup_Lge2": 0,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 3C": {
+        "raw": 0,
+        "dedup_Lge1": 0,
+        "dedup_Lge2": 0,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 4+": {
+        "raw": 0,
+        "dedup_Lge1": 0,
+        "dedup_Lge2": 0,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Other_Time": {
+        "raw": 0,
+        "dedup_Lge1": 0,
+        "dedup_Lge2": 0,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Unrecorded": {
+        "raw": 0,
+        "dedup_Lge1": 0,
+        "dedup_Lge2": 0,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      }
+    },
+    "POT": {
+      "Period 1-2": {
+        "raw": 24,
+        "dedup_Lge1": 7,
+        "dedup_Lge2": 4,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 3A": {
+        "raw": 0,
+        "dedup_Lge1": 0,
+        "dedup_Lge2": 0,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 3B": {
+        "raw": 1,
+        "dedup_Lge1": 0,
+        "dedup_Lge2": 0,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 3B/C": {
+        "raw": 0,
+        "dedup_Lge1": 0,
+        "dedup_Lge2": 0,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 3C": {
+        "raw": 31,
+        "dedup_Lge1": 11,
+        "dedup_Lge2": 6,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 4+": {
+        "raw": 0,
+        "dedup_Lge1": 0,
+        "dedup_Lge2": 0,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Other_Time": {
+        "raw": 65,
+        "dedup_Lge1": 19,
+        "dedup_Lge2": 9,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "POWERED (n >= 15)"
+      },
+      "Unrecorded": {
+        "raw": 64,
+        "dedup_Lge1": 29,
+        "dedup_Lge2": 20,
+        "power_Lge2": "POWERED (n >= 15)",
+        "power_Lge1": "POWERED (n >= 15)"
+      }
+    },
+    "POT:T:g": {
+      "Period 1-2": {
+        "raw": 24,
+        "dedup_Lge1": 7,
+        "dedup_Lge2": 4,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 3A": {
+        "raw": 0,
+        "dedup_Lge1": 0,
+        "dedup_Lge2": 0,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 3B": {
+        "raw": 1,
+        "dedup_Lge1": 0,
+        "dedup_Lge2": 0,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 3B/C": {
+        "raw": 0,
+        "dedup_Lge1": 0,
+        "dedup_Lge2": 0,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 3C": {
+        "raw": 5,
+        "dedup_Lge1": 1,
+        "dedup_Lge2": 1,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 4+": {
+        "raw": 0,
+        "dedup_Lge1": 0,
+        "dedup_Lge2": 0,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Other_Time": {
+        "raw": 65,
+        "dedup_Lge1": 19,
+        "dedup_Lge2": 9,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "POWERED (n >= 15)"
+      },
+      "Unrecorded": {
+        "raw": 47,
+        "dedup_Lge1": 18,
+        "dedup_Lge2": 11,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "POWERED (n >= 15)"
+      }
+    },
+    "POT:T:s": {
+      "Period 1-2": {
+        "raw": 0,
+        "dedup_Lge1": 0,
+        "dedup_Lge2": 0,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 3A": {
+        "raw": 0,
+        "dedup_Lge1": 0,
+        "dedup_Lge2": 0,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 3B": {
+        "raw": 0,
+        "dedup_Lge1": 0,
+        "dedup_Lge2": 0,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 3B/C": {
+        "raw": 0,
+        "dedup_Lge1": 0,
+        "dedup_Lge2": 0,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 3C": {
+        "raw": 26,
+        "dedup_Lge1": 10,
+        "dedup_Lge2": 5,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 4+": {
+        "raw": 0,
+        "dedup_Lge1": 0,
+        "dedup_Lge2": 0,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Other_Time": {
+        "raw": 0,
+        "dedup_Lge1": 0,
+        "dedup_Lge2": 0,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Unrecorded": {
+        "raw": 13,
+        "dedup_Lge1": 8,
+        "dedup_Lge2": 8,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      }
+    },
+    "BNGL": {
+      "Period 1-2": {
+        "raw": 0,
+        "dedup_Lge1": 0,
+        "dedup_Lge2": 0,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 3A": {
+        "raw": 0,
+        "dedup_Lge1": 0,
+        "dedup_Lge2": 0,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 3B": {
+        "raw": 0,
+        "dedup_Lge1": 0,
+        "dedup_Lge2": 0,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 3B/C": {
+        "raw": 1,
+        "dedup_Lge1": 0,
+        "dedup_Lge2": 0,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 3C": {
+        "raw": 2,
+        "dedup_Lge1": 2,
+        "dedup_Lge2": 2,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 4+": {
+        "raw": 0,
+        "dedup_Lge1": 0,
+        "dedup_Lge2": 0,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Other_Time": {
+        "raw": 0,
+        "dedup_Lge1": 0,
+        "dedup_Lge2": 0,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Unrecorded": {
+        "raw": 2,
+        "dedup_Lge1": 1,
+        "dedup_Lge2": 0,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      }
+    }
+  },
+  "harappa_fine_time": {
+    "SEAL:S": {
+      "-": {
+        "raw": 53,
+        "dedup_Lge1": 50,
+        "dedup_Lge2": 48,
+        "power_Lge2": "POWERED (n >= 15)"
+      },
+      "Period 3B": {
+        "raw": 4,
+        "dedup_Lge1": 3,
+        "dedup_Lge2": 3,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 3B-2": {
+        "raw": 1,
+        "dedup_Lge1": 1,
+        "dedup_Lge2": 1,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 3B/C": {
+        "raw": 45,
+        "dedup_Lge1": 44,
+        "dedup_Lge2": 43,
+        "power_Lge2": "POWERED (n >= 15)"
+      },
+      "Period 3C": {
+        "raw": 5,
+        "dedup_Lge1": 4,
+        "dedup_Lge2": 4,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 3C-1": {
+        "raw": 27,
+        "dedup_Lge1": 26,
+        "dedup_Lge2": 25,
+        "power_Lge2": "POWERED (n >= 15)"
+      },
+      "Period 3C-2": {
+        "raw": 24,
+        "dedup_Lge1": 22,
+        "dedup_Lge2": 22,
+        "power_Lge2": "POWERED (n >= 15)"
+      },
+      "Period 3C-3": {
+        "raw": 26,
+        "dedup_Lge1": 26,
+        "dedup_Lge2": 26,
+        "power_Lge2": "POWERED (n >= 15)"
+      },
+      "Period 3C-4": {
+        "raw": 11,
+        "dedup_Lge1": 11,
+        "dedup_Lge2": 11,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 4": {
+        "raw": 3,
+        "dedup_Lge1": 3,
+        "dedup_Lge2": 3,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 5A": {
+        "raw": 1,
+        "dedup_Lge1": 1,
+        "dedup_Lge2": 1,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      }
+    },
+    "SEAL:R": {
+      "-": {
+        "raw": 21,
+        "dedup_Lge1": 20,
+        "dedup_Lge2": 20,
+        "power_Lge2": "POWERED (n >= 15)"
+      },
+      "Period 3B/C": {
+        "raw": 14,
+        "dedup_Lge1": 12,
+        "dedup_Lge2": 11,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 3C": {
+        "raw": 7,
+        "dedup_Lge1": 7,
+        "dedup_Lge2": 7,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 3C-1": {
+        "raw": 4,
+        "dedup_Lge1": 4,
+        "dedup_Lge2": 2,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 3C-2": {
+        "raw": 6,
+        "dedup_Lge1": 6,
+        "dedup_Lge2": 6,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 3C-3": {
+        "raw": 5,
+        "dedup_Lge1": 4,
+        "dedup_Lge2": 4,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 3C-4": {
+        "raw": 7,
+        "dedup_Lge1": 7,
+        "dedup_Lge2": 7,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 4": {
+        "raw": 3,
+        "dedup_Lge1": 3,
+        "dedup_Lge2": 3,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 5A": {
+        "raw": 1,
+        "dedup_Lge1": 1,
+        "dedup_Lge2": 1,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      }
+    },
+    "TAB:I": {
+      "-": {
+        "raw": 89,
+        "dedup_Lge1": 41,
+        "dedup_Lge2": 40,
+        "power_Lge2": "POWERED (n >= 15)"
+      },
+      "Period 3": {
+        "raw": 60,
+        "dedup_Lge1": 5,
+        "dedup_Lge2": 5,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 3B": {
+        "raw": 46,
+        "dedup_Lge1": 12,
+        "dedup_Lge2": 11,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 3B-1": {
+        "raw": 3,
+        "dedup_Lge1": 1,
+        "dedup_Lge2": 1,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 3B/C": {
+        "raw": 267,
+        "dedup_Lge1": 84,
+        "dedup_Lge2": 82,
+        "power_Lge2": "POWERED (n >= 15)"
+      },
+      "Period 3C": {
+        "raw": 30,
+        "dedup_Lge1": 13,
+        "dedup_Lge2": 13,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 3C-1": {
+        "raw": 39,
+        "dedup_Lge1": 17,
+        "dedup_Lge2": 17,
+        "power_Lge2": "POWERED (n >= 15)"
+      },
+      "Period 3C-2": {
+        "raw": 12,
+        "dedup_Lge1": 3,
+        "dedup_Lge2": 3,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 3C-3": {
+        "raw": 9,
+        "dedup_Lge1": 3,
+        "dedup_Lge2": 3,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 3C-4": {
+        "raw": 5,
+        "dedup_Lge1": 2,
+        "dedup_Lge2": 2,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 4": {
+        "raw": 2,
+        "dedup_Lge1": 2,
+        "dedup_Lge2": 2,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      }
+    },
+    "TAB:B": {
+      "-": {
+        "raw": 214,
+        "dedup_Lge1": 82,
+        "dedup_Lge2": 76,
+        "power_Lge2": "POWERED (n >= 15)"
+      },
+      "Period 3": {
+        "raw": 27,
+        "dedup_Lge1": 11,
+        "dedup_Lge2": 11,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 3B": {
+        "raw": 50,
+        "dedup_Lge1": 12,
+        "dedup_Lge2": 12,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 3B/C": {
+        "raw": 231,
+        "dedup_Lge1": 109,
+        "dedup_Lge2": 106,
+        "power_Lge2": "POWERED (n >= 15)"
+      },
+      "Period 3C": {
+        "raw": 35,
+        "dedup_Lge1": 11,
+        "dedup_Lge2": 11,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 3C-1": {
+        "raw": 36,
+        "dedup_Lge1": 17,
+        "dedup_Lge2": 17,
+        "power_Lge2": "POWERED (n >= 15)"
+      },
+      "Period 3C-2": {
+        "raw": 22,
+        "dedup_Lge1": 12,
+        "dedup_Lge2": 12,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 3C-3": {
+        "raw": 28,
+        "dedup_Lge1": 10,
+        "dedup_Lge2": 8,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 3C-4": {
+        "raw": 14,
+        "dedup_Lge1": 6,
+        "dedup_Lge2": 6,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 4": {
+        "raw": 6,
+        "dedup_Lge1": 3,
+        "dedup_Lge2": 3,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 5A": {
+        "raw": 4,
+        "dedup_Lge1": 2,
+        "dedup_Lge2": 2,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      }
+    },
+    "TAB:C": {},
+    "POT": {
+      "-": {
+        "raw": 64,
+        "dedup_Lge1": 29,
+        "dedup_Lge2": 20,
+        "power_Lge2": "POWERED (n >= 15)"
+      },
+      "Period 1": {
+        "raw": 1,
+        "dedup_Lge1": 1,
+        "dedup_Lge2": 1,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 2": {
+        "raw": 23,
+        "dedup_Lge1": 6,
+        "dedup_Lge2": 3,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 3": {
+        "raw": 65,
+        "dedup_Lge1": 19,
+        "dedup_Lge2": 9,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 3C": {
+        "raw": 29,
+        "dedup_Lge1": 9,
+        "dedup_Lge2": 5,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 3C-1": {
+        "raw": 1,
+        "dedup_Lge1": 1,
+        "dedup_Lge2": 0,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 3C-2": {
+        "raw": 1,
+        "dedup_Lge1": 1,
+        "dedup_Lge2": 1,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      }
+    },
+    "POT:T:g": {
+      "-": {
+        "raw": 47,
+        "dedup_Lge1": 18,
+        "dedup_Lge2": 11,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 1": {
+        "raw": 1,
+        "dedup_Lge1": 1,
+        "dedup_Lge2": 1,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 2": {
+        "raw": 23,
+        "dedup_Lge1": 6,
+        "dedup_Lge2": 3,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 3": {
+        "raw": 65,
+        "dedup_Lge1": 19,
+        "dedup_Lge2": 9,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 3C-2": {
+        "raw": 1,
+        "dedup_Lge1": 1,
+        "dedup_Lge2": 1,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      }
+    },
+    "POT:T:s": {
+      "-": {
+        "raw": 13,
+        "dedup_Lge1": 8,
+        "dedup_Lge2": 8,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 3C": {
+        "raw": 25,
+        "dedup_Lge1": 9,
+        "dedup_Lge2": 5,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 3C-1": {
+        "raw": 1,
+        "dedup_Lge1": 1,
+        "dedup_Lge2": 0,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      }
+    },
+    "BNGL": {
+      "-": {
+        "raw": 2,
+        "dedup_Lge1": 1,
+        "dedup_Lge2": 0,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Period 3C": {
+        "raw": 2,
+        "dedup_Lge1": 2,
+        "dedup_Lge2": 2,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      }
+    }
+  },
+  "mohenjo_daro_grouped_period": {
+    "SEAL:S": {
+      "Early": {
+        "raw": 16,
+        "dedup_Lge1": 14,
+        "dedup_Lge2": 13,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Intermediate": {
+        "raw": 217,
+        "dedup_Lge1": 204,
+        "dedup_Lge2": 198,
+        "power_Lge2": "POWERED (n >= 15)",
+        "power_Lge1": "POWERED (n >= 15)"
+      },
+      "Late": {
+        "raw": 183,
+        "dedup_Lge1": 171,
+        "dedup_Lge2": 164,
+        "power_Lge2": "POWERED (n >= 15)",
+        "power_Lge1": "POWERED (n >= 15)"
+      },
+      "Other_Period": {
+        "raw": 0,
+        "dedup_Lge1": 0,
+        "dedup_Lge2": 0,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Unrecorded": {
+        "raw": 393,
+        "dedup_Lge1": 360,
+        "dedup_Lge2": 350,
+        "power_Lge2": "POWERED (n >= 15)",
+        "power_Lge1": "POWERED (n >= 15)"
+      }
+    },
+    "SEAL:R": {
+      "Early": {
+        "raw": 5,
+        "dedup_Lge1": 5,
+        "dedup_Lge2": 5,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Intermediate": {
+        "raw": 25,
+        "dedup_Lge1": 25,
+        "dedup_Lge2": 25,
+        "power_Lge2": "POWERED (n >= 15)",
+        "power_Lge1": "POWERED (n >= 15)"
+      },
+      "Late": {
+        "raw": 37,
+        "dedup_Lge1": 36,
+        "dedup_Lge2": 34,
+        "power_Lge2": "POWERED (n >= 15)",
+        "power_Lge1": "POWERED (n >= 15)"
+      },
+      "Other_Period": {
+        "raw": 0,
+        "dedup_Lge1": 0,
+        "dedup_Lge2": 0,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Unrecorded": {
+        "raw": 67,
+        "dedup_Lge1": 65,
+        "dedup_Lge2": 65,
+        "power_Lge2": "POWERED (n >= 15)",
+        "power_Lge1": "POWERED (n >= 15)"
+      }
+    },
+    "TAB:I": {
+      "Early": {
+        "raw": 0,
+        "dedup_Lge1": 0,
+        "dedup_Lge2": 0,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Intermediate": {
+        "raw": 6,
+        "dedup_Lge1": 2,
+        "dedup_Lge2": 2,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Late": {
+        "raw": 2,
+        "dedup_Lge1": 2,
+        "dedup_Lge2": 2,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Other_Period": {
+        "raw": 0,
+        "dedup_Lge1": 0,
+        "dedup_Lge2": 0,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Unrecorded": {
+        "raw": 0,
+        "dedup_Lge1": 0,
+        "dedup_Lge2": 0,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      }
+    },
+    "TAB:B": {
+      "Early": {
+        "raw": 2,
+        "dedup_Lge1": 1,
+        "dedup_Lge2": 1,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Intermediate": {
+        "raw": 14,
+        "dedup_Lge1": 10,
+        "dedup_Lge2": 8,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Late": {
+        "raw": 17,
+        "dedup_Lge1": 8,
+        "dedup_Lge2": 8,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Other_Period": {
+        "raw": 0,
+        "dedup_Lge1": 0,
+        "dedup_Lge2": 0,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Unrecorded": {
+        "raw": 61,
+        "dedup_Lge1": 32,
+        "dedup_Lge2": 31,
+        "power_Lge2": "POWERED (n >= 15)",
+        "power_Lge1": "POWERED (n >= 15)"
+      }
+    },
+    "TAB:C": {
+      "Early": {
+        "raw": 0,
+        "dedup_Lge1": 0,
+        "dedup_Lge2": 0,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Intermediate": {
+        "raw": 16,
+        "dedup_Lge1": 12,
+        "dedup_Lge2": 8,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Late": {
+        "raw": 13,
+        "dedup_Lge1": 9,
+        "dedup_Lge2": 8,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Other_Period": {
+        "raw": 0,
+        "dedup_Lge1": 0,
+        "dedup_Lge2": 0,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Unrecorded": {
+        "raw": 166,
+        "dedup_Lge1": 46,
+        "dedup_Lge2": 40,
+        "power_Lge2": "POWERED (n >= 15)",
+        "power_Lge1": "POWERED (n >= 15)"
+      }
+    },
+    "POT": {
+      "Early": {
+        "raw": 0,
+        "dedup_Lge1": 0,
+        "dedup_Lge2": 0,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Intermediate": {
+        "raw": 1,
+        "dedup_Lge1": 1,
+        "dedup_Lge2": 1,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Late": {
+        "raw": 0,
+        "dedup_Lge1": 0,
+        "dedup_Lge2": 0,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Other_Period": {
+        "raw": 0,
+        "dedup_Lge1": 0,
+        "dedup_Lge2": 0,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Unrecorded": {
+        "raw": 36,
+        "dedup_Lge1": 28,
+        "dedup_Lge2": 23,
+        "power_Lge2": "POWERED (n >= 15)",
+        "power_Lge1": "POWERED (n >= 15)"
+      }
+    },
+    "POT:T:g": {
+      "Early": {
+        "raw": 0,
+        "dedup_Lge1": 0,
+        "dedup_Lge2": 0,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Intermediate": {
+        "raw": 1,
+        "dedup_Lge1": 1,
+        "dedup_Lge2": 1,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Late": {
+        "raw": 0,
+        "dedup_Lge1": 0,
+        "dedup_Lge2": 0,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Other_Period": {
+        "raw": 0,
+        "dedup_Lge1": 0,
+        "dedup_Lge2": 0,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Unrecorded": {
+        "raw": 25,
+        "dedup_Lge1": 19,
+        "dedup_Lge2": 14,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "POWERED (n >= 15)"
+      }
+    },
+    "POT:T:s": {
+      "Early": {
+        "raw": 0,
+        "dedup_Lge1": 0,
+        "dedup_Lge2": 0,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Intermediate": {
+        "raw": 0,
+        "dedup_Lge1": 0,
+        "dedup_Lge2": 0,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Late": {
+        "raw": 0,
+        "dedup_Lge1": 0,
+        "dedup_Lge2": 0,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Other_Period": {
+        "raw": 0,
+        "dedup_Lge1": 0,
+        "dedup_Lge2": 0,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Unrecorded": {
+        "raw": 11,
+        "dedup_Lge1": 9,
+        "dedup_Lge2": 9,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      }
+    },
+    "BNGL": {
+      "Early": {
+        "raw": 0,
+        "dedup_Lge1": 0,
+        "dedup_Lge2": 0,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Intermediate": {
+        "raw": 4,
+        "dedup_Lge1": 2,
+        "dedup_Lge2": 2,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Late": {
+        "raw": 0,
+        "dedup_Lge1": 0,
+        "dedup_Lge2": 0,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Other_Period": {
+        "raw": 0,
+        "dedup_Lge1": 0,
+        "dedup_Lge2": 0,
+        "power_Lge2": "UNDERPOWERED/DESCRIPTIVE (n < 15)",
+        "power_Lge1": "UNDERPOWERED/DESCRIPTIVE (n < 15)"
+      },
+      "Unrecorded": {
+        "raw": 31,
+        "dedup_Lge1": 24,
+        "dedup_Lge2": 15,
+        "power_Lge2": "POWERED (n >= 15)",
+        "power_Lge1": "POWERED (n >= 15)"
+      }
+    }
+  },
+  "mohenjo_daro_fine_period": {
+    "SEAL:S": {
+      "-": {
+        "raw": 393,
+        "dedup_Lge1": 360,
+        "dedup_Lge2": 350
+      },
+      "Early": {
+        "raw": 16,
+        "dedup_Lge1": 14,
+        "dedup_Lge2": 13
+      },
+      "Intermediate": {
+        "raw": 217,
+        "dedup_Lge1": 204,
+        "dedup_Lge2": 198
+      },
+      "Late": {
+        "raw": 183,
+        "dedup_Lge1": 171,
+        "dedup_Lge2": 164
+      }
+    },
+    "SEAL:R": {
+      "-": {
+        "raw": 67,
+        "dedup_Lge1": 65,
+        "dedup_Lge2": 65
+      },
+      "Early": {
+        "raw": 5,
+        "dedup_Lge1": 5,
+        "dedup_Lge2": 5
+      },
+      "Intermediate": {
+        "raw": 25,
+        "dedup_Lge1": 25,
+        "dedup_Lge2": 25
+      },
+      "Late": {
+        "raw": 37,
+        "dedup_Lge1": 36,
+        "dedup_Lge2": 34
+      }
+    },
+    "TAB:I": {
+      "Intermediate": {
+        "raw": 6,
+        "dedup_Lge1": 2,
+        "dedup_Lge2": 2
+      },
+      "Late": {
+        "raw": 2,
+        "dedup_Lge1": 2,
+        "dedup_Lge2": 2
+      }
+    },
+    "TAB:B": {
+      "-": {
+        "raw": 61,
+        "dedup_Lge1": 32,
+        "dedup_Lge2": 31
+      },
+      "Early": {
+        "raw": 2,
+        "dedup_Lge1": 1,
+        "dedup_Lge2": 1
+      },
+      "Intermediate": {
+        "raw": 14,
+        "dedup_Lge1": 10,
+        "dedup_Lge2": 8
+      },
+      "Late": {
+        "raw": 17,
+        "dedup_Lge1": 8,
+        "dedup_Lge2": 8
+      }
+    },
+    "TAB:C": {
+      "-": {
+        "raw": 166,
+        "dedup_Lge1": 46,
+        "dedup_Lge2": 40
+      },
+      "Intermediate": {
+        "raw": 16,
+        "dedup_Lge1": 12,
+        "dedup_Lge2": 8
+      },
+      "Late": {
+        "raw": 13,
+        "dedup_Lge1": 9,
+        "dedup_Lge2": 8
+      }
+    },
+    "POT": {
+      "-": {
+        "raw": 36,
+        "dedup_Lge1": 28,
+        "dedup_Lge2": 23
+      },
+      "Intermediate": {
+        "raw": 1,
+        "dedup_Lge1": 1,
+        "dedup_Lge2": 1
+      }
+    },
+    "POT:T:g": {
+      "-": {
+        "raw": 25,
+        "dedup_Lge1": 19,
+        "dedup_Lge2": 14
+      },
+      "Intermediate": {
+        "raw": 1,
+        "dedup_Lge1": 1,
+        "dedup_Lge2": 1
+      }
+    },
+    "POT:T:s": {
+      "-": {
+        "raw": 11,
+        "dedup_Lge1": 9,
+        "dedup_Lge2": 9
+      }
+    },
+    "BNGL": {
+      "-": {
+        "raw": 31,
+        "dedup_Lge1": 24,
+        "dedup_Lge2": 15
+      },
+      "Intermediate": {
+        "raw": 4,
+        "dedup_Lge1": 2,
+        "dedup_Lge2": 2
+      }
+    }
+  },
+  "site_meta_summary": {
+    "Harappa": {
+      "total_intact_linear_faces": 1715,
+      "top_time": {
+        "Period 3B/C": 564,
+        "-": 457,
+        "Period 3": 153,
+        "Period 3C": 109,
+        "Period 3C-1": 107,
+        "Period 3B": 102,
+        "Period 3C-3": 72,
+        "Period 3C-2": 65,
+        "Period 3C-4": 38,
+        "Period 2": 23,
+        "Period 4": 14,
+        "Period 5A": 6,
+        "Period 3B-1": 3,
+        "Period 3B-2": 1,
+        "Period 1": 1
+      },
+      "top_period": {
+        "-": 1072,
+        "3": 610,
+        "2": 23,
+        "2/3": 5,
+        "4/5": 3,
+        "3/4": 1,
+        "1": 1
+      },
+      "top_phase": {
+        "-": 661,
+        "B/C": 246,
+        "Stratum IV": 124,
+        "Stratum V": 118,
+        "Stratum VI": 115,
+        "C": 109,
+        "B": 99,
+        "Stratum III": 97,
+        "Stratum II": 88,
+        "Stratum I": 50,
+        "Stratum VII": 4,
+        "B?": 3,
+        "Ravi": 1
+      },
+      "non_empty_depth_count": 1715,
+      "top_sites_if_other": {}
+    },
+    "Mohenjo-daro": {
+      "total_intact_linear_faces": 1359,
+      "top_time": {
+        "-": 783,
+        "Period 3C-4": 126,
+        "Period 3C-2": 124,
+        "Period 3B/C": 98,
+        "Period 4": 82,
+        "Period 3C-1": 76,
+        "Period 3C-3": 42,
+        "Period 3B-2": 28
+      },
+      "top_period": {
+        "-": 780,
+        "Intermediate": 298,
+        "Late": 253,
+        "Early": 28
+      },
+      "top_phase": {
+        "-": 782,
+        "III": 225,
+        "I": 196,
+        "II": 146,
+        "IB": 5,
+        "IA": 4,
+        "II/III": 1
+      },
+      "non_empty_depth_count": 1359,
+      "top_sites_if_other": {}
+    },
+    "Other": {
+      "total_intact_linear_faces": 460,
+      "top_time": {
+        "-": 315,
+        "Period 3C": 46,
+        "Period 3C-2": 28,
+        "Period 3": 17,
+        "Period 3B-1": 14,
+        "Period 3B/C": 10,
+        "Period 4": 10,
+        "Period 2": 8,
+        "Period 3B": 3,
+        "Period 2B": 3,
+        "Period 3A": 2,
+        "Period 2A": 2,
+        "Period 1B": 1,
+        "Period 3C-4": 1
+      },
+      "top_period": {
+        "-": 232,
+        "2": 73,
+        "3": 26,
+        "5": 18,
+        "Layer 2": 16,
+        "4": 15,
+        "II": 12,
+        "6": 11,
+        "Layer 3": 8,
+        "Layer 4": 7,
+        "4/5": 5,
+        "Layer 13": 3,
+        "IIb": 3,
+        "1": 2,
+        "Layer 7": 2
+      },
+      "top_phase": {
+        "-": 337,
+        "Late": 47,
+        "III": 29,
+        "IV": 12,
+        "II": 7,
+        "II-III": 6,
+        "Middle": 5,
+        "4": 3,
+        "Early": 3,
+        "5": 2,
+        "I": 2,
+        "V": 2,
+        "B": 2,
+        "F": 1,
+        "2": 1
+      },
+      "non_empty_depth_count": 460,
+      "top_sites_if_other": {
+        "Lothal": 100,
+        "Kalibangan": 91,
+        "Dholavira": 85,
+        "Chanhu-daro": 40,
+        "Nausharo": 27,
+        "Banawali": 17,
+        "Allahdino": 7,
+        "Karanpura": 7,
+        "Lakhanjo-daro": 7,
+        "Bala-kot": 6,
+        "Kanmer": 6,
+        "Bhirrana": 5,
+        "Farmana": 5,
+        "Gola Dhoro (Bagasra)": 5,
+        "Rakhigarhi": 5
+      }
+    }
+  },
+  "other_sites_strat_counts": {
+    "SEAL:S": {
+      "total_Lge2": 177,
+      "non_empty_time": 57,
+      "non_empty_period": 97
+    },
+    "SEAL:R": {
+      "total_Lge2": 50,
+      "non_empty_time": 13,
+      "non_empty_period": 24
+    },
+    "TAB:I": {
+      "total_Lge2": 5,
+      "non_empty_time": 3,
+      "non_empty_period": 3
+    },
+    "TAB:B": {
+      "total_Lge2": 6,
+      "non_empty_time": 2,
+      "non_empty_period": 2
+    },
+    "POT": {
+      "total_Lge2": 37,
+      "non_empty_time": 9,
+      "non_empty_period": 17
+    }
+  },
+  "early_harappan_records": [
+    {
+      "id": "28.1",
+      "site": "Banawali",
+      "artifact_class": "SEAL:S",
+      "raw_type": "SEAL:S",
+      "time": "Period 2",
+      "period": "II",
+      "phase": "-",
+      "L": 2,
+      "seq": [
+        "ICIT:014",
+        "ICIT:220"
+      ]
+    },
+    {
+      "id": "30.1",
+      "site": "Banawali",
+      "artifact_class": "SEAL:S",
+      "raw_type": "SEAL:S",
+      "time": "Period 2",
+      "period": "II",
+      "phase": "-",
+      "L": 2,
+      "seq": [
+        "ICIT:817",
+        "ICIT:002"
+      ]
+    },
+    {
+      "id": "31.1",
+      "site": "Banawali",
+      "artifact_class": "SEAL:S",
+      "raw_type": "SEAL:S",
+      "time": "Period 2",
+      "period": "II",
+      "phase": "-",
+      "L": 2,
+      "seq": [
+        "ICIT:817",
+        "ICIT:002"
+      ]
+    },
+    {
+      "id": "34.1",
+      "site": "Banawali",
+      "artifact_class": "SEAL:S",
+      "raw_type": "SEAL:S",
+      "time": "Period 2",
+      "period": "II",
+      "phase": "-",
+      "L": 1,
+      "seq": [
+        "ICIT:007"
+      ]
+    },
+    {
+      "id": "36.1",
+      "site": "Banawali",
+      "artifact_class": "SEAL:S",
+      "raw_type": "SEAL:S",
+      "time": "Period 2",
+      "period": "II",
+      "phase": "-",
+      "L": 2,
+      "seq": [
+        "ICIT:817",
+        "ICIT:002"
+      ]
+    },
+    {
+      "id": "37.1",
+      "site": "Banawali",
+      "artifact_class": "SEAL:S",
+      "raw_type": "SEAL:S",
+      "time": "Period 2",
+      "period": "II",
+      "phase": "-",
+      "L": 4,
+      "seq": [
+        "ICIT:072",
+        "ICIT:308",
+        "ICIT:002",
+        "ICIT:236"
+      ]
+    },
+    {
+      "id": "40.1",
+      "site": "Banawali",
+      "artifact_class": "SEAL:R",
+      "raw_type": "SEAL:R",
+      "time": "Period 2",
+      "period": "II",
+      "phase": "-",
+      "L": 4,
+      "seq": [
+        "ICIT:692",
+        "ICIT:060",
+        "ICIT:003",
+        "ICIT:426"
+      ]
+    },
+    {
+      "id": "330.1",
+      "site": "Harappa",
+      "artifact_class": "POT",
+      "raw_type": "POT:T:g",
+      "time": "Period 2",
+      "period": "2",
+      "phase": "-",
+      "L": 1,
+      "seq": [
+        "ICIT:700"
+      ]
+    },
+    {
+      "id": "331.1",
+      "site": "Harappa",
+      "artifact_class": "POT",
+      "raw_type": "POT:T:g",
+      "time": "Period 2",
+      "period": "2",
+      "phase": "-",
+      "L": 1,
+      "seq": [
+        "ICIT:031"
+      ]
+    },
+    {
+      "id": "347.1",
+      "site": "Harappa",
+      "artifact_class": "POT",
+      "raw_type": "POT:T:g",
+      "time": "Period 2",
+      "period": "2",
+      "phase": "-",
+      "L": 1,
+      "seq": [
+        "ICIT:033"
+      ]
+    },
+    {
+      "id": "351.1",
+      "site": "Harappa",
+      "artifact_class": "POT",
+      "raw_type": "POT:T:g",
+      "time": "Period 2",
+      "period": "2",
+      "phase": "-",
+      "L": 1,
+      "seq": [
+        "ICIT:031"
+      ]
+    },
+    {
+      "id": "440.1",
+      "site": "Harappa",
+      "artifact_class": "POT",
+      "raw_type": "POT:T:g",
+      "time": "Period 2",
+      "period": "2",
+      "phase": "-",
+      "L": 1,
+      "seq": [
+        "ICIT:413"
+      ]
+    },
+    {
+      "id": "442.1",
+      "site": "Harappa",
+      "artifact_class": "POT",
+      "raw_type": "POT:T:g",
+      "time": "Period 2",
+      "period": "2",
+      "phase": "-",
+      "L": 1,
+      "seq": [
+        "ICIT:032"
+      ]
+    },
+    {
+      "id": "443.1",
+      "site": "Harappa",
+      "artifact_class": "POT",
+      "raw_type": "POT:T:g",
+      "time": "Period 2",
+      "period": "2",
+      "phase": "-",
+      "L": 1,
+      "seq": [
+        "ICIT:031"
+      ]
+    },
+    {
+      "id": "590.1",
+      "site": "Rahman-deri",
+      "artifact_class": "MISC",
+      "raw_type": "MISC",
+      "time": "-",
+      "period": "Early",
+      "phase": "-",
+      "L": 1,
+      "seq": [
+        "ICIT:705"
+      ]
+    },
+    {
+      "id": "768.1",
+      "site": "Harappa",
+      "artifact_class": "POT",
+      "raw_type": "POT:T:g",
+      "time": "Period 2",
+      "period": "2",
+      "phase": "-",
+      "L": 2,
+      "seq": [
+        "ICIT:893",
+        "ICIT:031"
+      ]
+    },
+    {
+      "id": "821.1",
+      "site": "Harappa",
+      "artifact_class": "POT",
+      "raw_type": "POT:T:g",
+      "time": "Period 2",
+      "period": "2",
+      "phase": "-",
+      "L": 1,
+      "seq": [
+        "ICIT:700"
+      ]
+    },
+    {
+      "id": "822.1",
+      "site": "Harappa",
+      "artifact_class": "POT",
+      "raw_type": "POT:T:g",
+      "time": "Period 2",
+      "period": "2",
+      "phase": "-",
+      "L": 1,
+      "seq": [
+        "ICIT:001"
+      ]
+    },
+    {
+      "id": "951.1",
+      "site": "Dholavira",
+      "artifact_class": "SEAL:S",
+      "raw_type": "SEAL:S",
+      "time": "Period 2",
+      "period": "2",
+      "phase": "-",
+      "L": 4,
+      "seq": [
+        "ICIT:817",
+        "ICIT:002",
+        "ICIT:004",
+        "ICIT:390"
+      ]
+    },
+    {
+      "id": "954.1",
+      "site": "Harappa",
+      "artifact_class": "POT",
+      "raw_type": "POT:T:g",
+      "time": "Period 2",
+      "period": "2",
+      "phase": "-",
+      "L": 1,
+      "seq": [
+        "ICIT:698"
+      ]
+    },
+    {
+      "id": "969.1",
+      "site": "Harappa",
+      "artifact_class": "POT",
+      "raw_type": "POT:T:g",
+      "time": "Period 2",
+      "period": "2",
+      "phase": "-",
+      "L": 2,
+      "seq": [
+        "ICIT:697",
+        "ICIT:031"
+      ]
+    },
+    {
+      "id": "982.1",
+      "site": "Harappa",
+      "artifact_class": "POT",
+      "raw_type": "POT:T:g",
+      "time": "Period 2",
+      "period": "2",
+      "phase": "-",
+      "L": 1,
+      "seq": [
+        "ICIT:032"
+      ]
+    },
+    {
+      "id": "983.1",
+      "site": "Harappa",
+      "artifact_class": "POT",
+      "raw_type": "POT:T:g",
+      "time": "Period 2",
+      "period": "2",
+      "phase": "-",
+      "L": 1,
+      "seq": [
+        "ICIT:003"
+      ]
+    },
+    {
+      "id": "984.1",
+      "site": "Harappa",
+      "artifact_class": "POT",
+      "raw_type": "POT:T:g",
+      "time": "Period 2",
+      "period": "2",
+      "phase": "-",
+      "L": 1,
+      "seq": [
+        "ICIT:220"
+      ]
+    },
+    {
+      "id": "985.1",
+      "site": "Harappa",
+      "artifact_class": "POT",
+      "raw_type": "POT:T:g",
+      "time": "Period 2",
+      "period": "2",
+      "phase": "-",
+      "L": 1,
+      "seq": [
+        "ICIT:032"
+      ]
+    },
+    {
+      "id": "986.1",
+      "site": "Harappa",
+      "artifact_class": "POT",
+      "raw_type": "POT:T:g",
+      "time": "Period 2",
+      "period": "2",
+      "phase": "-",
+      "L": 1,
+      "seq": [
+        "ICIT:004"
+      ]
+    },
+    {
+      "id": "987.1",
+      "site": "Harappa",
+      "artifact_class": "POT",
+      "raw_type": "POT:T:g",
+      "time": "Period 2",
+      "period": "2",
+      "phase": "-",
+      "L": 1,
+      "seq": [
+        "ICIT:032"
+      ]
+    },
+    {
+      "id": "988.1",
+      "site": "Harappa",
+      "artifact_class": "POT",
+      "raw_type": "POT:T:g",
+      "time": "Period 2",
+      "period": "2",
+      "phase": "-",
+      "L": 1,
+      "seq": [
+        "ICIT:001"
+      ]
+    },
+    {
+      "id": "994.1",
+      "site": "Harappa",
+      "artifact_class": "POT",
+      "raw_type": "POT:T:g",
+      "time": "Period 2",
+      "period": "2",
+      "phase": "-",
+      "L": 2,
+      "seq": [
+        "ICIT:698",
+        "ICIT:034"
+      ]
+    },
+    {
+      "id": "1048.1",
+      "site": "Harappa",
+      "artifact_class": "POT",
+      "raw_type": "POT:T:g",
+      "time": "Period 2",
+      "period": "2",
+      "phase": "-",
+      "L": 1,
+      "seq": [
+        "ICIT:700"
+      ]
+    },
+    {
+      "id": "1576.1",
+      "site": "Dholavira",
+      "artifact_class": "SEAL:S",
+      "raw_type": "SEAL:S",
+      "time": "Period 3A",
+      "period": "3",
+      "phase": "-",
+      "L": 3,
+      "seq": [
+        "ICIT:017",
+        "ICIT:590",
+        "ICIT:740"
+      ]
+    },
+    {
+      "id": "1948.1",
+      "site": "Kalibangan",
+      "artifact_class": "POT",
+      "raw_type": "POT:T:g",
+      "time": "Period 3A",
+      "period": "1",
+      "phase": "Late",
+      "L": 2,
+      "seq": [
+        "ICIT:005",
+        "ICIT:411"
+      ]
+    },
+    {
+      "id": "2350.1",
+      "site": "Mohenjo-daro",
+      "artifact_class": "SEAL:S",
+      "raw_type": "SEAL:S",
+      "time": "Period 3B-2",
+      "period": "Early",
+      "phase": "I",
+      "L": 4,
+      "seq": [
+        "ICIT:861",
+        "ICIT:002",
+        "ICIT:132",
+        "ICIT:924"
+      ]
+    },
+    {
+      "id": "2362.1",
+      "site": "Mohenjo-daro",
+      "artifact_class": "IMPL",
+      "raw_type": "IMPL",
+      "time": "Period 3B-2",
+      "period": "Early",
+      "phase": "I",
+      "L": 6,
+      "seq": [
+        "ICIT:391",
+        "ICIT:595",
+        "ICIT:850",
+        "ICIT:480",
+        "ICIT:001",
+        "ICIT:821"
+      ]
+    },
+    {
+      "id": "2367.1",
+      "site": "Mohenjo-daro",
+      "artifact_class": "TAB:B",
+      "raw_type": "TAB:B",
+      "time": "Period 3B-2",
+      "period": "Early",
+      "phase": "I",
+      "L": 2,
+      "seq": [
+        "ICIT:705",
+        "ICIT:167"
+      ]
+    },
+    {
+      "id": "2367.2",
+      "site": "Mohenjo-daro",
+      "artifact_class": "TAB:B",
+      "raw_type": "TAB:B",
+      "time": "Period 3B-2",
+      "period": "Early",
+      "phase": "I",
+      "L": 2,
+      "seq": [
+        "ICIT:705",
+        "ICIT:167"
+      ]
+    },
+    {
+      "id": "2368.1",
+      "site": "Mohenjo-daro",
+      "artifact_class": "IMPL",
+      "raw_type": "IMPL",
+      "time": "Period 3B-2",
+      "period": "Early",
+      "phase": "I",
+      "L": 6,
+      "seq": [
+        "ICIT:391",
+        "ICIT:595",
+        "ICIT:850",
+        "ICIT:480",
+        "ICIT:001",
+        "ICIT:821"
+      ]
+    },
+    {
+      "id": "2394.1",
+      "site": "Mohenjo-daro",
+      "artifact_class": "ROD",
+      "raw_type": "ROD",
+      "time": "Period 3B-2",
+      "period": "Early",
+      "phase": "I",
+      "L": 5,
+      "seq": [
+        "ICIT:240",
+        "ICIT:838",
+        "ICIT:585",
+        "ICIT:740",
+        "ICIT:400"
+      ]
+    },
+    {
+      "id": "2396.1",
+      "site": "Mohenjo-daro",
+      "artifact_class": "SEAL",
+      "raw_type": "SEAL",
+      "time": "Period 3B-2",
+      "period": "Early",
+      "phase": "I",
+      "L": 3,
+      "seq": [
+        "ICIT:090",
+        "ICIT:750",
+        "ICIT:400"
+      ]
+    },
+    {
+      "id": "2408.1",
+      "site": "Mohenjo-daro",
+      "artifact_class": "TAG",
+      "raw_type": "TAG:O",
+      "time": "Period 3B-2",
+      "period": "Early",
+      "phase": "I",
+      "L": 2,
+      "seq": [
+        "ICIT:003",
+        "ICIT:390"
+      ]
+    },
+    {
+      "id": "2409.1",
+      "site": "Mohenjo-daro",
+      "artifact_class": "SEAL:S",
+      "raw_type": "SEAL:S",
+      "time": "Period 3B-2",
+      "period": "Early",
+      "phase": "I",
+      "L": 5,
+      "seq": [
+        "ICIT:820",
+        "ICIT:002",
+        "ICIT:531",
+        "ICIT:390",
+        "ICIT:621"
+      ]
+    },
+    {
+      "id": "2410.1",
+      "site": "Mohenjo-daro",
+      "artifact_class": "SEAL:S",
+      "raw_type": "SEAL:S",
+      "time": "Period 3B-2",
+      "period": "Early",
+      "phase": "I",
+      "L": 7,
+      "seq": [
+        "ICIT:906",
+        "ICIT:741",
+        "ICIT:240",
+        "ICIT:255",
+        "ICIT:435",
+        "ICIT:690",
+        "ICIT:740"
+      ]
+    },
+    {
+      "id": "2586.1",
+      "site": "Mohenjo-daro",
+      "artifact_class": "SEAL:S",
+      "raw_type": "SEAL:S",
+      "time": "Period 3B-2",
+      "period": "Early",
+      "phase": "I",
+      "L": 5,
+      "seq": [
+        "ICIT:817",
+        "ICIT:002",
+        "ICIT:503",
+        "ICIT:460",
+        "ICIT:740"
+      ]
+    },
+    {
+      "id": "2622.1",
+      "site": "Mohenjo-daro",
+      "artifact_class": "SEAL:S",
+      "raw_type": "SEAL:S",
+      "time": "Period 3B-2",
+      "period": "Early",
+      "phase": "I",
+      "L": 5,
+      "seq": [
+        "ICIT:165",
+        "ICIT:111",
+        "ICIT:002",
+        "ICIT:003",
+        "ICIT:390"
+      ]
+    },
+    {
+      "id": "2726.1",
+      "site": "Mohenjo-daro",
+      "artifact_class": "SEAL:S",
+      "raw_type": "SEAL:S",
+      "time": "Period 3B-2",
+      "period": "Early",
+      "phase": "I",
+      "L": 2,
+      "seq": [
+        "ICIT:061",
+        "ICIT:151"
+      ]
+    },
+    {
+      "id": "2734.1",
+      "site": "Mohenjo-daro",
+      "artifact_class": "SEAL:S",
+      "raw_type": "SEAL:S",
+      "time": "Period 3B-2",
+      "period": "Early",
+      "phase": "I",
+      "L": 3,
+      "seq": [
+        "ICIT:903",
+        "ICIT:861",
+        "ICIT:368"
+      ]
+    },
+    {
+      "id": "2792.1",
+      "site": "Mohenjo-daro",
+      "artifact_class": "SEAL:S",
+      "raw_type": "SEAL:S",
+      "time": "Period 3B-2",
+      "period": "Early",
+      "phase": "I",
+      "L": 3,
+      "seq": [
+        "ICIT:495",
+        "ICIT:615",
+        "ICIT:740"
+      ]
+    },
+    {
+      "id": "2794.1",
+      "site": "Mohenjo-daro",
+      "artifact_class": "SEAL:S",
+      "raw_type": "SEAL:S",
+      "time": "Period 3B-2",
+      "period": "Early",
+      "phase": "I",
+      "L": 1,
+      "seq": [
+        "ICIT:386"
+      ]
+    },
+    {
+      "id": "2851.1",
+      "site": "Mohenjo-daro",
+      "artifact_class": "SEAL:R",
+      "raw_type": "SEAL:R",
+      "time": "Period 3B-2",
+      "period": "Early",
+      "phase": "I",
+      "L": 13,
+      "seq": [
+        "ICIT:140",
+        "ICIT:919",
+        "ICIT:520",
+        "ICIT:360",
+        "ICIT:861",
+        "ICIT:002",
+        "ICIT:235",
+        "ICIT:231",
+        "ICIT:705",
+        "ICIT:033",
+        "ICIT:032",
+        "ICIT:877",
+        "ICIT:740"
+      ]
+    },
+    {
+      "id": "2865.1",
+      "site": "Mohenjo-daro",
+      "artifact_class": "SEAL:R",
+      "raw_type": "SEAL:R",
+      "time": "Period 3B-2",
+      "period": "Early",
+      "phase": "I",
+      "L": 11,
+      "seq": [
+        "ICIT:920",
+        "ICIT:060",
+        "ICIT:742",
+        "ICIT:806",
+        "ICIT:415",
+        "ICIT:220",
+        "ICIT:240",
+        "ICIT:255",
+        "ICIT:435",
+        "ICIT:690",
+        "ICIT:740"
+      ]
+    },
+    {
+      "id": "3134.1",
+      "site": "Mohenjo-daro",
+      "artifact_class": "SEAL:S",
+      "raw_type": "SEAL:S",
+      "time": "Period 3B-2",
+      "period": "Early",
+      "phase": "I",
+      "L": 5,
+      "seq": [
+        "ICIT:140",
+        "ICIT:390",
+        "ICIT:002",
+        "ICIT:061",
+        "ICIT:740"
+      ]
+    },
+    {
+      "id": "3156.1",
+      "site": "Mohenjo-daro",
+      "artifact_class": "SEAL:S",
+      "raw_type": "SEAL:S",
+      "time": "Period 3B-2",
+      "period": "Early",
+      "phase": "I",
+      "L": 5,
+      "seq": [
+        "ICIT:817",
+        "ICIT:002",
+        "ICIT:350",
+        "ICIT:400",
+        "ICIT:520"
+      ]
+    },
+    {
+      "id": "3263.1",
+      "site": "Mohenjo-daro",
+      "artifact_class": "SEAL:S",
+      "raw_type": "SEAL:S",
+      "time": "Period 3B-2",
+      "period": "Early",
+      "phase": "I",
+      "L": 6,
+      "seq": [
+        "ICIT:817",
+        "ICIT:002",
+        "ICIT:590",
+        "ICIT:390",
+        "ICIT:740",
+        "ICIT:621"
+      ]
+    },
+    {
+      "id": "3334.1",
+      "site": "Mohenjo-daro",
+      "artifact_class": "SEAL:S",
+      "raw_type": "SEAL:S",
+      "time": "Period 3B-2",
+      "period": "Early",
+      "phase": "I",
+      "L": 2,
+      "seq": [
+        "ICIT:550",
+        "ICIT:527"
+      ]
+    },
+    {
+      "id": "3367.1",
+      "site": "Mohenjo-daro",
+      "artifact_class": "SEAL:S",
+      "raw_type": "SEAL:S",
+      "time": "Period 3B-2",
+      "period": "Early",
+      "phase": "I",
+      "L": 5,
+      "seq": [
+        "ICIT:920",
+        "ICIT:060",
+        "ICIT:741",
+        "ICIT:927",
+        "ICIT:740"
+      ]
+    },
+    {
+      "id": "3453.1",
+      "site": "Mohenjo-daro",
+      "artifact_class": "SEAL:S",
+      "raw_type": "SEAL:S",
+      "time": "Period 3B-2",
+      "period": "Early",
+      "phase": "I",
+      "L": 6,
+      "seq": [
+        "ICIT:803",
+        "ICIT:233",
+        "ICIT:706",
+        "ICIT:033",
+        "ICIT:760",
+        "ICIT:740"
+      ]
+    },
+    {
+      "id": "3501.1",
+      "site": "Mohenjo-daro",
+      "artifact_class": "SEAL:S",
+      "raw_type": "SEAL:S",
+      "time": "Period 3B-2",
+      "period": "Early",
+      "phase": "I",
+      "L": 4,
+      "seq": [
+        "ICIT:541",
+        "ICIT:813",
+        "ICIT:595",
+        "ICIT:820"
+      ]
+    },
+    {
+      "id": "3580.1",
+      "site": "Mohenjo-daro",
+      "artifact_class": "SEAL:R",
+      "raw_type": "SEAL:R",
+      "time": "Period 3B-2",
+      "period": "Early",
+      "phase": "I",
+      "L": 5,
+      "seq": [
+        "ICIT:603",
+        "ICIT:861",
+        "ICIT:002",
+        "ICIT:055",
+        "ICIT:740"
+      ]
+    },
+    {
+      "id": "3664.1",
+      "site": "Mohenjo-daro",
+      "artifact_class": "SEAL:R",
+      "raw_type": "SEAL:R",
+      "time": "Period 3B-2",
+      "period": "Early",
+      "phase": "I",
+      "L": 2,
+      "seq": [
+        "ICIT:016",
+        "ICIT:390"
+      ]
+    },
+    {
+      "id": "3666.1",
+      "site": "Mohenjo-daro",
+      "artifact_class": "SEAL:R",
+      "raw_type": "SEAL:R",
+      "time": "Period 3B-2",
+      "period": "Early",
+      "phase": "I",
+      "L": 2,
+      "seq": [
+        "ICIT:362",
+        "ICIT:861"
+      ]
+    },
+    {
+      "id": "3900.1",
+      "site": "Kanmer",
+      "artifact_class": "IMPL",
+      "raw_type": "IMPL",
+      "time": "Period 2B",
+      "period": "IIb",
+      "phase": "-",
+      "L": 2,
+      "seq": [
+        "ICIT:031",
+        "ICIT:136"
+      ]
+    },
+    {
+      "id": "3900.2",
+      "site": "Kanmer",
+      "artifact_class": "IMPL",
+      "raw_type": "IMPL",
+      "time": "Period 2B",
+      "period": "IIb",
+      "phase": "-",
+      "L": 3,
+      "seq": [
+        "ICIT:031",
+        "ICIT:933",
+        "ICIT:413"
+      ]
+    },
+    {
+      "id": "3901.1",
+      "site": "Kanmer",
+      "artifact_class": "IMPL",
+      "raw_type": "IMPL",
+      "time": "Period 2A",
+      "period": "IIa",
+      "phase": "-",
+      "L": 2,
+      "seq": [
+        "ICIT:031",
+        "ICIT:136"
+      ]
+    },
+    {
+      "id": "3902.1",
+      "site": "Kanmer",
+      "artifact_class": "IMPL",
+      "raw_type": "IMPL",
+      "time": "Period 2B",
+      "period": "IIb",
+      "phase": "-",
+      "L": 2,
+      "seq": [
+        "ICIT:031",
+        "ICIT:136"
+      ]
+    },
+    {
+      "id": "3912.1",
+      "site": "Harappa",
+      "artifact_class": "POT",
+      "raw_type": "POT:T:g",
+      "time": "Period 2",
+      "period": "2",
+      "phase": "-",
+      "L": 2,
+      "seq": [
+        "ICIT:700",
+        "ICIT:031"
+      ]
+    },
+    {
+      "id": "4164.1",
+      "site": "Dholavira",
+      "artifact_class": "SEAL:R",
+      "raw_type": "SEAL:R",
+      "time": "Period 1B",
+      "period": "1",
+      "phase": "-",
+      "L": 7,
+      "seq": [
+        "ICIT:104",
+        "ICIT:031",
+        "ICIT:002",
+        "ICIT:423",
+        "ICIT:001",
+        "ICIT:003",
+        "ICIT:423"
+      ]
+    },
+    {
+      "id": "4727.1",
+      "site": "Harappa",
+      "artifact_class": "POT",
+      "raw_type": "POT:T:g",
+      "time": "Period 2",
+      "period": "2",
+      "phase": "-",
+      "L": 1,
+      "seq": [
+        "ICIT:035"
+      ]
+    },
+    {
+      "id": "5421.1",
+      "site": "Kanmer",
+      "artifact_class": "SEAL:S",
+      "raw_type": "SEAL:S",
+      "time": "Period 2A",
+      "period": "IIa",
+      "phase": "-",
+      "L": 2,
+      "seq": [
+        "ICIT:031",
+        "ICIT:520"
+      ]
+    },
+    {
+      "id": "5474.1",
+      "site": "Harappa",
+      "artifact_class": "POT",
+      "raw_type": "POT:T:g",
+      "time": "Period 1",
+      "period": "1",
+      "phase": "Ravi",
+      "L": 3,
+      "seq": [
+        "ICIT:411",
+        "ICIT:411",
+        "ICIT:411"
+      ]
+    }
+  ],
+  "early_and_pot_target_signs": {
+    "Period_1_2_all_raw_faces": {
+      "n": 38,
+      "sign_hits": {
+        "ICIT:740": 0,
+        "ICIT:741": 0,
+        "ICIT:700": 4,
+        "ICIT:752": 0,
+        "ICIT:760": 0
+      }
+    },
+    "Period_3A_all_raw_faces": {
+      "n": 2,
+      "sign_hits": {
+        "ICIT:740": 1,
+        "ICIT:741": 0,
+        "ICIT:700": 0,
+        "ICIT:752": 0,
+        "ICIT:760": 0
+      }
+    },
+    "MD_Early_all_raw_faces": {
+      "n": 28,
+      "sign_hits": {
+        "ICIT:740": 11,
+        "ICIT:741": 2,
+        "ICIT:700": 0,
+        "ICIT:752": 0,
+        "ICIT:760": 1
+      }
+    },
+    "POT_all_dedup_Lge1": {
+      "n": 146,
+      "sign_hits": {
+        "ICIT:740": 20,
+        "ICIT:741": 1,
+        "ICIT:700": 6,
+        "ICIT:752": 0,
+        "ICIT:760": 0
+      }
+    },
+    "POT_T_g_dedup_Lge1": {
+      "n": 112,
+      "sign_hits": {
+        "ICIT:740": 15,
+        "ICIT:741": 1,
+        "ICIT:700": 6,
+        "ICIT:752": 0,
+        "ICIT:760": 0
+      }
+    },
+    "POT_T_s_dedup_Lge1": {
+      "n": 27,
+      "sign_hits": {
+        "ICIT:740": 4,
+        "ICIT:741": 0,
+        "ICIT:700": 0,
+        "ICIT:752": 0,
+        "ICIT:760": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,40 @@
+# Licensing Summary for Indus Computational Lab (Release v1)
+
+This release uses a dual-license structure separating executable software from scholarly prose, figures, and derived datasets:
+
+1. **Software & Analysis Scripts (`MIT License`):**
+   Applies to `reproduce.py`, `scripts/*.py`, `scripts/experiments/*.py`, and `tests/*.py`.
+2. **Original Manuscript, Derived Datasets, Results JSONs & Figures (`CC-BY-4.0`):**
+   Applies to `manuscript/*`, `data/parsed/*`, `data/derived/*`, `results/*`, `figures/*`, and all top-level documentation (`*.md`), subject to upstream attribution for Mahadevan (1977) M77 sign drawings digitized in `IM-417-150` (`Apache 2.0`), as detailed in `DATA_AND_LICENSING.md` and `figures/FIGURES_MANIFEST.md`.
+
+---
+
+## Part I — MIT License (Code)
+
+Copyright (c) 2026 Indus Computational Lab (@mtcc)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+## Part II — Creative Commons Attribution 4.0 International (CC-BY-4.0) (Manuscript, Derived JSONs & Figures)
+
+Original manuscript text (`manuscript/`), derived parsed/hybrid signlists (`data/`), experimental result JSONs (`results/`), and rendered visual plates (`figures/`) are licensed under the Creative Commons Attribution 4.0 International License. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/.
+
+Third-party primary PDFs, raw CDLI dumps, and upstream repositories are NOT redistributed in this release; see `DATA_AND_LICENSING.md` and `scripts/fetch_open_data.py`.

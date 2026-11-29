@@ -1,0 +1,431 @@
+{
+  "schema_version": "1.0",
+  "source": "knowledge_base/05_late_harappan_megalithic_brahmi_and_substrates.md",
+  "section": "Part II: Megalithic Multi-Sign Sequences & Graffiti + Tamil-Brahmi Co-Occurrence (plus Part III Typological Matrix)",
+  "record_count": 13,
+  "audit_status_counts": {
+    "verified": 7,
+    "needs_primary_check": 6
+  },
+  "part3_record_count": 6,
+  "part3_audit_status_counts": {
+    "verified": 6
+  },
+  "records": [
+    {
+      "entry_id": "MEG_01",
+      "site": "Sulur",
+      "site_date": "Sulur (Coimbatore Dist., Tamil Nadu) • c. 1st c. BCE",
+      "object_id": "British Museum 1935.4.19.15 (terracotta concave dish)",
+      "graffiti_raw": "Large central X + 4 signs in lower quadrant (labeled L→R in Mahadevan 2001 as A = 3 vertical strokes, B = tall V-cup, C = comb/harrow with 6 teeth, D = jar; relabeled R→L in Mahadevan 2007/2009 as A = jar, B = harrow, C = cup, D = 3 tall lines, E = large X)",
+      "candidate_indus_raw": "Paralleled by Mahadevan to Harappa three-sided miniature tablet H-351 (IM 4581, alongside H-352–H-357: M77:342–M77:176–M77:328–M77:089 + field-filling X M77:137, with M77:048 also recurring on Harappa votive tablets) & high-frequency pairs M77:342–M77:176 (184×), M77:089–M77:328 (124×), and M77:328–M77:176 (Mohenjo-daro no. 2035)",
+      "candidate_indus_signs": [
+        "M77:342",
+        "M77:176",
+        "M77:328",
+        "M77:089",
+        "M77:137",
+        "M77:048"
+      ],
+      "ordered_sequences_m77": [
+        {
+          "label": "Sulur_BM_1935_4_19_15_Mahadevan_2007_RL",
+          "orientation": "R->L",
+          "signs": [
+            "M77:342",
+            "M77:176",
+            "M77:328",
+            "M77:089"
+          ],
+          "central_field_mark": "M77:137",
+          "harappa_parallel": "H-351 (IM 4581)"
+        },
+        {
+          "label": "Sulur_BM_1935_4_19_15_Mahadevan_2001_LR",
+          "orientation": "L->R",
+          "signs": [
+            "M77:089",
+            "M77:328",
+            "M77:176",
+            "M77:342"
+          ],
+          "central_field_mark": "M77:137",
+          "harappa_parallel": "H-351 (IM 4581)"
+        }
+      ],
+      "sequence_verified": true,
+      "co_occurring_tamil_brahmi": false,
+      "tamil_brahmi_text": "None",
+      "complexity_tier": "Multi_Sign_Order & Complex_Compound",
+      "scholarly_status": "Strongest single multi-sign anomaly, yet separated by \\~1,800 years from Mature Harappa; lacks excavated funerary stratigraphy; comb (M77:176) orientation reversed vs. Mohenjo-daro no. 2035",
+      "primary_source": "Mahadevan (2001, 2007, 2009), Studia Orientalia / Journal.fi",
+      "audit_status": "verified"
+    },
+    {
+      "entry_id": "MEG_02",
+      "site": "Sanur",
+      "site_date": "Sanur (Chengalpattu Dist., Tamil Nadu) • Iron Age Megalithic (c. 1000–300 BCE)",
+      "object_id": "ASI excavated megalithic burial pottery (Lal 1960, Symbol 47, Pl. XXXI B.1)",
+      "graffiti_raw": "Stylized N-like / seated anthropomorphic glyph + 3-sign sequences recurring in variant orders on grave pottery",
+      "candidate_indus_raw": "Seated anthropomorph compared to M77:047 / M77:048 (also incised on Kalibangan pottery)",
+      "candidate_indus_signs": [
+        "M77:047",
+        "M77:048"
+      ],
+      "ordered_sequences_m77": [],
+      "sequence_verified": true,
+      "co_occurring_tamil_brahmi": false,
+      "tamil_brahmi_text": "None",
+      "complexity_tier": "Complex_Compound & Multi_Sign_Order",
+      "scholarly_status": "Widely cited as a non-trivial graphic parallel (M77:047/M77:048), but >1,000-year gap with no intermediate Deccan attestations; Mahadevan's phonetic Muruku reading is unverified",
+      "primary_source": "B. B. Lal (1960), Ancient India 16; Mahadevan (1999, 2009)",
+      "audit_status": "verified"
+    },
+    {
+      "entry_id": "MEG_03",
+      "site": "Sembiyankandiyur",
+      "site_date": "Sembiyankandiyur (Mayiladuthurai Dist., Tamil Nadu) • Disputed: claimed Neolithic c. 2000–1500 BCE (celt); Iron Age c. 800 BCE–300 CE (2008 pottery) [NEEDS_PRIMARY_CHECK]",
+      "object_id": "Unstratified surface-find polished stone celt (2006, coll. V. Shanmuganathan); 2008 TNSDA urn-burial sherds (NOT_CONFIRMED_IN_SEARCH sherd IDs)",
+      "graffiti_raw": "Celt: 4 incised signs (seated figure + jar + trident + crescent-with-loop); 2008 urns: doubled arrow marks incised pairwise",
+      "candidate_indus_raw": "Celt: M77:048 + M77:342 (ICIT:740 / Parpola:311) + trident (M77:367 in 4-sign listings; Mahadevan also summarizes 3 Indus signs) + crescent (M77:301 in 4-sign listings); 2008 pottery: doubled M77:211-like arrows",
+      "candidate_indus_signs": [
+        "M77:048",
+        "M77:342",
+        "ICIT:740",
+        "Parpola:311",
+        "M77:367",
+        "M77:301",
+        "M77:211"
+      ],
+      "ordered_sequences_m77": [
+        {
+          "label": "Sembiyankandiyur_surface_celt_2006",
+          "orientation": "reported_linear",
+          "signs": [
+            "M77:048",
+            "M77:342",
+            "M77:367",
+            "M77:301"
+          ],
+          "central_field_mark": null,
+          "harappa_parallel": "surface find, unstratified"
+        }
+      ],
+      "sequence_verified": false,
+      "co_occurring_tamil_brahmi": false,
+      "tamil_brahmi_text": "None",
+      "complexity_tier": "Multi_Sign_Order (celt) / Simple_Geometric (doubled arrows)",
+      "scholarly_status": "Highly contested: the celt is a non-excavated surface find with no radiocarbon date for the incisions (polishing dates the tool type, not necessarily the scratches); doubled arrows on 2008 urns have inconsistent orientations (drawn hurriedly pre-burial)",
+      "primary_source": "Mahadevan (2006, 2008, 2009); TNSDA (2008)",
+      "audit_status": "needs_primary_check"
+    },
+    {
+      "entry_id": "MEG_04",
+      "site": "Thelunganur",
+      "site_date": "Thelunganur (Mettur Dam area, Salem Dist., Tamil Nadu) • Site phase provisionally dated c. 1600–1200 BCE (Oct 2026 TNSDA dig) [NEEDS_PRIMARY_CHECK]",
+      "object_id": "Two intact Black-and-Red Ware bowls (NOT_CONFIRMED_IN_SEARCH official accession IDs; Oct 2026 press release)",
+      "graffiti_raw": "Five graffiti signs arranged L→R on Bowl 1; same five signs in a different order on Bowl 2 (longest sequence reported in TN)",
+      "candidate_indus_raw": "NOT_CONFIRMED_IN_SEARCH (drawings/photographs of the 5 glyphs not yet published in peer-reviewed report as of Nov 2026)",
+      "candidate_indus_signs": [],
+      "ordered_sequences_m77": [],
+      "sequence_verified": false,
+      "co_occurring_tamil_brahmi": false,
+      "tamil_brahmi_text": "None",
+      "complexity_tier": "Multi_Sign_Order (combinatorial reordering)",
+      "scholarly_status": "Preliminary / Unverified: site-wide chronological bracket (1600–1200 BCE) is not a direct lab date on the bowls; glyph complexity and Indus correspondence cannot be audited until TNSDA publishes drawings and stratigraphy",
+      "primary_source": "TNSDA / K. Rajan & S. Paranthaman (Oct 2026 press reports, TOI / ET)",
+      "audit_status": "needs_primary_check"
+    },
+    {
+      "entry_id": "MEG_05",
+      "site": "Phu Khao Thong",
+      "site_date": "Phu Khao Thong (Thailand; exported South Indian BRW) • c. 2nd c. BCE–3rd c. CE [NEEDS_PRIMARY_CHECK]",
+      "object_id": "Fragmentary South Indian Megalithic/Early Historic BRW sherd (NOT_CONFIRMED_IN_SEARCH museum accession ID; cataloged in Rajan & Sivanantham 2026 site #48)",
+      "graffiti_raw": "2-sign ordered sequence: N-like seated anthropomorph + diamond/oval",
+      "candidate_indus_raw": "M77:047 / M77:048 + M77:261 / M77:373 (exact order attested in Harappa texts 4589 and 5265)",
+      "candidate_indus_signs": [
+        "M77:047",
+        "M77:048",
+        "M77:261",
+        "M77:373"
+      ],
+      "ordered_sequences_m77": [
+        {
+          "label": "Phu_Khao_Thong_BRW_sherd_v1",
+          "orientation": "reported_linear",
+          "signs": [
+            "M77:047",
+            "M77:261"
+          ],
+          "central_field_mark": null,
+          "harappa_parallel": "Harappa 4589 / 5265"
+        },
+        {
+          "label": "Phu_Khao_Thong_BRW_sherd_v2",
+          "orientation": "reported_linear",
+          "signs": [
+            "M77:048",
+            "M77:373"
+          ],
+          "central_field_mark": null,
+          "harappa_parallel": "Harappa 4589 / 5265"
+        }
+      ],
+      "sequence_verified": false,
+      "co_occurring_tamil_brahmi": false,
+      "tamil_brahmi_text": "None",
+      "complexity_tier": "Multi_Sign_Order",
+      "scholarly_status": "Intriguing pair-order match, but \\~2,000-year chronological gap and fragmentary 2-sign length make chance coincidence difficult to reject without a full combinatorial null model",
+      "primary_source": "Mahadevan (2010), The Hindu / RMRL",
+      "audit_status": "needs_primary_check"
+    },
+    {
+      "entry_id": "MEG_06",
+      "site": "Pattanam",
+      "site_date": "Pattanam (Muciri) (Ernakulam Dist., Kerala) • Iron Age / Early Historic (c. 3rd c. BCE–3rd c. CE) [NEEDS_PRIMARY_CHECK]",
+      "object_id": "Two excavated pottery fragments (NOT_CONFIRMED_IN_SEARCH individual graffiti sherd IDs; cf. cursive Brahmi sherd PT12, SHS 12857)",
+      "graffiti_raw": "Seated anthropomorphic symbol (matching Sanur)",
+      "candidate_indus_raw": "M77:047 / M77:048",
+      "candidate_indus_signs": [
+        "M77:047",
+        "M77:048"
+      ],
+      "ordered_sequences_m77": [],
+      "sequence_verified": false,
+      "co_occurring_tamil_brahmi": false,
+      "tamil_brahmi_text": "Separate sherds at site bear Tamil-Brahmi; co-occurrence on same sherd NOT_CONFIRMED_IN_SEARCH",
+      "complexity_tier": "Complex_Compound (single sign)",
+      "scholarly_status": "Confirms pan-Tamilakam distribution of the Sanur-type seated motif during Early Historic maritime trade, but dates \\~1,600+ years post-Harappan",
+      "primary_source": "Mahadevan, Selvakumar & Shajan (2006), IJDL",
+      "audit_status": "needs_primary_check"
+    },
+    {
+      "entry_id": "MEG_07",
+      "site": "Edakkal Caves",
+      "site_date": "Edakkal Caves (Wayanad Dist., Kerala) • Undated prehistoric/Iron Age petroglyphs + Early Historic Tamil-Brahmi (c. 3rd c. CE Chera epigraphs)",
+      "object_id": "Cave wall petroglyphs (429+ motifs) & Chera rock inscription",
+      "graffiti_raw": "\"Man-with-jar-cup\" anthropomorphic compound; 4-spoked inner-circle wheel; Y-sign; trident accompanying Tamil-Brahmi",
+      "candidate_indus_raw": "\"Man-with-jar-cup\" (M77: exact match NOT_CONFIRMED_IN_SEARCH; cf. Parpola:004 / M77:015-class compound); wheel ≈ M77:391; Y ≈ M77:124–M77:126; Ujjain ≈ M77:146",
+      "candidate_indus_signs": [
+        "M77:124",
+        "M77:125",
+        "M77:126",
+        "Parpola:004",
+        "M77:015",
+        "M77:391",
+        "M77:146"
+      ],
+      "ordered_sequences_m77": [],
+      "sequence_verified": false,
+      "co_occurring_tamil_brahmi": true,
+      "tamil_brahmi_text": "kaṭummi-puta-cēra (Tamil-Brahmi) directly accompanied by a trident symbol",
+      "complexity_tier": "Complex_Compound (man-with-jar) + Simple_Geometric (wheel/trident)",
+      "scholarly_status": "Chronologically unanchored: rock art experts (e.g., Arun Peter Malat) and Vinod (2022–23/2025) caution that Edakkal lacks direct dating for petroglyphs and that geometric wheel/Y/Ujjain similarities are likely universal convergences",
+      "primary_source": "M. R. Raghava Varier (2009); Mahadevan (2003, 2009); Vinod (2022–23/2025) Heritage",
+      "audit_status": "verified"
+    },
+    {
+      "entry_id": "MEG_08",
+      "site": "Anaikoddai",
+      "site_date": "Anaikoddai (Jaffna Peninsula, Sri Lanka) • Megalithic burial, paleographically c. 3rd c. BCE",
+      "object_id": "Steatite / metal signet ring seal (NOT_CONFIRMED_IN_SEARCH museum ID; Univ. of Jaffna excavation)",
+      "graffiti_raw": "Upper register: 3 megalithic signs (a trident-like emblem repeated twice + third linear sign) directly above Brahmi line",
+      "candidate_indus_raw": "Trident-like emblem broadly compared to Indus trident/fork signs (exact M77: concordance NOT_CONFIRMED_IN_SEARCH)",
+      "candidate_indus_signs": [],
+      "ordered_sequences_m77": [],
+      "sequence_verified": false,
+      "co_occurring_tamil_brahmi": true,
+      "tamil_brahmi_text": "Lower register (R→L Early Brahmi / Tamil-Brahmi): ko-ve-ta (Koveta, interpreted as Old Tamil \"king/chieftain\" or disputed Sinhala-Prakrit)",
+      "complexity_tier": "Multi_Sign_Order (biscript layout; simple individual strokes)",
+      "scholarly_status": "Closest South Asian biscript candidate, yet both Mahadevan and Parpola hesitate to treat it as a true bilingual Rosetta Stone: upper marks may be non-linguistic royal/clan emblems (like punch-marked coin symbols) rather than a phonetic equivalent of ko-ve-ta",
+      "primary_source": "Indrapala (1981); Ragupathy (1987); Mahadevan (2003); Rajan (2008)",
+      "audit_status": "verified"
+    },
+    {
+      "entry_id": "MEG_09",
+      "site": "Kodumanal",
+      "site_date": "Kodumanal (Erode Dist., Tamil Nadu) • Iron Age–Early Historic (c. 5th–3rd c. BCE to 2nd c. CE; early 5th c. BCE dates debated)",
+      "object_id": ">300–500 Tamil-Brahmi sherds & massive graffiti corpus (e.g., Kodumanal-TU-PU_089 in Rajan & Sivanantham 2026; cist burial sherds)",
+      "graffiti_raw": "Post-firing geometric & composite graffiti marks (clan-specific marks shared across all pots inside a single megalithic cist) incised at the end of Tamil-Brahmi legends on the same sherd",
+      "candidate_indus_raw": "Specific sherd-level M77:/ICIT: concordances NOT_CONFIRMED_IN_SEARCH (broadly mapped to the 42 base signs in Rajan & Sivanantham 2025/2026)",
+      "candidate_indus_signs": [],
+      "ordered_sequences_m77": [],
+      "sequence_verified": false,
+      "co_occurring_tamil_brahmi": true,
+      "tamil_brahmi_text": "Personal & guild names on BRW/RCPW: viśāki, nikama, akuran, kuviran, pannan, sumanan, sabhamantai",
+      "complexity_tier": "Simple_Geometric & Complex_Compound (co-occurring with script)",
+      "scholarly_status": "Crucial functional evidence: shows graffiti operated as clan/ownership emblems alongside literate Tamil-Brahmi names, rather than turning into phonetic letters; 5th c. BCE AMS dates for Brahmi remain contested by epigraphists (Falk, Salomon)",
+      "primary_source": "K. Rajan (1994, 1996, 2015); Rajan & Sivanantham (2025, 2026)",
+      "audit_status": "verified"
+    },
+    {
+      "entry_id": "MEG_10",
+      "site": "Keeladi / Keezhadi",
+      "site_date": "Keeladi / Keezhadi (Sivaganga Dist., Tamil Nadu) • Urban Early Historic (TNSDA AMS c. 580 BCE sample; Phases IV–XI through 2026)",
+      "object_id": ">72+ Tamil-Brahmi sherds & thousands of graffiti sherds (e.g., KLD-G-0558, KLD-G-0577 in Rajan & Sivanantham 2026 Vol. II, Ch. 6)",
+      "graffiti_raw": "Composite multi-sign graffiti (e.g., KLD-G-0558 coded 2.0 – 30.10 – 19.4 – 39.0 [entry 313; also 2.1 – 9.0 – 34.1 entry 255] and KLD-G-0577 coded 19.0 – 2.0 [entry 311]) & graffiti marks engraved at the terminal end of Tamil-Brahmi names on the same vessel",
+      "candidate_indus_raw": "Exact M77:/ICIT: equivalents for KLD-G-0558 NOT_CONFIRMED_IN_SEARCH (cross-indexed to TNSDA base-sign codes)",
+      "candidate_indus_signs": [],
+      "ordered_sequences_m77": [],
+      "sequence_verified": false,
+      "co_occurring_tamil_brahmi": true,
+      "tamil_brahmi_text": "Personal names: ātaṉ, kuviraṉ-ātaṉ, utiraṉ, tīcaṉ",
+      "complexity_tier": "Multi_Sign_Order (composite strings) & Simple_Geometric",
+      "scholarly_status": "Superimposition of strokes confirms L→R execution and contemporaneous use of graffiti + Tamiḻi; skeptics note the single 580 BCE charcoal date does not securely date every inscribed sherd in the mound",
+      "primary_source": "Sivanantham & Seran (2019); Rajan & Sivanantham (2025, 2026 Vol. II)",
+      "audit_status": "verified"
+    },
+    {
+      "entry_id": "MEG_11",
+      "site": "Marungur",
+      "site_date": "Marungur (Cuddalore Dist., Tamil Nadu) • Early Historic urn burial (paleographically c. 1st c. BCE)",
+      "object_id": "Rescue-collected urn burial potsherd (NOT_CONFIRMED_IN_SEARCH accession ID; 2010 find)",
+      "graffiti_raw": "Broken sherd preserving Tamil-Brahmi letters followed directly by two Indus-like graffiti marks on the same surface",
+      "candidate_indus_raw": "Exact M77:/ICIT: sign IDs NOT_CONFIRMED_IN_SEARCH",
+      "candidate_indus_signs": [],
+      "ordered_sequences_m77": [],
+      "sequence_verified": false,
+      "co_occurring_tamil_brahmi": true,
+      "tamil_brahmi_text": "Fragmentary Tamil-Brahmi personal name (companion urn sherd reads ma-la-a)",
+      "complexity_tier": "Simple_Geometric / Multi_Sign_Order (dual-marked sherd)",
+      "scholarly_status": "Rescue collection from earthmover disturbance (no intact stratigraphy), but confirms late survival of dual Tamil-Brahmi + graffiti marking into the 1st c. BCE",
+      "primary_source": "K. Rajan / T. Subramanian (The Hindu, March 2010)",
+      "audit_status": "verified"
+    },
+    {
+      "entry_id": "MEG_12",
+      "site": "Anuradhapura",
+      "site_date": "Anuradhapura (North Central Province, Sri Lanka) • Iron Age to Early Historic (c. 5th–4th c. BCE Period J–I–G) [NEEDS_PRIMARY_CHECK]",
+      "object_id": "Salgaha Watta / Gedige sherds (individual dual-marked sherd IDs NOT_CONFIRMED_IN_SEARCH; early clay sealing SF 10,249, mould SF 166, and ASW2 inscribed/graffiti sherd catalog series e.g. sf 16472, sf 16595, sf 16313 in Coningham 1996/2006)",
+      "graffiti_raw": "Non-scriptural megalithic graffiti peaks in Period I and drops off by Period G as Prakrit/Early Brahmi spreads; co-occurrence of graffiti and Brahmi documented stratigraphically",
+      "candidate_indus_raw": "Exact M77:/ICIT: concordances NOT_CONFIRMED_IN_SEARCH (cited against B. B. Lal 1960 repertoire)",
+      "candidate_indus_signs": [],
+      "ordered_sequences_m77": [],
+      "sequence_verified": false,
+      "co_occurring_tamil_brahmi": true,
+      "tamil_brahmi_text": "Earliest internationally peer-reviewed radiocarbon-dated Early Brahmi (c. 4th c. BCE, Prakrit personal names; sealing Maga, mould Vatsa Datta)",
+      "complexity_tier": "Simple_Geometric (graffiti replaced by phonetic Brahmi)",
+      "scholarly_status": "Only pre-Ashokan Brahmi dates widely accepted in international peer-reviewed journals; crucially shows graffiti declining as phonetic Brahmi arrives, contradicting a smooth indigenous morphing into Brahmi",
+      "primary_source": "Coningham, Allchin, Batt & Lucy (1996), Cambridge Archaeological Journal 6(1); Coningham (2006)",
+      "audit_status": "needs_primary_check"
+    },
+    {
+      "entry_id": "MEG_13",
+      "site": "Mayiladumparai & Sittannavasal",
+      "site_date": "Mayiladumparai & Sittannavasal (Krishnagiri & Pudukkottai Dists., Tamil Nadu) • Mayiladumparai Iron Age (2172–1615 BCE TNSDA AMS); Sittannavasal cave (c. 2nd–1st c. BCE) [NEEDS_PRIMARY_CHECK]",
+      "object_id": "Mayiladumparai rock art & burial sherds (NOT_CONFIRMED_IN_SEARCH IDs); Sittannavasal Cave (Site XIII, Inscr. 49, Mahadevan 2003)",
+      "graffiti_raw": "Rock-shelter & megalithic graffiti (vessel-like shapes, geometric marks); exact multi-sign sequence matching Indus NOT_CONFIRMED_IN_SEARCH",
+      "candidate_indus_raw": "NOT_CONFIRMED_IN_SEARCH",
+      "candidate_indus_signs": [],
+      "ordered_sequences_m77": [],
+      "sequence_verified": false,
+      "co_occurring_tamil_brahmi": false,
+      "tamil_brahmi_text": "Sittannavasal preserves Jaina Tamil-Brahmi rock-bed inscription (Site XIII, Inscr. 49), not co-incised with Indus-like pottery graffiti",
+      "complexity_tier": "Simple_Geometric",
+      "scholarly_status": "Mayiladumparai's early 3rd/2nd-millennium BCE iron dates narrow the chronological gap if independently replicated, but peer-reviewed verification of associated multi-sign graffiti syntax is lacking",
+      "primary_source": "Mahadevan (2003); Rajan & Sivanantham (2025, 2026)",
+      "audit_status": "needs_primary_check"
+    }
+  ],
+  "typological_matrix_part3": [
+    {
+      "model_id": "FAM_01",
+      "language_family_or_model": "1. Proto-Dravidian (Parpola, Mahadevan, Southworth, Krishnamurti)",
+      "fits_right_terminal_cliff": "STRONG FIT. Strictly SOV, head-final, exclusively suffixing agglutinative morphology; obligatory terminal case/person/title suffixes (e.g., masculine/honorific or genitive/oblique endings) naturally generate a sharp right-edge entropy cliff.",
+      "fits_medial_bridge_741": "STRONG FIT. Modifier-before-head syntax produces disjoint Left (attribute/title/place/genitive modifier) vs. Right (head noun/office) pools; a diacritic on M77:342 (ICIT:740 → ICIT:741 / Parpola:312 / M77:342†) cleanly models a genitive/oblique stem-forming suffix (cf. Proto-Dravidian oblique -tt- / -in- linking modifier to head) that turns a terminal nominal suffix into a medial linker.",
+      "fits_bngl_bare_core_before_closer": "STRONG FIT. Bare nominal roots/stems (BNGL personal or institutional names) sit directly before agglutinated terminal suffixes/titles (92.6%), matching strict head-final Dravidian NP structure.",
+      "major_structural_or_chronological_clashes": "Archaeological/Substrate Tension: Limited securely identifiable Dravidian loanwords in the earliest family books of the Rigveda (Witzel argues Dravidian loans increase only in Middle/Late Rigveda; contested by Southworth & Parpola); \\~1,000-yr gap to attested Old Tamil.",
+      "testable_phase10_prediction": "If ICIT:741 is an oblique/genitive bridge, strings X + ICIT:741 + Y + ICIT:740 should exhibit recursive head-final dependency where X can independently appear terminating in ICIT:740 in standalone SEAL texts, whereas Y behaves like an invariant title/office class; SEAL:R dropping ICIT:741 while raising M77:387/M77:015 should reflect syntactic compounding (zero-marked N+N compounds replacing explicit oblique markers).",
+      "mentioned_signs": [
+        "M77:342",
+        "ICIT:740",
+        "ICIT:741",
+        "Parpola:312",
+        "M77:387",
+        "M77:015"
+      ],
+      "audit_status": "verified"
+    },
+    {
+      "model_id": "FAM_02",
+      "language_family_or_model": "2. Para-Munda / Austroasiatic (Witzel's early \"Harappan / Kubhā-Vipāś\" substrate)",
+      "fits_right_terminal_cliff": "POOR FIT (Major Clash). Proto-Austroasiatic and reconstructed Para-Munda are fundamentally prefixing and infixing (e.g., Witzel's ka-, ki-, ku-, Cər- prefixes in Rigvedic substrate vocabulary) with SVO/head-initial tendencies; modern Munda shifted to SOV/suffixing only later via South Asian areal convergence.",
+      "fits_medial_bridge_741": "POOR FIT. Prefixing/infixing morphology predicts a left-edge low-entropy prefix cliff (closed class of prefixes) and high-entropy right-edge stems—the inverse of our observed High-H Prefix → Sharp Right-Edge Terminal Cliff.",
+      "fits_bngl_bare_core_before_closer": "WEAK FIT. Bare cores preceding mandatory right-edge wrappers conflict with Proto-Austroasiatic prefixal derivation unless the script artificially suppressed native prefixes and wrote only postposed bureaucratic tags.",
+      "major_structural_or_chronological_clashes": "Direct Morphosyntactic Inversion: Witzel himself notes that Munda shifted from prefixing to suffixing after contact with a South Asian suffixing substrate (\"Language X\" / Dravidian). Also lacks strong lexical evidence in Sindh/Gujarat (Witzel restricts Para-Munda mainly to Greater Punjab).",
+      "testable_phase10_prediction": "Under a prefixing Para-Munda model, left-edge slots should show low conditional entropy (H_left < H_right) and recurring closed-set prefixes across BNGL and SEAL corpora—already falsified by the lab's High-H Prefix → Low-H Terminal Cliff asymmetry.",
+      "mentioned_signs": [],
+      "audit_status": "verified"
+    },
+    {
+      "model_id": "FAM_03",
+      "language_family_or_model": "3. Elamite / Zagrosian (McAlpin Proto-Elamo-Dravidian; Desset Linear Elamite)",
+      "fits_right_terminal_cliff": "GOOD FIT. Elamite is strictly SOV, agglutinative, and suffixing, using closed sets of nominal class/gender suffixes (e.g., animate -k/-r, inanimate -me) and administrative/royal formulas that terminate in fixed nominal/class markers.",
+      "fits_medial_bridge_741": "GOOD FIT. Elamite employs productive suffixal derivation and genitive/attributive linking (modifier-head or suffix-copying concord), capable of partitioning disjoint Left/Right slots and modifying a terminal suffix into a medial relational marker.",
+      "fits_bngl_bare_core_before_closer": "GOOD FIT. Bare roots/names sit directly before right-edge suffixal classifiers/titles; furthermore, Elamite administrative glyptics show direct Bronze Age trade contact with Harappa (2400–1900 BCE).",
+      "major_structural_or_chronological_clashes": "Script-Scale & Epigraphic Divergence: Linear Elamite (c. 2300–1880 BCE, Desset 2022) is an \\~80–110-sign alpha-syllabary/phonographic script (LB_SYLL: scale), whereas Indus maintains V ≈ 390–430 (UR3S: logo-syllabic scale); additionally, Elamite noun-class concord copies suffixes onto modifiers, which would predict repeated terminal closers inside one inscription (rare in Indus).",
+      "testable_phase10_prediction": "Test suffix-copying/concord in Indus texts: Elamite-type nominal concord predicts elevated repetition of ICIT:740/ICIT:520/ICIT:390 within the same 4–6 sign string (both medially and finally), whereas pure head-final Dravidian suppresses internal repetition of the exact terminal marker in favor of a distinct oblique bridge (ICIT:741).",
+      "mentioned_signs": [
+        "ICIT:740",
+        "ICIT:520",
+        "ICIT:390",
+        "ICIT:741"
+      ],
+      "audit_status": "verified"
+    },
+    {
+      "model_id": "FAM_04",
+      "language_family_or_model": "4. Proto-Indo-Aryan / Pre-Vedic Indo-Iranian (Chronological & BMAC layer: Lubotsky, Witzel, Parpola)",
+      "fits_right_terminal_cliff": "PARTIAL MORPHOLOGICAL FIT / SEVERE STRUCTURAL CLASH. Indo-Iranian is suffixing (inflected case/number/gender endings), so a right-edge drop in entropy is possible for nominative/genitive endings; however, fusional declension paradigms vary across stems (-aḥ, -am, -asya, -ā, -iḥ), predicting a broader, stem-conditioned right-edge distribution rather than an ultra-dominant universal closer (ICIT:740 alone \\~10% of all tokens / \\~33% of endings).",
+      "fits_medial_bridge_741": "WEAK FIT. Fusional IE languages do not typically convert a universal nominative/genitive case ending into an invariant bilateral medial bridge via a single diacritic (ICIT:740 → ICIT:741 / Parpola:312 / M77:342†) while maintaining strictly disjoint Left/Right lexicons, nor do they drop that marker cleanly in late seals in favor of logographic compound ligatures.",
+      "fits_bngl_bare_core_before_closer": "PARTIAL FIT. Bare stems can precede case suffixes in logographic-plus-phonetic-complement writing (like Hittite cuneiform), though Indo-Iranian lacks any Bronze Age logo-syllabic tradition.",
+      "major_structural_or_chronological_clashes": "Disqualifying Chronological & Linguistic Clashes: Mainstream historical linguistics and archaeogenetics (Lubotsky 2001; Witzel 1999; Parpola 2012; Narasimhan et al. 2019) place Proto-Indo-Iranian in the Sintashta/Andronovo steppe (c. 2100–1800 BCE), acquiring BMAC substrate loanwords (uṣṭra \"camel\", khara \"donkey\", iṣṭi \"brick\") before entering South Asia after c. 1900–1700 BCE—centuries after the Mature Indus script (2600–1900 BCE) was standardized. Rigvedic armaka (\"ruins\") and non-IE river/flora substrates confirm Indo-Aryan arrival post-urbanization.",
+      "testable_phase10_prediction": "If fusional Indo-Aryan declension generated the right cliff, terminal closers (ICIT:740, ICIT:520, ICIT:390, ICIT:090, ICIT:151) must show stem-class mutual exclusivity (specific BNGL roots strictly locked to one declension ending across all contexts), whereas an agglutinative/bureaucratic system allows the same BNGL core to take different terminal markers depending on artifact class (SEAL vs. TABL vs. BNGL).",
+      "mentioned_signs": [
+        "ICIT:740",
+        "ICIT:741",
+        "Parpola:312",
+        "M77:342",
+        "ICIT:520",
+        "ICIT:390",
+        "ICIT:090",
+        "ICIT:151"
+      ],
+      "audit_status": "verified"
+    },
+    {
+      "model_id": "FAM_05",
+      "language_family_or_model": "5. Extinct South Asian Isolates / Multilingual Harappan (Nihali, Burushaski, Kusunda, Southworth's \"Indus\" / Masica's \"Language X\")",
+      "fits_right_terminal_cliff": "COMPATIBLE (Typologically Underconstrained). Burushaski, Nihali, and Kusunda are SOV and predominantly suffixing (Burushaski has pronominal prefixes on verbs/inalienable nouns, but suffixing nominal case/number morphology).",
+      "fits_medial_bridge_741": "COMPATIBLE (For Suffixing Isolates). An extinct SOV agglutinative/suffixing Harappan isolate (Southworth's inferred \"Indus\" language) or a multilingual lingua franca written logographically can easily generate bilateral bridges and disjoint positional slots.",
+      "fits_bngl_bare_core_before_closer": "STRONG FIT (Especially for Logo-Syllabic Lingua Franca). A V ≈ 390–430 logo-syllabic seal system allows speakers of multiple regional Harappan tongues (e.g., Punjab vs. Sindh vs. Gujarat) to share standardized bureaucratic wrappers (ICIT:740, ICIT:741) around regional BNGL personal/clan cores.",
+      "major_structural_or_chronological_clashes": "Epistemic Non-Falsifiability / Regional Uniformity Tension: Because extinct isolates leave no attested grammar, the hypothesis is hard to falsify lexically; conversely, if Harappa were strongly multilingual phonetically, we would expect sharper regional divergences in terminal grammatical closers—yet ICIT:740 remains terminal at \\~74%+ even at peripheral sites outside Mohenjo-daro and Harappa.",
+      "testable_phase10_prediction": "Measure cross-regional divergence of the 4-slot skeleton (Sindh vs. Punjab vs. Gujarat vs. Gulf seals): multilingual phonetic encoding predicts distinct regional terminal-closer sets (ICIT:740 replaced by local morphs), whereas a single elite administrative language (or non-phonetic logographic code) preserves identical right-edge closers across all regions.",
+      "mentioned_signs": [
+        "ICIT:740",
+        "ICIT:741"
+      ],
+      "audit_status": "verified"
+    },
+    {
+      "model_id": "FAM_06",
+      "language_family_or_model": "6. Non-Linguistic Institutional Formula / Heraldic-Accounting Code (Farmer–Sproat–Witzel 2004; Proto-Elamite administrative benchmark)",
+      "fits_right_terminal_cliff": "STRONG FIT. Fixed-field administrative codes, accounting ledgers, and heraldic/bureaucratic templates routinely terminate in a mandatory closed-class status/institution/authority marker (cf. Proto-Elamite line-final headers/commodities or modern postal/tax codes), producing an ultra-sharp right-edge entropy cliff.",
+      "fits_medial_bridge_741": "STRONG FIT. A structured slot-grammar (comparable to Proto-Elamite CLASSIFIER → PERSONNEL → COMMODITY) explicitly partitions Left and Right slots with fixed delimiter / relational operators (ICIT:741, ICIT:002, ICIT:001).",
+      "fits_bngl_bare_core_before_closer": "STRONG FIT. Open-class identifiers (individual/workshop/guild BNGL monograms) framed by fixed institutional prefixes and right-edge authority/commodity tags (92.6%) directly match administrative tagging conventions; dropping ICIT:741 in late SEAL:R while raising compound emblems (M77:387, M77:015) fits institutional emblem fusion / bureaucratic reform.",
+      "major_structural_or_chronological_clashes": "Vocabulary-Scale & Diacritic-Flip Friction: Farmer et al. (2004) struggled to explain why a purely heraldic/cultic system exhibits strict linear syntax up to 17 signs and consistent directional orientation (>83% R→L), and why a single stroke diacritic (Mod 905) systematically converts a terminal sign (M77:342 / ICIT:740) into a medial grammatical bridge (M77:342† / Parpola:312 / ICIT:741)—a behavior far more characteristic of morphological or syllabic-determinative scripts than pure heraldry. Yet October 2026 null-model replications confirm that standard entropy tests cannot separate short (\\~4-sign) natural-language texts from synthetic slot-grammar codes.",
+      "testable_phase10_prediction": "Discriminative Test vs. Linguistic Models: Run a morphological productivity vs. fixed-field test: (a) test whether BNGL-core signs exhibit Zipfian recombination across multiple non-seal artifact genres (TABL, POT, COPP) with shifting grammatical wrappers (favoring logo-syllabic language) versus rigid \"semantic locks\" tied strictly to specific seal animals/object classes (as reported in 2026 MDP analysis of Indus seal-animal locks, favoring para-linguistic administrative coding).",
+      "mentioned_signs": [
+        "ICIT:741",
+        "ICIT:002",
+        "ICIT:001",
+        "M77:387",
+        "M77:015",
+        "M77:342",
+        "ICIT:740",
+        "Parpola:312"
+      ],
+      "audit_status": "verified"
+    }
+  ]
+}

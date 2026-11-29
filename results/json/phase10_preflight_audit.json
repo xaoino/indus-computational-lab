@@ -1,0 +1,48 @@
+{
+  "schema_validation": "PASSED",
+  "zero_unprefixed_sign_ids": true,
+  "zero_nan_inf": true,
+  "contact_orphans_v1": {
+    "n": 38,
+    "audit_counts": {
+      "needs_primary_check": 33,
+      "verified": 5
+    },
+    "sequence_verified_count": 1,
+    "in_gulf_v4_count": 21,
+    "region_counts": {
+      "BMAC_Central_Asia": 10,
+      "Iran_Elam_Jiroft": 12,
+      "Mesopotamia": 10,
+      "Oman_Magan": 4,
+      "Gulf": 2
+    }
+  },
+  "late_harappan_intermediaries_v1": {
+    "n": 10,
+    "audit_counts": {
+      "verified": 4,
+      "needs_primary_check": 6
+    },
+    "sequence_verified_count": 1,
+    "survival_of_740_counts": {
+      "vanished": 2,
+      "unverified": 3,
+      "attested": 3,
+      "absent": 2
+    }
+  },
+  "megalithic_graffiti_v1": {
+    "n": 13,
+    "audit_counts": {
+      "verified": 7,
+      "needs_primary_check": 6
+    },
+    "sequence_verified_count": 2,
+    "co_occurring_tamil_brahmi_count": 6,
+    "part3_n": 6,
+    "part3_audit_counts": {
+      "verified": 6
+    }
+  }
+}

@@ -1,0 +1,244 @@
+{
+  "schema_version": "1.0",
+  "source": "knowledge_base/05_late_harappan_megalithic_brahmi_and_substrates.md",
+  "section": "Part I: Chronological Bridge Table — Late Harappan & Chalcolithic Intermediary Inscriptions",
+  "record_count": 10,
+  "audit_status_counts": {
+    "verified": 4,
+    "needs_primary_check": 6
+  },
+  "records": [
+    {
+      "site_id": "LH_01",
+      "site": "Harappa",
+      "site_region": "Harappa (Punjab, Pakistan)",
+      "culture_date": "Late Harappan Transition (Period 4: c. 1900–1800 BCE) & Cemetery H (Period 5: c. 1800–1700 BCE, extending elsewhere to c. 1300 BCE)",
+      "artifact_type": "One geometric seal (Period 4), two graffiti potsherds (Period 4), two slashed-rim sherds (Period 4/5); canonical inscribed seals vanish",
+      "attested_indus_signs_raw": "NOT_CONFIRMED_IN_SEARCH (no canonical multi-sign Indus texts attested in HARP Period 4–5 seals; geometric seal motifs only)",
+      "attested_indus_signs": [],
+      "ordered_sequence_m77": [],
+      "sequence_verified": false,
+      "complex_vs_geometric": "Predominantly Geometric / potter's slashes",
+      "survival_of_740_or_741_raw": "Vanished in Period 4–5 stratified HARP seals (ICIT:740/M77:342 & ICIT:741/Parpola:312/M77:342† cease with Period 3C urban administration)",
+      "survival_of_740": "vanished",
+      "survival_of_741": "vanished",
+      "mentioned_survival_signs": [
+        "ICIT:740",
+        "M77:342",
+        "ICIT:741",
+        "Parpola:312"
+      ],
+      "primary_source": "Meadow & Kenoyer (2010), CISI Vol. 3 Pt. 1 (MASI 96)",
+      "audit_status": "verified"
+    },
+    {
+      "site_id": "LH_02",
+      "site": "Chanhu-daro & Jhukar",
+      "site_region": "Chanhu-daro & Jhukar (Sindh, Pakistan) [NEEDS_PRIMARY_CHECK]",
+      "culture_date": "Jhukar Phase / Late Harappan (c. 1900–1700 BCE)",
+      "artifact_type": "Circular/button stamp seals (C-41 to C-50, Jk-1 to Jk-2) lacking Indus script; occasional post-firing potsherd graffiti",
+      "attested_indus_signs_raw": "Seals carry geometric/BMAC-related motifs without Indus signs; potsherd sign concordance NOT_CONFIRMED_IN_SEARCH (print-only in CISI 1–2 / Fuls 2022 §3.30)",
+      "attested_indus_signs": [],
+      "ordered_sequence_m77": [],
+      "sequence_verified": false,
+      "complex_vs_geometric": "Geometric on seals; sparse linear graffiti on pottery",
+      "survival_of_740_or_741_raw": "Vanished on Jhukar seals; survival of ICIT:740 or ICIT:741 on Jhukar pottery NOT_CONFIRMED_IN_SEARCH",
+      "survival_of_740": "vanished",
+      "survival_of_741": "vanished",
+      "mentioned_survival_signs": [
+        "ICIT:740",
+        "ICIT:741"
+      ],
+      "primary_source": "Mackay (1943); Joshi & Parpola (1987) CISI 1; Shah & Parpola (1991) CISI 2",
+      "audit_status": "needs_primary_check"
+    },
+    {
+      "site_id": "LH_03",
+      "site": "Rangpur",
+      "site_region": "Rangpur (Saurashtra, Gujarat) [NEEDS_PRIMARY_CHECK]",
+      "culture_date": "Late Harappan (Rangpur IIB–IIC: c. 1900–1700 BCE) & Lustrous Red Ware (Rangpur III: c. 1700–1400 BCE)",
+      "artifact_type": "Red Ware and Lustrous Red Ware potsherds with post-firing incised graffiti (Rgp-1 in CISI 1; extensive graffiti plates XXV B–XXVIII)",
+      "attested_indus_signs_raw": "Specific M77:/ICIT: concordance per sherd NOT_CONFIRMED_IN_SEARCH (note: Parpola excluded most Rangpur graffiti from CISI as short \"pot-marks\", retaining Rgp-1)",
+      "attested_indus_signs": [],
+      "ordered_sequence_m77": [],
+      "sequence_verified": false,
+      "complex_vs_geometric": "Mixed Simple Geometric & cursive linear pottery marks",
+      "survival_of_740_or_741_raw": "NOT_CONFIRMED_IN_SEARCH for ICIT:740 (M77:342) and ICIT:741 (Parpola:312/M77:342†); claimed cursive survival of selected Indus pottery signs, though mainstream CISI editors classify most as pot-marks",
+      "survival_of_740": "unverified",
+      "survival_of_741": "unverified",
+      "mentioned_survival_signs": [
+        "ICIT:740",
+        "M77:342",
+        "ICIT:741",
+        "Parpola:312"
+      ],
+      "primary_source": "S. R. Rao (1962–63), Ancient India 18–19, p. 130, Pls. XXV B–XXVIII; Joshi & Parpola (1987) MASI 86",
+      "audit_status": "needs_primary_check"
+    },
+    {
+      "site_id": "LH_04",
+      "site": "Rojdi",
+      "site_region": "Rojdi (Rajkot Dist., Gujarat) [NEEDS_PRIMARY_CHECK]",
+      "culture_date": "Sorath Harappan (Rojdi A–C, Mature to Late Harappan c. 2500–1700 BCE; Rojdi C Late Harappan 1900–1700 BCE; exact sub-phase of inscribed bowl NOT_CONFIRMED_IN_SEARCH)",
+      "artifact_type": "Convex-sided bowl and red-ware potsherds with incised graffiti / short Harappan inscription (no steatite seals recovered)",
+      "attested_indus_signs_raw": "Reported 3- to 4-sign short inscription on convex-sided bowl + graffiti including the \"jar\" sign (ICIT:740 / M77:342 / Parpola:311); full sequence NOT_CONFIRMED_IN_SEARCH",
+      "attested_indus_signs": [
+        "ICIT:740",
+        "M77:342",
+        "Parpola:311"
+      ],
+      "ordered_sequence_m77": [],
+      "sequence_verified": false,
+      "complex_vs_geometric": "Complex (short multi-sign Indus inscription in cursive pottery execution)",
+      "survival_of_740_or_741_raw": "ICIT:740 (M77:342) attested on pottery graffiti; ICIT:741 (Parpola:312/M77:342†) NOT_CONFIRMED_IN_SEARCH",
+      "survival_of_740": "attested",
+      "survival_of_741": "unverified",
+      "mentioned_survival_signs": [
+        "ICIT:740",
+        "M77:342",
+        "ICIT:741",
+        "Parpola:312"
+      ],
+      "primary_source": "Possehl & Raval (1989), Harappan Civilization and Rojdi",
+      "audit_status": "needs_primary_check"
+    },
+    {
+      "site_id": "LH_05",
+      "site": "Daimabad",
+      "site_region": "Daimabad (Ahmednagar Dist., Maharashtra) [NEEDS_PRIMARY_CHECK]",
+      "culture_date": "Period II Late Harappan (PRL-426: 3710 ± 210 BP, c. 2200–1600 BCE) & Period V Jorwe (c. 1400–1000 BCE)",
+      "artifact_type": "Two terracotta circular/button seals (Houses 16 & 17; CISI 1 Dmd-1–Dmd-3), one cylinder seal (Dmd-4, NE Iranian/BMAC style with horse riders), and three Late Harappan painted/incised sherds",
+      "attested_indus_signs_raw": "House 16 button seal (Dmd-1) with single jar sign (ICIT:740 / M77:342 / Parpola:311); House 17 button seal (Dmd-2/Dmd-3) with 2 Indus signs (NOT_CONFIRMED_IN_SEARCH); painted Jorwe marks excluded from CISI",
+      "attested_indus_signs": [
+        "ICIT:740",
+        "M77:342",
+        "Parpola:311"
+      ],
+      "ordered_sequence_m77": [
+        "M77:342"
+      ],
+      "sequence_verified": false,
+      "complex_vs_geometric": "Complex (authentic Late Harappan terracotta seals with Indus signs) + Geometric (later Jorwe pot-marks)",
+      "survival_of_740_or_741_raw": "ICIT:740 (M77:342) attested on Late Harappan seal Dmd-1/sherd; ICIT:741 (Parpola:312/M77:342†) NOT_CONFIRMED_IN_SEARCH",
+      "survival_of_740": "attested",
+      "survival_of_741": "unverified",
+      "mentioned_survival_signs": [
+        "ICIT:740",
+        "M77:342",
+        "ICIT:741",
+        "Parpola:312"
+      ],
+      "primary_source": "S. A. Sali (1986), Daimabad 1976–79 (MASI 83); Joshi & Parpola (1987) CISI 1",
+      "audit_status": "needs_primary_check"
+    },
+    {
+      "site_id": "LH_06",
+      "site": "Bet Dwarka",
+      "site_region": "Bet Dwarka (Gulf of Kutch, Gujarat)",
+      "culture_date": "Late Harappan (BDK-VI: c. 19th–14th c. BCE; Rao dated BDK-I/II intertidal finds to c. 17th–15th c. BCE via TL/ceramic typology)",
+      "artifact_type": "One conch-shell rectangular seal (three-headed animal motif, Persian Gulf affinity), one 7-sign inscribed wide-mouthed jar (intertidal zone BDK I–II), one 2-sign onshore sherd",
+      "attested_indus_signs_raw": "NOT_CONFIRMED_IN_SEARCH (S. R. Rao proposed 7 \"Late Harappan/proto-Brahmi\" characters; heavily critiqued: intertidal secondary context, unverified script bridge, and Rao's rejected Sanskrit reading mahāgacha-shah-pa)",
+      "attested_indus_signs": [],
+      "ordered_sequence_m77": [],
+      "sequence_verified": false,
+      "complex_vs_geometric": "Disputed Cursive Linear (not canonical Mature Indus)",
+      "survival_of_740_or_741_raw": "Unverified / Disputed (ICIT:740 & ICIT:741 NOT_CONFIRMED_IN_SEARCH)",
+      "survival_of_740": "unverified",
+      "survival_of_741": "unverified",
+      "mentioned_survival_signs": [
+        "ICIT:740",
+        "ICIT:741"
+      ],
+      "primary_source": "S. R. Rao (1987, 1999); Sundaresh & A. S. Gaur (1998, 2005)",
+      "audit_status": "verified"
+    },
+    {
+      "site_id": "LH_07",
+      "site": "Prabhas Patan / Somnath",
+      "site_region": "Prabhas Patan / Somnath (Saurashtra, Gujarat)",
+      "culture_date": "Late Harappan / Prabhas Culture (c. 1800–1400 BCE)",
+      "artifact_type": "Bifacial steatite seal-amulet (CISI 1: Pbs-1, BMAC-type showing horses/animals)",
+      "attested_indus_signs_raw": "No Indus script signs on Pbs-1 (iconographic BMAC-type seal); pottery graffiti NOT_CONFIRMED_IN_SEARCH",
+      "attested_indus_signs": [],
+      "ordered_sequence_m77": [],
+      "sequence_verified": false,
+      "complex_vs_geometric": "Iconographic / Non-Scriptural",
+      "survival_of_740_or_741_raw": "Absent on seal Pbs-1; pottery NOT_CONFIRMED_IN_SEARCH",
+      "survival_of_740": "absent",
+      "survival_of_741": "unverified",
+      "mentioned_survival_signs": [],
+      "primary_source": "Nanavati et al. (1971); Joshi & Parpola (1987) CISI 1; Parpola (2005)",
+      "audit_status": "verified"
+    },
+    {
+      "site_id": "LH_08",
+      "site": "Hulas",
+      "site_region": "Hulas (Saharanpur Dist., Western UP)",
+      "culture_date": "Mature-to-Late Harappan transition / Bara-affiliated (c. 2200–1700 BCE; sealing Reg. No. 990 from unstratified deposit)",
+      "artifact_type": "Terracotta sealing (CISI 1: Hls-1, Reg. No. 990) impressed by a rectangular Mature-style stamp seal (56.69 × 39.17 mm) + 2 additional inscribed objects",
+      "attested_indus_signs_raw": "Complete 3-sign R→L text: M77:249 – M77:169 – M77:342 (ICIT:740 / Parpola:311), identically attested at Mohenjo-daro (no. 2600, copper tablet no. 2912), Harappa (no. 5404), and Chanhu-daro (no. 6128)",
+      "attested_indus_signs": [
+        "M77:249",
+        "M77:169",
+        "M77:342",
+        "ICIT:740",
+        "Parpola:311"
+      ],
+      "ordered_sequence_m77": [
+        "M77:249",
+        "M77:169",
+        "M77:342"
+      ],
+      "sequence_verified": true,
+      "complex_vs_geometric": "Complex (canonical Mature 3-sign formula)",
+      "survival_of_740_or_741_raw": "ICIT:740 (M77:342) attested in terminal position (note: unstratified findspot limits Late Harappan dating certainty)",
+      "survival_of_740": "attested",
+      "survival_of_741": "unverified",
+      "mentioned_survival_signs": [
+        "ICIT:740",
+        "M77:342"
+      ],
+      "primary_source": "K. N. Dikshit (1982, ASI Excavations at Hulas); Joshi & Parpola (1987) CISI 1",
+      "audit_status": "verified"
+    },
+    {
+      "site_id": "LH_09",
+      "site": "Alamgirpur",
+      "site_region": "Alamgirpur (Meerut Dist., Western UP) [NEEDS_PRIMARY_CHECK]",
+      "culture_date": "Late Harappan (c. 1900–1500 BCE, followed by PGW after an occupation gap)",
+      "artifact_type": "Ceramic trough & pottery fragments bearing incised graffiti (Agr-1 to Agr-3 in CISI 1; 6 inscribed items listed in Fuls 2022/2023 ICIT §3.1; no canonical seals)",
+      "attested_indus_signs_raw": "Exact M77:/ICIT: sign list NOT_CONFIRMED_IN_SEARCH (print-only in CISI 1 / Fuls 2022 §3.1)",
+      "attested_indus_signs": [],
+      "ordered_sequence_m77": [],
+      "sequence_verified": false,
+      "complex_vs_geometric": "Simple Geometric / Cursive Graffiti",
+      "survival_of_740_or_741_raw": "NOT_CONFIRMED_IN_SEARCH",
+      "survival_of_740": "unverified",
+      "survival_of_741": "unverified",
+      "mentioned_survival_signs": [],
+      "primary_source": "Y. D. Sharma (IAR); Dikshit (ASI Excavations at Hulas); Joshi & Parpola (1987) CISI 1",
+      "audit_status": "needs_primary_check"
+    },
+    {
+      "site_id": "LH_10",
+      "site": "Navdatoli, Inamgaon & Prakash",
+      "site_region": "Navdatoli, Inamgaon & Prakash (MP & Maharashtra) [NEEDS_PRIMARY_CHECK]",
+      "culture_date": "Central Indian Malwa (c. 1700–1400 BCE) & Deccan Jorwe (c. 1400–900/700 BCE; Prakash Chalcolithic to Iron Age)",
+      "artifact_type": "Post-firing incised graffiti and pre-firing painted potter's marks on Malwa Ware, Jorwe Ware, and White-Painted Black-and-Grey Ware",
+      "attested_indus_signs_raw": "Simple linear marks (tridents, arrows, cross-hatches, stylized human figures—note: Lal 1960 Symbol 54, Pl. XXXIII, is attested at Nevasa & Rangpur IIC, NOT_CONFIRMED_IN_SEARCH at Navdatoli, Prakash, or Inamgaon); exact M77:/ICIT: matches largely restricted to trivial strokes; NOT_CONFIRMED_IN_SEARCH for multi-sign Indus syntax",
+      "attested_indus_signs": [],
+      "ordered_sequence_m77": [],
+      "sequence_verified": false,
+      "complex_vs_geometric": "Simple Geometric / isolated pictograms (potter's & owner's marks)",
+      "survival_of_740_or_741_raw": "Absent (ICIT:740 & ICIT:741 not verified in Malwa/Jorwe Chalcolithic corpora)",
+      "survival_of_740": "absent",
+      "survival_of_741": "absent",
+      "mentioned_survival_signs": [
+        "ICIT:740",
+        "ICIT:741"
+      ],
+      "primary_source": "Sankalia, Subbarao & Deo (1958); B. B. Lal (1960), Ancient India 16; Dhavalikar, Sankalia & Ansari (1988)",
+      "audit_status": "needs_primary_check"
+    }
+  ]
+}

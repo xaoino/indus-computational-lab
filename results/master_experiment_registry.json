@@ -1,0 +1,486 @@
+{
+  "schema_version": "1.0",
+  "repository": "https://github.com/xaoino/indus-computational-lab",
+  "author": "Indus Computational Lab",
+  "local_toolchain": {
+    "python": "3.14",
+    "pytest": "9.2.0",
+    "pdflatex": false,
+    "xelatex": false,
+    "bibtex": false,
+    "pandoc": false,
+    "git": false,
+    "latex_verification_mode": "programmatic_latex_and_bibtex_linter"
+  },
+  "experiments": [
+    {
+      "exp_id": "Exp 01",
+      "phase": 3,
+      "title": "Motif vs. Sign Mutual Information & Site-Stratified Controls",
+      "script_path": "scripts/experiments/exp01_motif_sign_mi.py",
+      "json_artifacts": [
+        "results/json/exp01_motif_sign_mi.json"
+      ],
+      "seed": 20261126,
+      "n_perm": 2000,
+      "authoritative_verdict": "Falsified / Null",
+      "key_post_carbon_metrics": {
+        "cnmi_motif_given_site": 0.100307,
+        "cnmi_p_strat": 0.045977,
+        "nmi_site_sign": 0.089515,
+        "nmi_site_p": 0.0005
+      },
+      "carbon_audit_notes": "Sign vocabulary tracks archaeological site (p=0.0005), not iconographic animal motif (p_strat=0.0460, dedup 0.0795; Vidale/Frenez q=1.0000)."
+    },
+    {
+      "exp_id": "Exp 02",
+      "phase": 3,
+      "title": "Allograph Over-Splitting (HYB) & Stroke-Numeral Height Audit",
+      "script_path": "scripts/experiments/exp02_allograph_clustering.py",
+      "json_artifacts": [
+        "results/json/exp02_allograph_clustering.json"
+      ],
+      "seed": 20261127,
+      "n_perm": 2000,
+      "authoritative_verdict": "Downgraded",
+      "key_post_carbon_metrics": {
+        "icit_hyb_merged_pairs": 6,
+        "mayig_intrasign_sig": 0
+      },
+      "carbon_audit_notes": "Phase 5 Carbon audit downgraded 6 HYB merges to sensitivity-only (3/6 fail intact-only gating; 817/861 unmerged, addressed via HYB2) and falsified ICIT:350/353 under-split on intact SEAL:S (n=0 for ICIT:353)."
+    },
+    {
+      "exp_id": "Exp 03",
+      "phase": 3,
+      "title": "Gulf / Foreign-Syntax Language Model & Meluhhan Onomastic Comparison",
+      "script_path": "scripts/experiments/exp03_gulf_foreign_syntax.py",
+      "json_artifacts": [
+        "results/json/exp03_gulf_foreign_syntax.json"
+      ],
+      "seed": 20261128,
+      "n_perm": 2000,
+      "authoritative_verdict": "Downgraded",
+      "key_post_carbon_metrics": {
+        "verified_meluhhan_foreign_n": 2
+      },
+      "carbon_audit_notes": "Exp 3b null (n=2 native Meluhhan names); Exp 3a superseded by Rule-2 compliant Exp 12B v2 and Exp 20 Gulf v4 triangulation."
+    },
+    {
+      "exp_id": "Exp 04",
+      "phase": 4,
+      "title": "Functional Anatomy of Openers (091) & Productive Terminal ICIT:740",
+      "script_path": "scripts/experiments/exp04_openers_and_dropped_finals.py",
+      "json_artifacts": [
+        "results/json/exp04_openers_and_dropped_finals.json"
+      ],
+      "seed": 20261129,
+      "n_perm": 2000,
+      "authoritative_verdict": "Mixed",
+      "key_post_carbon_metrics": {
+        "icit_740_h_left_bits": 6.0687,
+        "icit_740_q_bh": 0.0025,
+        "icit_700_h_left_bits": 2.4977,
+        "icit_700_q_bh": 0.8456
+      },
+      "carbon_audit_notes": "Exp 4B ICIT:740/M77:342 productive terminal Holds across all 6 major sites (q=0.0025); ICIT:700 NULL as suffix; Exp 4A Gulf opener broken by Rule-2 audit and superseded by Exp 12B v2 / Exp 20 / Exp 22."
+    },
+    {
+      "exp_id": "Exp 05",
+      "phase": 4,
+      "title": "Ventris Site Paradigms & Partial vs. Full Stroke-Numeral Functional Split",
+      "script_path": "scripts/experiments/exp05_ventris_site_paradigms_and_strokes.py",
+      "json_artifacts": [
+        "results/json/exp05_ventris_site_paradigms_and_strokes.json"
+      ],
+      "seed": 20261130,
+      "n_perm": 2000,
+      "authoritative_verdict": "Falsified / Null",
+      "key_post_carbon_metrics": {
+        "exp5a_seal_s_surviving_stems": 0
+      },
+      "carbon_audit_notes": "Exp 5A/5B site paradigms falsified by SEAL:S-only control (0/50 stems survive); Exp 5C within-SEAL:S stroke-height split broken by single-sign ICIT:002 confound and pseudoreplication (see Exp 05c)."
+    },
+    {
+      "exp_id": "Exp 05c",
+      "phase": 5,
+      "title": "Molded-Duplicate Confound Gate & Tablet [Stroke]+700 Staircase",
+      "script_path": "scripts/experiments/exp05c_dedup_audit.py",
+      "json_artifacts": [
+        "results/json/exp05c_dedup_audit.json"
+      ],
+      "seed": 20261200,
+      "n_perm": 2000,
+      "authoritative_verdict": "Mixed",
+      "key_post_carbon_metrics": {
+        "m77_dedup_rho_tok": 0.207,
+        "m77_dedup_p_perm": 0.0005,
+        "icit_tab_dedup_rho_tok": 0.2929
+      },
+      "carbon_audit_notes": "Carbon exposed token-level pseudoreplication & ICIT:002 confound in SEAL:S (Pos G collapses to 0.822, p=0.878 without 002), while confirming cross-artifact SEAL vs. TAB split and two-tier [1-2] vs [3-4]+700 tablet concentration."
+    },
+    {
+      "exp_id": "Exp 06",
+      "phase": 4,
+      "title": "Powered Onomastic Cohort Lengths, Reduplication & Gulf Manger Omission",
+      "script_path": "scripts/experiments/exp06_powered_onomastics_and_contact_fit.py",
+      "json_artifacts": [
+        "results/json/exp06_powered_onomastics_and_contact_fit.json"
+      ],
+      "seed": 20261131,
+      "n_perm": 2000,
+      "authoritative_verdict": "Falsified / Null",
+      "key_post_carbon_metrics": {},
+      "carbon_audit_notes": "Exp 6.2/6.3/6.4 falsified/null; Exp 6.1 broken for Rule 2 violation (9/10 unverified/pseudo_script), superseded cleanly by Exp 12B v2, Exp 20, and Exp 22."
+    },
+    {
+      "exp_id": "Exp 07",
+      "phase": 5,
+      "title": "Internal Rosetta Triangulation (7A/7B) & Tablet-Seal Vocabulary Bridge (7C)",
+      "script_path": "scripts/experiments/exp07_internal_rosetta_bipartite_graph.py",
+      "json_artifacts": [
+        "results/json/exp07_internal_rosetta_bipartite_graph.json"
+      ],
+      "seed": 20261207,
+      "n_perm": 2000,
+      "authoritative_verdict": "Mixed",
+      "key_post_carbon_metrics": {
+        "exp7a_dedup_sig_count": 0
+      },
+      "carbon_audit_notes": "Exp 7A 1:1 Rosetta (0/42 dedup tests pass) and Exp 7B (q_len=0.9630) Falsified/Null; Exp 7C TAB<->SEAL:S bridge & 2-face XOR asymmetry Holds under Carbon clean re-test (p<=0.0010) and Exp 11A."
+    },
+    {
+      "exp_id": "Exp 08",
+      "phase": 5,
+      "title": "Harris/PMI Block Segmentation (8A), 002 Pivot (8B), Fish Slot (8C), Emblem Null (8D)",
+      "script_path": "scripts/experiments/exp08_compositional_grammar_and_emblem_null.py",
+      "json_artifacts": [
+        "results/json/exp08_compositional_grammar_and_emblem_null.json"
+      ],
+      "seed": 20261208,
+      "n_perm": 2000,
+      "authoritative_verdict": "Mixed",
+      "key_post_carbon_metrics": {
+        "exp8c_dedup_fish_ppmi_cos": 0.1483,
+        "exp8c_q_bh": 0.0007,
+        "exp8d_mi_i_i1_obs": 3.4615,
+        "exp8d_mi_i_i2_obs": 3.0353
+      },
+      "carbon_audit_notes": "Exp 8B Falsified (Miller-Madow bias, q=0.0240); Exp 8A CV delta_PV NULL vs positional null (p=0.1098) while delta_PMI Holds; Exp 8C Holds (13 HYB substitutes); Exp 8D cross_slot_stem_frac & multi_suffix NULL, MI(i;i+2) downgraded to Markov-1 + local 3-grams."
+    },
+    {
+      "exp_id": "Exp 09",
+      "phase": 5,
+      "title": "Visual Ligature Conservation (9A), Mirrored Signs (9B) & 091 Portability (9C)",
+      "script_path": "scripts/experiments/exp09_visual_ligatures_mirrors_and_091_portability.py",
+      "json_artifacts": [
+        "results/json/exp09_visual_ligatures_mirrors_and_091_portability.json"
+      ],
+      "seed": 20261209,
+      "n_perm": 2000,
+      "authoritative_verdict": "Downgraded",
+      "key_post_carbon_metrics": {},
+      "carbon_audit_notes": "Exp 9B/9C Falsified/Null; Exp 9A script-wide Automated_HighSim collapses to NULL without Fish-Fish pairs (0.0427 vs 0.0356), Fish-only p_star_pos=0.0225>0.01."
+    },
+    {
+      "exp_id": "Exp 10",
+      "phase": 6,
+      "title": "Non-Local Agreement Ceiling & ExactCellPerm_CMI_markov1",
+      "script_path": "scripts/experiments/exp10_nonlocal_agreement_and_generative_ceiling.py",
+      "json_artifacts": [
+        "results/json/exp10_nonlocal_agreement_and_generative_ceiling.json"
+      ],
+      "seed": 20261310,
+      "n_perm": 2000,
+      "authoritative_verdict": "Falsified / Null",
+      "key_post_carbon_metrics": {
+        "raw_icit_full_excess": 0.0298,
+        "raw_icit_full_q": 0.0009,
+        "raw_icit_coll_excess": -0.0026,
+        "raw_icit_coll_q": 1.0,
+        "seal_s_ma_rho_seq": 0.1892,
+        "seal_s_ma_q": 0.2644
+      },
+      "carbon_audit_notes": "Post-Fix Carbon PASS. ExactCellPerm proves zero non-local syntax after >=3-gram collapse (z=-1.62 to -3.40, q=1.00); Menzerath-Altmann compression NULL (q=0.2644)."
+    },
+    {
+      "exp_id": "Exp 11",
+      "phase": 6,
+      "title": "2-Face Tablet Voucher Combinatorics & 3-Sided Prism Architecture",
+      "script_path": "scripts/experiments/exp11_tablet_prism_combinatorics.py",
+      "json_artifacts": [
+        "results/json/exp11_tablet_prism_combinatorics.json"
+      ],
+      "seed": 20261311,
+      "n_perm": 2000,
+      "authoritative_verdict": "Mixed",
+      "key_post_carbon_metrics": {
+        "tab_only_n_both_measure": 0.0,
+        "tab_only_xor_2gram": 0.4086,
+        "tab_only_xor_q": 0.0011,
+        "stem_a_seal_s_2gram": 0.8034,
+        "zero_meas_seal_s_2gram": 0.5872
+      },
+      "carbon_audit_notes": "Exp 11A n_both_measure=0, XOR asymmetry (q=0.0011), Stem_A SEAL:S overlap (80.3% vs 58.7%), and 8 cross-mound series Hold; NODF/mqf downgraded (provenance-sensitive); Exp 11B 3-sided prism class excess Null."
+    },
+    {
+      "exp_id": "Exp 12",
+      "phase": 6,
+      "title": "Commutation Graph Modularity (12A) & Domestic SEAL:R Geometry Control (12B)",
+      "script_path": "scripts/experiments/exp12_commutation_graph_and_round_seal_control.py",
+      "json_artifacts": [
+        "results/json/exp12_commutation_graph_and_round_seal_control.json"
+      ],
+      "seed": 20261312,
+      "n_perm": 2000,
+      "authoritative_verdict": "Mixed",
+      "key_post_carbon_metrics": {
+        "g2_w_Q_3way_obs": 0.0761,
+        "g2_w_Q_2way_fnf_obs": 0.0767,
+        "g2_w_density_fish_obs": 2.8214
+      },
+      "carbon_audit_notes": "Exp 12A Graph (ii) weighted sub-community modularity Holds (q<=0.0086); T_full/C_full Null. Exp 12B SEAL:R vs SEAL:S shift Holds (mislabeling as round seals corrected in Phase 7 Exp 12B v2)."
+    },
+    {
+      "exp_id": "Exp 12B v2",
+      "phase": 7,
+      "title": "Laursen (2010) Tier-1 Gulf SEAL:C vs. Domestic SEAL:S & Late SEAL:R Triangulation",
+      "script_path": "scripts/experiments/exp12b_v2_gulf_sealr_triangulation.py",
+      "json_artifacts": [
+        "results/json/exp12b_v2_gulf_sealr_triangulation.json"
+      ],
+      "seed": 20261412,
+      "n_perm": 2000,
+      "authoritative_verdict": "Holds",
+      "key_post_carbon_metrics": {
+        "tier1_icit_seal_c_n": 6,
+        "tier1_icit_seal_c_cy_n": 7
+      },
+      "carbon_audit_notes": "Carbon PASS (07b). Fixes Phase 6 SEAL:R taxonomy and Rule-2 Tier-1 audit (expanded to v4 in Exp 20)."
+    },
+    {
+      "exp_id": "Exp 13",
+      "phase": 6,
+      "title": "Everyday Objects, Tools (IMPL/BNGL/POT/ROD) & TAG Positive Control",
+      "script_path": "scripts/experiments/exp13_everyday_objects_and_tools_cross_register.py",
+      "json_artifacts": [
+        "results/json/exp13_everyday_objects_and_tools_cross_register.json"
+      ],
+      "seed": 20261313,
+      "n_perm": 2000,
+      "authoritative_verdict": "Holds",
+      "key_post_carbon_metrics": {
+        "n_powered_tests": 174,
+        "n_sig_q01": 31
+      },
+      "carbon_audit_notes": "Carbon PASS (06b). TAG mirrors SEAL:S; BNGL & POT diverge (q=0.0038); Fish+13 on everyday media NULL; IMPL (n=7) descriptive-only; ROD [Stroke]+700 flagged 1-object fragile."
+    },
+    {
+      "exp_id": "Exp 14",
+      "phase": 7,
+      "title": "Bronze Age Comparanda Benchmark (Ur III Sign/Word & Linear B)",
+      "script_path": "scripts/experiments/exp14_bronze_age_comparanda_benchmark.py",
+      "json_artifacts": [
+        "results/json/exp14_bronze_age_comparanda_benchmark.json"
+      ],
+      "seed": 20261414,
+      "n_perm": 2000,
+      "authoritative_verdict": "Holds",
+      "key_post_carbon_metrics": {
+        "ur3s_collapse_frac": 0.7564,
+        "ur3w_collapse_frac": 0.4334,
+        "lb_syll_collapse_frac": 0.342,
+        "fi_coll_z": 0.0
+      },
+      "carbon_audit_notes": "Post-Fix Carbon PASS (07b) after fixing UR3 {d}x / inline comment / pipe-compound leaks and LB_FULL editorial tokens; resolves 2-ULP FI tie."
+    },
+    {
+      "exp_id": "Exp 15",
+      "phase": 7,
+      "title": "Path C Deep Dive: BNGL/POT Subtypes, Late SEAL:R Restructuring & Fish vs. NonFish-13",
+      "script_path": "scripts/experiments/exp15_pathC_detective_deep_dive.py",
+      "json_artifacts": [
+        "results/json/exp15_pathC_detective_deep_dive.json"
+      ],
+      "seed": 20261515,
+      "n_perm": 2000,
+      "authoritative_verdict": "Holds",
+      "key_post_carbon_metrics": {
+        "bngl_overlap_seal_s_types": 47,
+        "bngl_total_types": 51
+      },
+      "carbon_audit_notes": "Carbon PASS (07b). BNGL 92.2% lexical overlap with anti-740 syntax; SEAL:R 741 extinction & 002->013/806/407/154 shift holds within Mohenjo-daro; Fish->520 vs NF13->390."
+    },
+    {
+      "exp_id": "Exp 16",
+      "phase": 8,
+      "title": "HARP & Mohenjo-daro Stratigraphic Isolation, Early Origins & Table-6 Compound Shift",
+      "script_path": "scripts/experiments/exp16_diachronic_stratigraphy_and_origins.py",
+      "json_artifacts": [
+        "results/json/exp16_diachronic_stratigraphy_and_origins.json",
+        "results/json/phase8_stratigraphy_audit.json"
+      ],
+      "seed": 20261616,
+      "n_perm": 2000,
+      "authoritative_verdict": "Mixed",
+      "key_post_carbon_metrics": {
+        "yv_t6_seal_r_rate": 0.2625,
+        "yv_t6_seal_s_rate": 0.1524,
+        "yv_t6_q_bh": 0.0035
+      },
+      "carbon_audit_notes": "Post-Fix Carbon PASS (08b) with exact 28-sign Table 6 (26.25% vs 15.24%, q=0.0035) and ICIT:151 3.95%. Early tablet origin of SEAL:R Falsified/Null."
+    },
+    {
+      "exp_id": "Exp 17",
+      "phase": 8,
+      "title": "Stoneware Bangle (BNGL) Bare-Name Projection & Right-Wrapper Enrichment",
+      "script_path": "scripts/experiments/exp17_bngl_bare_name_projection.py",
+      "json_artifacts": [
+        "results/json/exp17_bngl_bare_name_projection.json"
+      ],
+      "seed": 20261717,
+      "n_perm": 2000,
+      "authoritative_verdict": "Mixed",
+      "key_post_carbon_metrics": {
+        "l1_right_wrapper_obs": 0.9263,
+        "l1_right_wrapper_ctrl": 0.8274,
+        "l1_right_wrapper_q": 0.0015
+      },
+      "carbon_audit_notes": "Carbon PASS (08b). Exp 17A pooled positional projection Falsified/Null (q>=0.4258); Exp 17B L=1 non-framing BNGL monograms take right wrappers (92.6% vs 82.7%, q=0.0015)."
+    },
+    {
+      "exp_id": "Exp 18",
+      "phase": 8,
+      "title": "Blind Relational-Bridge Calibration (UR3S:dumu #1) & Slot-Entropy Polarity",
+      "script_path": "scripts/experiments/exp18_relational_bridge_and_slot_anatomy.py",
+      "json_artifacts": [
+        "results/json/exp18_relational_bridge_and_slot_anatomy.json"
+      ],
+      "seed": 20261818,
+      "n_perm": 2000,
+      "authoritative_verdict": "Holds",
+      "key_post_carbon_metrics": {
+        "top3_mean_B_obs": 0.5753,
+        "top3_mean_B_q": 0.002,
+        "top3_mean_S_obs": 0.5125,
+        "top3_mean_S_q": 0.002
+      },
+      "carbon_audit_notes": "Post-Fix Carbon PASS (08b) with symmetric top_k_cmi_only=10 in Null 3."
+    },
+    {
+      "exp_id": "Exp 19",
+      "phase": 9,
+      "title": "4-Way Bronze Age Typological Triangle (Proto-Elamite PE_FULL vs. PE_NONNUM)",
+      "script_path": "scripts/experiments/exp19_proto_elamite_4way_triangle.py",
+      "json_artifacts": [
+        "results/json/exp19_proto_elamite_4way_triangle.json"
+      ],
+      "seed": 20261919,
+      "n_perm": 2000,
+      "authoritative_verdict": "Holds",
+      "key_post_carbon_metrics": {
+        "pe_full_n_3_8": 1385,
+        "pe_nonnum_n_3_8": 389,
+        "pe_full_top3_B": 0.5226,
+        "pe_full_top3_B_q": 0.0007
+      },
+      "carbon_audit_notes": "Carbon PASS (09b). Zero CDLI Proto-Elamite parser leaks; PE_FULL cliff collapses upon numeral removal (PE_NONNUM q=0.0092); blind M388 #1, M288 #2."
+    },
+    {
+      "exp_id": "Exp 20",
+      "phase": 9,
+      "title": "Gadd (1932) Ur Seal Plates & Tier-1 Gulf v4 Triangulation",
+      "script_path": "scripts/experiments/exp20_gulf_v4_update.py",
+      "json_artifacts": [
+        "results/json/exp20_gulf_v4_update.json"
+      ],
+      "seed": 20262020,
+      "n_perm": 2000,
+      "authoritative_verdict": "Holds",
+      "key_post_carbon_metrics": {
+        "v4_icit_seal_c": 7,
+        "v4_icit_seal_c_cy": 8
+      },
+      "carbon_audit_notes": "Post-Fix Carbon PASS (09b). Gadd No. 2 = ICIT:3897.1 promoted; ICIT:6000.1 = 3898.1 duplicate guarded; Gadd No. 7 primary-text note corrected per Gadd 1932 p. 8."
+    },
+    {
+      "exp_id": "Exp 21",
+      "phase": 9,
+      "title": "3-Cycle Autonomous Bridge Anatomy (741, 002, 001 vs. Medial 740)",
+      "script_path": "scripts/experiments/exp21_autonomous_bridge_anatomy.py",
+      "json_artifacts": [
+        "results/json/exp21_cycle1_baseline.json",
+        "results/json/exp21_cycle2_headers_and_741_vs_740.json",
+        "results/json/exp21_cycle3_sealr_fate_and_grounding.json"
+      ],
+      "seed": 20262121,
+      "n_perm": 2000,
+      "authoritative_verdict": "Mixed",
+      "key_post_carbon_metrics": {
+        "mi_L_imm": 0.7709,
+        "mi_R_imm": 0.3885,
+        "h2b_741_standalone_740_q": 0.0874,
+        "h3b_bridge_x_site_q": 1.0,
+        "h3b_bridge_x_motif_q": 0.0935
+      },
+      "carbon_audit_notes": "Post-Fix Carbon PASS (09b). H1 & H2a Hold; H2b Falsified/Null (leave-one-out medial_740 suffix_740 fixed from 68.0% to 26.8% NS); H3a swap Holds; H3b grounding Null = free compositional grammar."
+    },
+    {
+      "exp_id": "Exp 22",
+      "phase": 10,
+      "title": "Contact-Zone Orphans, Two-Tier Gulf vs. External Square & Biscript Ledger",
+      "script_path": "scripts/experiments/exp22_contact_orphans_and_biscript_audit.py",
+      "json_artifacts": [
+        "results/json/exp22_contact_orphans_and_biscript_audit.json"
+      ],
+      "seed": 20262222,
+      "n_perm": 2000,
+      "authoritative_verdict": "Holds",
+      "key_post_carbon_metrics": {
+        "gulf_v4_c_init_surp": 9.2,
+        "gulf_v4_c_fin_surp": 5.43,
+        "gulf_v4_ccy_001_rate": 0.5,
+        "ext_sq_final_top5": 0.6
+      },
+      "carbon_audit_notes": "Carbon PASS (10b). Strict Rule-2 quarantine (33 needs_primary_check excluded); BMAC (n=3) & Iran (n=4) flagged UNDERPOWERED."
+    },
+    {
+      "exp_id": "Exp 23",
+      "phase": 10,
+      "title": "Zhang-Suen Morphological Complexity & Late Harappan / Megalithic Anti-Pareidolia",
+      "script_path": "scripts/experiments/exp23_late_harappan_megalithic_anti_pareidolia.py",
+      "json_artifacts": [
+        "results/json/exp23_late_harappan_megalithic_anti_pareidolia.json"
+      ],
+      "seed": 20262323,
+      "n_perm": 2000,
+      "authoritative_verdict": "Mixed",
+      "key_post_carbon_metrics": {
+        "t2_mod_mean": 55.66,
+        "basic_mean": 47.75,
+        "t2_q_bh": 0.0015,
+        "sulur_rl_4fact_p": 0.25
+      },
+      "carbon_audit_notes": "Carbon PASS (10b). Post-1900 BCE geometric attrition Holds (q=0.0024); Megalithic compound continuity & Sulur dish sequence alignment Falsified/Null (underpowered n=1, p>=0.0175)."
+    },
+    {
+      "exp_id": "Exp 24",
+      "phase": 10,
+      "title": "3-Axis Typological Polarity, Medial 740 Enclitic Tail & 6-Family Constraint Falsifier",
+      "script_path": "scripts/experiments/exp24_typological_constraint_falsifier.py",
+      "json_artifacts": [
+        "results/json/exp24_typological_constraint_falsifier.json"
+      ],
+      "seed": 20262424,
+      "n_perm": 2000,
+      "authoritative_verdict": "Holds",
+      "key_post_carbon_metrics": {
+        "seal_s_affix_conc_asym": 0.3239,
+        "seal_s_branch_h_asym": 0.4067,
+        "seal_s_delta_bridge": 0.3761,
+        "medial_740_p090_obs": 0.4639,
+        "bngl_core_h_bits": 1.482
+      },
+      "carbon_audit_notes": "Post-Fix Carbon PASS (10b). Sheet 12 BNGL closer range fixed dynamically to 1-3 top-5 / 1-9 total closers/core; non-circular (L,i) controls on medial 740->090 enclitic tail."
+    }
+  ]
+}

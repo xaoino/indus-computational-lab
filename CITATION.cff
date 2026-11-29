@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, derived datasets, or preprint, please cite it using the metadata below."
+title: "Compositional Formula Grammar of the Indus Script: Cross-Script Benchmarking Against Proto-Elamite, Ur III, and Linear B"
+type: software
+authors:
+  - name: "Indus Computational Lab"
+    affiliation: "Independent Research"
+version: "1.0.0"
+date-released: "2026-11-28"
+license: MIT
+repository-code: "https://github.com/xaoino/indus-computational-lab"
+url: "https://github.com/xaoino/indus-computational-lab"
+contact:
+  - name: "Indus Computational Lab"
+    website: "https://github.com/xaoino/indus-computational-lab/issues"
+abstract: "Open-science release (Phases 1-10, Exp 01-24) investigating the structural syntax, register architecture, diachronic stratigraphy, and Bronze Age typological position of the Indus script against Proto-Elamite, Ur III seal legends, and Linear B, calibrated with global deduplication, exact within-cell permutation nulls, and an adversarial referee workflow."
+keywords:
+  - Indus script
+  - computational epigraphy
+  - Proto-Elamite
+  - Ur III
+  - Linear B
+  - null models
+  - South Asian archaeology

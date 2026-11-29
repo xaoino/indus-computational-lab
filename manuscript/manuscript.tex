@@ -1,0 +1,209 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{rotating}
+\usepackage{graphicx}
+\usepackage[round]{natbib}
+\usepackage{xurl}
+\usepackage{hyperref}
+\usepackage{microtype}
+\setlength{\emergencystretch}{1.5em}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue,
+  citecolor=blue,
+  urlcolor=blue
+}
+
+\title{\textbf{Compositional Formula Grammar of the Indus Script: Cross-Script Benchmarking Against Proto-Elamite, Ur III, and Linear B}}
+
+\author{
+  Indus Computational Lab (Independent Research --- pseudonymous)\\
+  \textit{Independent Research}\\
+  Contact: \url{https://github.com/xaoino/indus-computational-lab/issues}\\
+  Repository: \url{https://github.com/xaoino/indus-computational-lab}
+}
+
+\date{November 28, 2026}
+
+\begin{document}
+\maketitle
+\vspace{-1.4em}
+
+\begin{abstract}
+Recent entropy-based critiques demonstrate that global bigram statistics on short Indus inscriptions ($L = 4\text{--}8$) overlap with synthetic non-linguistic slot baselines, reopening whether the Indus sign system encodes spoken morphosyntax or an institutional emblem code. We present an integrated, adversarially audited computational investigation (Phases 1--10, \texttt{Exp 01}--\texttt{Exp 24}) across globally deduplicated Harappan corpora (\texttt{Raw\_\allowbreak ICIT}, \texttt{HYB}, \texttt{HYB2}, \texttt{Raw\_\allowbreak M77}) benchmarked directly against zero-leak Bronze Age comparanda: Proto-Elamite (\texttt{PE\_\allowbreak FULL:}, \texttt{PE\_\allowbreak NONNUM:}), Ur III Sumerian administrative seal legends (\texttt{UR3S:}, \texttt{UR3W:}), Mycenaean Linear B (\texttt{LB\_\allowbreak SYLL:}), and length-matched Sanskrit (\texttt{SA:}), Tamil (\texttt{TA:}), and Finnish (\texttt{FI:}) strings. Under unbiased within-cell Markov-1 permutation (\texttt{ExactCellPerm\_\allowbreak CMI\_\allowbreak markov1}), Mature square seals (\texttt{SEAL:S}, $n = 1{,}132$ dedup) lose $38.1\%$ of $L = 3\text{--}8$ inscriptions to recurring $\ge 3$-grams and exhibit zero residual non-local agreement ($z = -1.70$, $q_{\mathrm{BH}} = 1.0000$)---a property shared with formulaic Ur III seals (\texttt{UR3S:} $75.6\%$, $z = -2.37$, $q_{\mathrm{BH}} = 1.0000$) and short Linear B tablets (\texttt{LB\_\allowbreak SYLL:} $34.2\%$, $z = -1.52$, $q_{\mathrm{BH}} = 1.0000$). However, a three-axis typological battery ($L = 4\text{--}8$) uniquely isolates \texttt{SEAL:S} ($\mathrm{Affix\_\allowbreak Conc\_\allowbreak Asym} = +0.324$, $\mathrm{Branch\_\allowbreak H\_\allowbreak Asym} = +0.407$, blind bridge directionality $\Delta_{\mathrm{bridge}} = +0.376$ bits, all $q_{\mathrm{BH}} = 0.0008$) from patronymic-final Ur III ($-0.359$), Linear B ($-0.176$), and Proto-Elamite ($\mathrm{Branch\_\allowbreak H\_\allowbreak Asym} = 0.000$), whose terminal cliff collapses upon numeral removal (\texttt{PE\_\allowbreak FULL:} $+0.233$ to \texttt{PE\_\allowbreak NONNUM:} $+0.053$ at $L = 6$; mean $+0.101$, $q_{\mathrm{BH}} = 0.0092$). Inside \texttt{SEAL:S}, autonomous bridge decomposition reveals a regionally invariant ($q_{\mathrm{BH}} = 0.4798$) four-slot compositional product grammar---\texttt{[Left Header] + [Left-Selected Bridge (ICIT:741, 002, 001)]} $\times$ \texttt{[Shared Right Core (Fish vs.\ NonFish-13)] + [Institutional Closer]} ($\mathrm{MI}_{L,\mathrm{imm}} = 0.771$ vs.\ $\mathrm{MI}_{R,\mathrm{imm}} = 0.388$ bits, $q_{\mathrm{BH}} = 0.0008$; city/motif/core independence $q_{\mathrm{BH}} \ge 0.0935$)---alongside a closed medial \texttt{ICIT:740} $\to$ \texttt{090} enclitic tail ($46.4\%$ vs.\ $0.3\%$ matched controls, $q_{\mathrm{BH}} = 0.0008$). Cross-register triangulation confirms dual-face tablet voucher asymmetry ($n_{\mathrm{both\_measure}} = 0$, $q_{\mathrm{BH}} = 0.0011$), stoneware bangle (\texttt{BNGL}) $L = 1$ bare-core right wrapping ($92.6\%$, $q_{\mathrm{BH}} = 0.0015$), Late Harappan rectangular bar seal (\texttt{SEAL:R}, $n = 247$) restructuring (\texttt{002} $\to$ \texttt{013}, \texttt{741} $\to$ $0\%$, exact 28-sign Table-6 ligature surge $26.25\%$ vs.\ $15.24\%$, $q_{\mathrm{BH}} = 0.0035$), two-tier contact-zone divergence on Gulf \texttt{v4} circular seals ($\mathrm{init\_\allowbreak surprisal\_\allowbreak S} = 9.20$, $\mathrm{final\_\allowbreak surprisal\_\allowbreak S} = 5.43$, $q_{\mathrm{BH}} = 0.0054$), and post-1900 BCE geometric attrition falsifying Megalithic compound continuity. Without inventing phonetic readings, these constraints eliminate Para-Munda and Proto-Indo-Aryan while leaving a calibrated tie between a head-final agglutinative SOV language and a non-linguistic institutional slot code.
+\end{abstract}
+
+\newpage
+\section*{Significance Statement}
+Quantitative studies of the undeciphered Indus script have long struggled with molded tablet duplicates, conflated artifact registers, and finite-sample entropy biases that manufacture false linguistic signals or exaggerate non-linguistic randomness. By combining strict parser hygiene, global exact-sequence deduplication, unbiased within-cell permutation tests, and a three-tier AI-lead / execution-worker / fresh-context adversarial referee (\texttt{Carbon}) protocol, this study establishes the internal compositional grammar of Indus stamp seals and positions it quantitatively inside a four-way Bronze Age typological triangle alongside Proto-Elamite, Ur III, and Linear B. Equally, it publishes a complete ledger of falsified hypotheses and referee-caught confounds, demonstrating how computational epigraphy can tighten typological and archaeological constraints rigorously even prior to a bilingual decipherment.
+
+\section{Introduction}
+For nearly a century since the publication of the Mohenjo-daro and Harappa excavations and Gadd's Ur seal corpus \citep{gadd1932,mahadevan1977,parpola1994}, computational studies of the Indus Valley sign system (c.\ 2600--1900 BCE) have oscillated between two poles. Information-theoretic analyses have shown that Indus inscriptions deviate sharply from uniform symbol draws in conditional bigram entropy \citep{rao2009,tiwari2026}. Yet skeptics and recent synthetic-baseline benchmarks \citep{farmer2004,nair2026,raghavendra2026} rightly caution that global bigram entropy and uncalibrated positional scores cannot separate spoken morphosyntax from structured non-linguistic administrative, heraldic, or accounting codes on short texts averaging $4.6$ signs.
+
+Two empirical blind spots have persistently distorted quantitative modeling of the Indus corpus. First, digitized sign corpora (\texttt{M77} and \texttt{ICIT}) aggregate functionally distinct media---square steatite stamp seals (\texttt{SEAL:S}), Late Harappan rectangular bar seals (\texttt{SEAL:R}), incised and bas-relief miniature tablets (\texttt{TAB:I}, \texttt{TAB:B}), copper tablets (\texttt{TAB:C}), clay sealings (\texttt{TAG}), stoneware bangles (\texttt{BNGL}), and pottery graffiti (\texttt{POT})---alongside hundreds of verbatim molded duplicates. Second, statistical claims of linguistic structure or non-linguistic collapse are rarely calibrated head-to-head against attested Bronze Age corpora of matching inscription length ($L = 3\text{--}8$), such as Proto-Elamite accounting lines, Ur III cuneiform seal legends, and Mycenaean Linear B tablets.
+
+To resolve these ambiguities without speculative phonetics or forced translations, we executed a 10-phase, 24-experiment computational program (\texttt{Exp 01}--\texttt{Exp 24}) under a three-tier governance protocol (\texttt{Neon} Lead, \texttt{Hydrogen} Workers, and fresh-context \texttt{Carbon} Referee). Every dataset was strictly prefix-isolated, evaluated under fixed-seed Monte Carlo permutation nulls ($n = 2{,}000$, Benjamini--Hochberg $q_{\mathrm{BH}} \le 0.01$), and cross-checked against primary excavation plates and monographs.
+
+\section{Corpora, Paleographic Standardization, and Parser Audit}
+
+\subsection{Clean Indus Inventories and Five Parser Fixes}
+Primary Indus data derive from the Interactive Corpus of Indus Texts (\texttt{ICIT}) \citep{wells_fuls_icit} and Mahadevan's concordance (\texttt{M77}) \citep{mahadevan1977}. Adversarial audits during Phases 5--6 exposed five silent parser hazards common in digitized Indus pipelines, all resolved deterministically in \texttt{corpus\_clean.py}:
+\begin{enumerate}
+  \item \textbf{Non-Linear Geometry Exclusion:} All $22$ intact domestic non-linear \texttt{ICIT} inscriptions ($11$ top-to-bottom \texttt{T/B}, $6$ symmetrical \texttt{SYM}, $5$ boustrophedon \texttt{BUS}, including $5$ \texttt{SEAL:S} seals and $5$ vertical copper tools \texttt{IMPL}) are excluded from linear sequence corpora.
+  \item \textbf{Global Exact-Sequence Deduplication:} Per-site or per-subtype deduplication leaked $44$ cross-site verbatim \texttt{SEAL:S} duplicates across cross-validation folds and counted identical Harappan formulas multiple times across \texttt{TAB:I}, \texttt{TAB:B}, and \texttt{SEAL:R}. Global exact-sequence deduplication yields $n = 1{,}132$ intact linear \texttt{SEAL:S} ($1{,}089$ at $L \ge 2$), $247$ \texttt{SEAL:R} ($240$ at $L \ge 2$), $501$ \texttt{TAB:I/B}, $68$ \texttt{TAB:C}, $41$ \texttt{TAG}, $146$ \texttt{POT}, $31$ \texttt{BNGL}, $17$ \texttt{ROD}, $35$ \texttt{MISC}, $7$ linear \texttt{IMPL}, and sparse domestic \texttt{SEAL:C} ($4$) and \texttt{SEAL:CY} ($3$) (Table~\ref{tab:corpus_registers}).
+  \item \textbf{Object-Level Integrity Before Filtering:} Grouping \texttt{ICIT} records by \texttt{obj\_\allowbreak id} prior to filtering damaged (\texttt{ICIT:000}/\allowbreak\texttt{999}/\allowbreak\texttt{[}/\allowbreak\texttt{]}) or multiline (\texttt{/}) faces prevents $124$ truncated multi-face objects from masquerading as intact single-face objects and enforces $\mathrm{declared\_\allowbreak sides} = \mathrm{len}(\mathrm{intact\_\allowbreak faces})$ ($491$ full / $375$ dedup 2-face tablets; $37$ full / $17$ dedup 3-sided prisms).
+  \item \textbf{Prism Isolation and \texttt{M77} Multiline Separation:} Strictly separates $2$-face tablets from $\ge 3$-sided prisms and isolates $107$ \texttt{M77} \texttt{.1/.2/.3} single-sided multiline seals ($82$ intact) and $235$ single-row intact \texttt{.10} records from \texttt{.10/.20} 2-face tablets ($351$ full / $245$ dedup) and \texttt{.10/.20/.30} prisms ($18$ full / $14$ dedup).
+  \item \textbf{Prefix-Isolated Inventories:} Every \texttt{ICIT} test runs across \texttt{Raw\_\allowbreak ICIT} (\texttt{ICIT:}), \texttt{HYB} (\texttt{HYB:}, merging $6$ Phase 3 allograph pairs while preserving partial vs.\ full stroke numerals \texttt{Parpola:\allowbreak 121--124} vs.\ \texttt{144--150} and \texttt{ICIT:350} vs.\ \texttt{353}), and \texttt{HYB2} (\texttt{HYB2:}, merging \texttt{ICIT:817} and \texttt{861}), alongside \texttt{Raw\_\allowbreak M77} (\texttt{M77:}).
+\end{enumerate}
+
+\input{tables/tab01_corpus_and_registers.tex}
+
+\subsection{Sign-Design Decomposition, Stratigraphy, and External Gulf v4}
+Following \citet{yadav_vahia2011}, \texttt{M77}'s $417$ signs decompose into $154$ basic signs, $149$ compound ligatures, and $114$ modified signs built with $21$ modifiers (\texttt{901--921}), anchored by \texttt{Table 8a} (\texttt{Mod 905} flipping final \texttt{M77:342}/\allowbreak\texttt{ICIT:740} into $85.88\%$ medial \texttt{M77:343}/\allowbreak\texttt{ICIT:741}) and the exact $28$-sign \texttt{Table 6} basic-sign compound set. Harappa \texttt{HARP} horizons (Periods 1--2 $>3700\text{--}2600$ BCE, 3A $2600\text{--}2450$ BCE, 3B $2450\text{--}2200$ BCE, 3C $2200\text{--}1900$ BCE, Periods 4--5 $1900\text{--}1700$ BCE) \citep{kenoyer2009,kenoyer2020} are strictly isolated from Mohenjo-daro Marshall/Mackay strata (\texttt{Intermediate}, \texttt{Late}).
+
+For external contact-zone seals (\texttt{seals\_\allowbreak gulf\_\allowbreak primary\_\allowbreak v4.json}), only records passing \texttt{audit\_\allowbreak status} == \textquotedblleft\texttt{verified}\textquotedblright, intact linear completeness, and non-\texttt{pseudo\_\allowbreak script} screening enter primary tests. Direct visual verification of \citet{laursen2010} and \citet{gadd1932} establishes $n = 7$ verified intact external Gulf \texttt{SEAL:C} (\texttt{ICIT:3863.1, 5227.1, 5229.1, 2153.1, 3897.1} [Gadd No.\ 2 = Laursen No.\ 16], \texttt{6000.1, 3889.1} [Gadd No.\ 17 = Babylon]) plus $n = 1$ \texttt{SEAL:CY} (\texttt{ICIT:3882.1}, Susa \texttt{Sb 2425}), deduplicates \texttt{ICIT:3898.1} into \texttt{ICIT:6000.1} (Gadd No.\ 16), documents Gadd No.\ 7 (\texttt{U.11958}, cylinder bearing $1$ certain cross-hatched \textquotedblleft fish\textquotedblright\ sign $+ 2$ uncertain marks, excluded for cylinder morphology and $<2$ verified signs), and quarantines $21$ non-verified rows ($20$ \texttt{not\_\allowbreak confirmed}, $1$ \texttt{needs\_\allowbreak primary\_\allowbreak check}). Similarly, $33$ of $38$ rows in \texttt{contact\_\allowbreak orphans\_\allowbreak v1.json} tagged \texttt{needs\_\allowbreak primary\_\allowbreak check} are quarantined from primary testing.
+
+\subsection{Zero-Leak Bronze Age and Orthographic Comparanda}
+Strict zero-damage parsers applied to CDLI (\texttt{cdli\_\allowbreak cat.csv}, \texttt{cdliatf\_\allowbreak unblocked.atf}) \citep{cdli_data} and the Linear B dataset \citep{linear_b_dataset} yielded: (i) Ur III seal legends ($2{,}998$ dedup \texttt{UR3S:}, $969$ at $L = 3\text{--}8$, $V = 408$; $3{,}010$ dedup \texttt{UR3W:}, $2{,}769$ at $L = 3\text{--}8$, $V = 1{,}935$) with zero \texttt{\{d\}x}, inline comment, or \texttt{|...|} pipe leaks; (ii) Proto-Elamite tablets \citep{dahl2002} ($2{,}493$ dedup \texttt{PE\_\allowbreak FULL:}, $1{,}385$ at $L = 3\text{--}8$, $V = 790$; $1{,}523$ dedup \texttt{PE\_\allowbreak NONNUM:}, $389$ at $L = 3\text{--}8$, $V = 395$); (iii) Mycenaean Linear B short tablets ($526$ dedup \texttt{LB\_\allowbreak SYLL:}, $307$ at $L = 3\text{--}8$, $V = 75$; $530$ dedup \texttt{LB\_\allowbreak FULL:} excluding Latin editorial tokens); and (iv) $887$ length-matched ($L = 3\text{--}8$) Sanskrit (\texttt{SA:}), Tamil (\texttt{TA:}), and Finnish (\texttt{FI:}) title sequences.
+
+\section{Statistical Framework and Adversarial Referee Protocol}
+\begin{enumerate}
+  \item \textbf{Exact Within-Cell Permutation (\texttt{ExactCellPerm\_\allowbreak CMI\_\allowbreak markov1}):} Parametric resamplers shrink $(L, i, X_{i+1})$ cell supports and deflate plug-in conditional mutual information by $0.23\text{--}0.40$ bits. We permute $X_{i+2}$ without replacement strictly inside exact $(L, i, X_{i+1})$ strata ($n = 2{,}000$), evaluating both observed and null draws through identical \texttt{uint64} bit-packed paths with a $10^{-12}$ tie guard (\texttt{DEGENERATE\_\allowbreak ZERO\_\allowbreak VAR} when $\mathrm{sd} \le 10^{-12}$).
+  \item \textbf{Symmetric \texttt{Null 3} Modular Block Baseline:} Generates length-matched unique synthetic sequences from CV-validated multi-sign blocks ($0$ fallback steps or sequences across all runs) to test whether real \texttt{SEAL:S} exceeds local block concatenation.
+  \item \textbf{Blind Bipartite Bridge Calibration:} For each candidate medial sign $m$ ($L = 4\text{--}8$), we compute bilateral vocabulary openness $B(m) = \min(H(L_{\mathrm{imm}}), H(R_{\mathrm{imm}})) / \log_2 V_{\mathrm{eff}}$, left-vs-right vocabulary disjointness $D(m) = 1 - |V_L \cap V_R| / |V_L \cup V_R|$, and composite score $S_{\mathrm{bridge}}(m) = B(m) D(m) / (1 + \max(0, \mathrm{excess\_\allowbreak CMI}(m)))$.
+  \item \textbf{Three-Axis Polarity Battery (\texttt{Exp 24A}):} Measures $\mathrm{Affix\_Conc\_Asym} =$ \texttt{top5\_\allowbreak final\_\allowbreak conc} $-$ \texttt{top5\_\allowbreak init\_\allowbreak conc}, $\mathrm{Branch\_H\_Asym} = H_{\mathrm{left}}($\texttt{top5\_\allowbreak final}$) - H_{\mathrm{right}}($\texttt{top5\_\allowbreak init}$)$, and $\Delta_{\mathrm{bridge}} = \mathrm{MI}_{L,\mathrm{imm}} - \mathrm{MI}_{R,\mathrm{imm}}$ across blind Top-3 bridges.
+  \item \textbf{Zhang--Suen Morphological Complexity (\texttt{Exp 23A}):} Across all $417$ \texttt{M77} glyph PNGs \citep{im417_150}, scores skeleton length, junction clusters, endpoints, ink components, and topological holes ($q_{33} = 41.56$, $q_{67} = 57.81$), calibrated on \texttt{Yadav \& Vahia} Table-2 modified vs.\ basic signs ($55.66$ vs.\ $47.75$, $z = +4.11$, $q_{\mathrm{BH}} = 0.0015$).
+  \item \textbf{Three-Tier Governance (\texttt{Neon} / \texttt{Hydrogen} / \texttt{Carbon}):} Every phase passed independent fresh-context \texttt{Carbon} peer review before finalization.
+\end{enumerate}
+
+\section{Results I: Indus Inside the 4-Way Bronze Age Typological Triangle}
+
+\subsection{Resolution of the \texttt{Exp 10B} / \texttt{Exp 14} Formula-Collapse Tie}
+At $L = 3\text{--}8$, globally deduplicated \texttt{SEAL:S} ($n = 887$, $V = 429$) loses $38.1\%$ of inscriptions when sequences sharing any recurring $\ge 3$-gram are collapsed (\texttt{Exp 10B}). Under \texttt{ExactCellPerm\_\allowbreak CMI\_\allowbreak markov1}, uncollapsed \texttt{SEAL:S} exhibits modest local trigram memory ($+0.0332$ bits, $q_{\mathrm{BH}} = 0.0009$), which vanishes below zero after $\ge 3$-gram collapse ($-0.0031$ bits, $z = -1.70$, $q_{\mathrm{BH}} = 1.0000$), fails to beat \texttt{Null 3} on $I_{\mathrm{bnd}}$ ($2.452$ vs.\ $2.326$ bits, $q_{\mathrm{BH}} = 0.0353$), and shows no Menzerath--Altmann compression ($\rho_{\mathrm{seq}} = +0.189$, $q_{\mathrm{BH}} = 0.4048$; Table~\ref{tab:bronze_age_triangle}).
+
+Crucially, \texttt{Exp 14} proves that attested Bronze Age linguistic seal and short-tablet corpora share this exact formula collapse at $L = 3\text{--}8$: \texttt{UR3S:} loses $75.6\%$ (collapsing to $-0.0075$ bits, $z = -2.37$, $q_{\mathrm{BH}} = 1.0000$), \texttt{UR3W:} loses $43.3\%$ ($z = -8.52$, $q_{\mathrm{BH}} = 1.0000$), and \texttt{LB\_\allowbreak SYLL:} loses $34.2\%$ ($z = -1.52$, $q_{\mathrm{BH}} = 1.0000$). On 5-seed $N(L)$-matched $L = 5\text{--}8$ support ($n = 351$), \texttt{SEAL:S} and \texttt{UR3S:} match on vocabulary ($V = 295.8$ vs.\ $285.0$), $\ge 3$-gram collapse ($40.2\%$ vs.\ $54.2\%$), and $I_{\mathrm{bnd}}$ ($z = +2.58$ vs.\ $+2.53$). While ruling out open word streams (\texttt{UR3W:}, \texttt{SA:}, \texttt{TA:}, \texttt{FI:}) and compact $75$-sign pure CV syllabaries (\texttt{LB\_\allowbreak SYLL:}), \texttt{Exp 14} leaves \texttt{SEAL:S} tied between logo-syllabic \texttt{UR3S:} seals and modular \texttt{Null 3} block codes.
+
+\input{tables/tab02_four_way_bronze_age_triangle.tex}
+
+\subsection{Slot-Entropy Contours and Proto-Elamite Numeral Ablation}
+Normalized slot-entropy trajectories ($h_{\mathrm{norm}, V_L}$, Figures~\ref{fig:origins_bridges}--\ref{fig:pe_triangle}) break the \texttt{SEAL:S} vs.\ \texttt{UR3S:} tie. In \texttt{UR3S:}, \texttt{dumu} (\textquotedblleft son of\textquotedblright) forms a deep medial trough at \texttt{pos 3} ($0.446$ at $L = 6$), followed by an open patronymic and father's title peaking at the right edge ($0.755$, mean $L = 5\text{--}7$ $\mathrm{final\_\allowbreak cliff\_\allowbreak delta} = -0.110$). Conversely, \texttt{SEAL:S} drops sharply at \texttt{pos -1} ($0.397$ at $L = 6$, $\mathrm{final\_\allowbreak cliff\_\allowbreak delta} = +0.258$ on $L = 5\text{--}7$ / $+0.271$ at $L = 6$; vs.\ \texttt{UR3S:} $z = +15.17$, $q_{\mathrm{BH}} = 0.0009$ in \texttt{Exp 18B}), matching \texttt{Null 3} ($r = +0.9786$, $q_{\mathrm{BH}} = 0.0012$) and \texttt{SEAL:R} ($r = +0.8973$, $q_{\mathrm{BH}} = 0.0012$).
+
+In \texttt{Exp 19}, \texttt{PE\_\allowbreak FULL:} ($n = 1{,}385$) exhibits low $\ge 3$-gram collapse ($11.6\%$), strong boundary coupling ($I_{\mathrm{bnd}} = 2.960$ vs.\ $2.594$, $z = +8.38$, $q_{\mathrm{BH}} = 0.0011$), Menzerath scaling ($+0.274$, $q_{\mathrm{BH}} = 0.0011$), and an $L = 6$ $\mathrm{final\_\allowbreak cliff\_\allowbreak delta}$ ($+0.233$) matching \texttt{TAB:I/B} ($r = +0.935$, $q_{\mathrm{BH}} = 0.0084$), refining \citet{rao2018}. Stripping $N$-numerals (\texttt{PE\_\allowbreak NONNUM:}, $n = 389$) collapses Proto-Elamite's terminal cliff ($+0.236 \to +0.101$ on $L = 4\text{--}6$, $L = 6$ $+0.053$, $q_{\mathrm{BH}} = 0.0092$ vs.\ \texttt{SEAL:S} $+0.221$, $q_{\mathrm{BH}} = 0.0099$). Proto-Elamite closes with terminal numerals, whereas Indus closes with non-numerical institutional markers while placing stroke operators medially.
+
+\subsection{Blind Bridge Calibration and Unique 3-Axis Polarity}
+Without lexical priors, the blind bridge detector ranks \texttt{UR3S:dumu} $\#1$ ($S = 0.4571$) and \texttt{UR3S:ARAD2} $\#2$ in Ur III, rediscovers \texttt{PE\_\allowbreak FULL:M388} $\#1$ ($S = 0.5597$, Dahl's person sign) and \texttt{PE\_\allowbreak FULL:M288} $\#2$ ($S = 0.4724$, grain/container sign, beating \texttt{Null 3} at $q_{\mathrm{BH}} = 0.0007$) in Proto-Elamite, and isolates \texttt{ICIT:741} ($S = 0.5470$), \texttt{ICIT:002} ($0.4963$), and \texttt{ICIT:001} ($0.4941$) in \texttt{SEAL:S} ($\mathrm{top3\_\allowbreak mean\_\allowbreak B} = 0.5753$ vs.\ $0.5479$, $q_{\mathrm{BH}} = 0.0020$). Across the \texttt{Exp 24A} 3-axis battery (Figure~\ref{fig:cross_silo_typology}, Table~\ref{tab:bronze_age_triangle}), only \texttt{SEAL:S} combines positive right-edge concentration ($\mathrm{Affix\_\allowbreak Conc\_\allowbreak Asym} = +0.324$), high left-branching openness ($\mathrm{Branch\_\allowbreak H\_\allowbreak Asym} = +0.407$), and left-to-bridge mutual information ($\Delta_{\mathrm{bridge}} = +0.376$ bits, all $q_{\mathrm{BH}} = 0.0008$).
+
+\section{Results II: Compositional Product Grammar and \texttt{ICIT:740 $\to$ 090} Tail}
+
+\subsection{Productive Right-Edge Closers and Weighted Core Sub-Communities}
+Across $6/6$ major Harappan sites (\texttt{Exp 4B}), \texttt{ICIT:740} (\texttt{M77:342}) acts as a productive seal terminal ($69.6\%$ final, $H_{\mathrm{left}} = 6.0687$ bits vs.\ $3.2939$ control, $q_{\mathrm{BH}} = 0.0025$), whereas handleless vessel \texttt{ICIT:700} (\texttt{M77:328}) fails as a productive suffix ($H_{\mathrm{left}} = 2.498$ bits, $q_{\mathrm{BH}} = 0.8456$). Inside \texttt{SEAL:S}, $68$ ($63$ global dedup) recurring $L = 2\text{--}4$ blocks exhibit out-of-sample PMI cohesion ($\mathrm{CV}\ \Delta\mathrm{PMI} = +1.046$ bits, $q_{\mathrm{BH}} \le 0.0077$, \texttt{Exp 8A}). In the middle specifier slot (\texttt{Exp 8C}, \texttt{Exp 12A}; Figure~\ref{fig:commutation_prisms}), modified \texttt{Fish} glyphs and $13$ graphically unrelated \texttt{HYB} signs share exact \texttt{[L \_ R]} frames ($\mathrm{PPMI}\ \cos = 0.1483$ vs.\ $0.0398$, $q_{\mathrm{BH}} = 0.0007$) yet segregate in \texttt{Graph (ii)} into weighted commutation sub-communities ($w\_Q_{\mathrm{3way}} = 0.0761$, $w\_Q_{\mathrm{2way,fnf}} = 0.0767$, $q_{\mathrm{BH}} \le 0.0086$). Within \texttt{SEAL:S} (\texttt{Exp 15C}, equal city and motif distributions), \texttt{Fish\_only} ($n = 208$) selects closer \texttt{HYB:520} ($16.83\%$ vs.\ $4.98\%$, $q_{\mathrm{BH}} = 0.0062$) and \texttt{right\_is\_END} ($10.58\%$ vs.\ $2.99\%$, $q_{\mathrm{BH}} = 0.0062$), whereas \texttt{NonFish13\_only} ($n = 201$) selects closer \texttt{HYB:390} ($7.96\%$ vs.\ $0.48\%$, $q_{\mathrm{BH}} = 0.0083$) and expands into \texttt{SEAL:R}, \texttt{TAB:C/B}, and \texttt{POT}.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.96\textwidth]{../figures/main/fig01_commutation_and_prisms.png}
+  \caption{Weighted commutation sub-community modularity (\texttt{Exp 12A}) and 3-sided prism facet architecture vs.\ 2-face tablet controls (\texttt{Exp 11B}).}
+  \label{fig:commutation_prisms}
+\end{figure}
+
+\subsection{Three-Cycle Bridge Anatomy and Compositional Freedom}
+Decomposing \texttt{SEAL:S} ($L \ge 4$) around \texttt{ICIT:741} ($n = 100$), \texttt{ICIT:002} ($n = 346$), and \texttt{ICIT:001} ($n = 53$) after stripping the \texttt{pos -1} closer (\texttt{R\_core}) establishes a four-slot compositional product grammar (Table~\ref{tab:bridge_grammar}, Figure~\ref{fig:pe_triangle}):
+\begin{itemize}
+  \item \textbf{Cycle 1 (\texttt{H1} Confirmed):} \texttt{741} and \texttt{002} separate short, fused, unmodified Left headers (internal PMI $5.57 / 5.02$ vs.\ $3.45 / 3.65$, $q_{\mathrm{BH}} \le 0.0009$) from a shared \texttt{R\_core} enriched in \texttt{Fish} ($20.8\% / 18.8\%$), \texttt{NonFish-13} ($20.5\% / 21.9\%$), \texttt{TAB:C} ($61.0\% / 66.6\%$), and strokes ($16.5\% / 20.1\%$, all $q_{\mathrm{BH}} \le 0.0010$), while \texttt{BNGL} $L = 1$ bare cores sit in the Left block of \texttt{002} ($15.6\%$ vs.\ $7.4\%$, $q_{\mathrm{BH}} = 0.0008$) and \texttt{001} ($22.4\%$ vs.\ $2.8\%$, $q_{\mathrm{BH}} = 0.0046$), not \texttt{741} ($q_{\mathrm{BH}} = 0.3354$).
+  \item \textbf{Cycle 2 (\texttt{H2a} Confirmed, \texttt{H2b} Falsified):} On exclusive single-bridge occurrences ($n = 466$), Left contexts carry double the mutual information of Right contexts ($\mathrm{MI}_{L,\mathrm{imm}} = 0.771$ vs.\ $\mathrm{MI}_{R,\mathrm{imm}} = 0.388$ bits, $q_{\mathrm{BH}} = 0.0008$), and 5-fold CV Multinomial NB predicts bridge identity from \texttt{L\_imm} ($\mathrm{bal\_acc} = 0.547$, $q_{\mathrm{BH}} = 0.0022$) while \texttt{R\_core} fails ($0.404$, $q_{\mathrm{BH}} = 0.0307$ NS). Meanwhile \texttt{H2b} is falsified ($4.1\%$ vs.\ $0.9\%$ \texttt{002}, $q_{\mathrm{BH}} = 0.0874$ NS; \texttt{741} takes \texttt{920>060} $23/100$ vs.\ $0/428$ \texttt{standalone\_740}).
+  \item \textbf{Cycle 3 (\texttt{H3b} Grounding Null):} Inside \texttt{SEAL:S}, bridge choice and header family are independent of excavation city ($V = 0.077$, $q_{\mathrm{BH}} = 1.0000$), animal motif ($V = 0.193$, $q_{\mathrm{BH}} = 0.0935$), and \texttt{R\_core} sub-community ($V = 0.047$, $q_{\mathrm{BH}} = 1.0000$), and right closers remain invariant across Sindh, Punjab, Gujarat, and Ghaggar--Haryana ($q_{\mathrm{BH}} = 0.4798$, \texttt{Exp 24C}).
+\end{itemize}
+
+\input{tables/tab03_compositional_bridge_grammar.tex}
+
+\subsection{The Closed Medial \texttt{ICIT:740 $\to$ 090} Enclitic Tail}
+Unlike \texttt{741}, unmodified medial \texttt{ICIT:740} ($n = 97$, $\mathrm{rel\_pos} = 0.682$) links \texttt{standalone\_740} stems ($18.6\%$ vs.\ $4.0\%$ \texttt{741}, $q_{\mathrm{BH}} = 0.0014$) and takes a closed 1-sign enclitic tail ($L_{\mathrm{tail}} = 1$ in $66.0\%$ vs.\ $18.1\%$, $q_{\mathrm{BH}} = 0.0008$). Under non-circular $(L, i)$-position-matched controls (\texttt{Exp 24B}), medial \texttt{740} narrows $H_{\mathrm{right}}$ ($0.396$ vs.\ $0.478$, $q_{\mathrm{BH}} = 0.0028$), surges in \texttt{ICIT:090} ($46.4\%$ vs.\ $0.3\%$, $z = +88.61$, $q_{\mathrm{BH}} = 0.0008$; terminal at \texttt{pos -1} in $93.3\%$ [$42/45$]), and actively suppresses a second \texttt{740} ($6.2\%$ vs.\ $55.2\%$ control, $z = -10.14$, $q_{\mathrm{BH}} = 0.0008$).
+
+\section{Results III: Artifact Registers, Diachronic Evolution, and Material Culture}
+
+\subsection{Dual-Sided Accounting Vouchers and Everyday Media}
+On $350$ deduplicated 2-face tablets (\texttt{Exp 11A}), \texttt{[Stroke 1--4]+700} measure formulas never co-occur on both faces ($n_{\mathrm{both\_measure}} = 0$ vs.\ $22.56$ null, $q_{\mathrm{BH}} = 0.0011$), segregating opposite \texttt{SEAL:S}-like issuer stems ($\mathrm{XOR\ 2\text{-}gram} = 0.409$, $q_{\mathrm{BH}} = 0.0011$; \texttt{Stem\_A} \texttt{SEAL:S} overlap $80.3\%$ vs.\ $58.7\%$) across $8$ cross-mound series \citep{meadow_kenoyer2000}. Among everyday media (\texttt{Exp 13}, \texttt{Exp 15A}; Figure~\ref{fig:bngl_sealr_fish}), clay \texttt{TAG}s ($n = 41$) mirror \texttt{SEAL:S}, decentralized post-firing pottery graffiti (\texttt{POT:T:g}, $n = 112$) concentrate solo potter marks (\texttt{ICIT:032} $\times 39$, \texttt{033} $\times 19$), and urban stamped jars (\texttt{POT:T:s}, $n = 27$) are $100\%$ restricted to Harappa and Mohenjo-daro \citep{wright1991}. Stoneware bangles (\texttt{BNGL}, $n = 31$ dedup) \citep{kenoyer1998} share $92.2\%$ ($47/51$) of sign types with \texttt{SEAL:S} ($0/21$ repeats) yet reject \texttt{740} ($0/17$ in Mohenjo-daro, $q_{\mathrm{BH}} = 0.0017$). In \texttt{Exp 17B} (Figure~\ref{fig:origins_bridges}), $L = 1$ non-framing bangle cores systematically take right bureaucratic wrappers inside \texttt{SEAL:S} ($92.6\%$ vs.\ $82.7\%$, $q_{\mathrm{BH}} = 0.0015$), recombining freely across $1\text{--}3$ top-5 closers ($1\text{--}9$ total closers; $H = 1.482$ bits vs.\ $1.897$ uniform null, $q_{\mathrm{BH}} = 0.0015$, \texttt{Exp 24C}).
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.96\textwidth]{../figures/main/fig02_bngl_sealr_fish_anatomy.png}
+  \caption{Stoneware bangle (\texttt{BNGL}) lexical overlap vs.\ closer rejection, Late \texttt{SEAL:R} restructuring, and \texttt{Fish} vs.\ \texttt{NonFish-13} closer selection (\texttt{Exp 15}).}
+  \label{fig:bngl_sealr_fish}
+\end{figure}
+
+\subsection{Late Harappan \texttt{SEAL:R} Decoupling and Stratigraphic Origins}
+Rectangular bar seals without animal motifs (\texttt{SEAL:R}, $n = 247$, c.\ 2000--1900 BCE) \citep{kenoyer2009,ameri2013} show zero internal diachronic drift inside \texttt{SEAL:S} ($q_{\mathrm{BH}} \ge 0.6072$) and falsify an early \texttt{P3B--3B/C} tablet origin (\texttt{TAB:B} \texttt{R-cpx} $7.7\%$ vs.\ \texttt{P3C SEAL:R} $36.4\%$, $q_{\mathrm{BH}} = 0.0090$, \texttt{Exp 16}). Instead, \texttt{SEAL:R} retains mature Left headers ($q_{\mathrm{BH}} \ge 0.3005$), eliminates \texttt{ICIT:741} ($14.3\% \to 0.0\%$, $q_{\mathrm{BH}} = 0.0027$) and \texttt{ICIT:151} ($3.95\% \to 0.00\%$), collapses \texttt{740} $\to$ \texttt{090} ($46.4\% \to 4.0\%$, $q_{\mathrm{BH}} = 0.0008$), swaps medial \texttt{002} ($45.6\% \to 31.5\%$, $q_{\mathrm{BH}} = 0.0044$) for \texttt{001} ($7.3\% \to 17.9\%$) and \texttt{013} ($0.9\% \to 7.1\%$, $q_{\mathrm{BH}} = 0.0027$), and elevates exact 28-sign \texttt{Yadav \& Vahia} Table-6 compound ligatures ($26.25\%$ vs.\ $15.24\%$, $q_{\mathrm{BH}} = 0.0035$).
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.96\textwidth]{../figures/main/fig03_origins_bngl_bridges.png}
+  \caption{HARP and Mohenjo-daro stratigraphic isolation (\texttt{Exp 16}), \texttt{BNGL} $L = 1$ right-wrapper enrichment (\texttt{Exp 17B}), and \texttt{SEAL:S} vs.\ \texttt{UR3S:} slot-entropy opposition (\texttt{Exp 18}).}
+  \label{fig:origins_bridges}
+\end{figure}
+
+\section{Results IV: Contact Orphans, Gulf v4, and Anti-Pareidolia Continuity}
+
+External square \texttt{SEAL:S} seals ($n = 5$: Gonur Depe, Kish, Sal\={u}t, Shortughai, Altyn-Depe) preserve domestic grammar ($\mathrm{final\_in\_top5\_S} = 60.0\%$ vs.\ $59.8\%$, $q_{\mathrm{BH}} = 1.0000$; Table~\ref{tab:gulf_orphans}). By contrast, verified Tier-1 Gulf \texttt{v4} circular seals ($n = 7$ \texttt{SEAL:C}, $n = 8$ \texttt{+CY}) diverge from both \texttt{SEAL:S} and \texttt{SEAL:R} ($\mathrm{bg\_int\_R} = 8.33$ vs.\ $5.97$, $P_3\ D_{\mathrm{KL}}(\mathrm{init}) = 7.22$ vs.\ $3.16$, $q_{\mathrm{BH}} = 0.0009$, \texttt{Exp 20}), collapsing both outer institutional edges ($\mathrm{init\_surprisal\_S} = 9.20$ vs.\ $6.26$, $\mathrm{final\_surprisal\_S} = 5.43$ vs.\ $1.62$, $\mathrm{bg\_bnd\_S} = 8.75$ vs.\ $5.31$, all $q_{\mathrm{BH}} = 0.0054$) while surging in bare \texttt{ICIT:001} ($50.0\%$ in \texttt{C+CY} vs.\ $5.5\%$, $q_{\mathrm{BH}} = 0.0054$, \texttt{Exp 22B}; Figure~\ref{fig:cross_silo_typology}). Verified script-swapped carriers (\texttt{Ur Gadd 1} archaic cuneiform; \texttt{Linear Elamite Text V}) \citep{desset2022} and \texttt{Jalalabad NMI 2698} sit alongside $33$ quarantined \texttt{needs\_primary\_check} contact leads.
+
+After 1900 BCE (\texttt{Exp 23}; Figure~\ref{fig:cross_silo_typology}), verified Late Harappan strata deplete complex glyphs into \texttt{Tier 1} geometric marks (\texttt{Harappa P4--5 TAB} $73.5\%$ Tier 1, $0.0\%$ Tier 3; \texttt{Peripheral LH SEAL/TAG} $71.9\%$ Tier 1, $q_{\mathrm{BH}} = 0.0024$) with $0/120$ \texttt{ICIT:741} tokens. Verified Megalithic graffiti ($71.4\%$ Tier 1, $0.0\%$ Tier 3) show identical depletion; the \texttt{Sulur} Dish ($n_{\mathrm{seq}} = 1$, underpowered) fails $4! = 24$ order permutations ($p = 0.2500$ R$\to$L, $0.2917$ L$\to$R) and random \texttt{SEAL:S} draws ($p = 0.0175 / 0.1099$), while Graffiti + \textit{Tami\underline{l}i} co-occurrence ($6$ sites) confirms non-phonetic clan/potter emblems outside personal names \citep{rajan_sivanantham2025}.
+
+\input{tables/tab04_external_gulf_and_orphans.tex}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.96\textwidth]{../figures/main/fig04_proto_elamite_and_bridge_anatomy.png}
+  \caption{4-Way Bronze Age typological triangle (\texttt{Exp 19}), Gadd (1932) Gulf \texttt{v4} update (\texttt{Exp 20}), and 3-cycle bridge anatomy (\texttt{Exp 21}).}
+  \label{fig:pe_triangle}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.96\textwidth]{../figures/main/fig05_cross_silo_bridges_and_typology.png}
+  \caption{Two-tier contact-zone divergence (\texttt{Exp 22}), Zhang--Suen anti-pareidolia complexity controls (\texttt{Exp 23}), and 3-axis polarity / 6-family falsification (\texttt{Exp 24}).}
+  \label{fig:cross_silo_typology}
+\end{figure}
+
+\section{Falsified Hypotheses and Methodological Confounds Exposed}
+In strict adherence to \texttt{GEMINI.md} Rule 5, Table~\ref{tab:falsified_confounds} summarizes ten major hypotheses and analytical artifacts falsified or downgraded across Phases 1--10. Reporting negative results and referee-caught confounds transparently prevents post-hoc overfitting on short corpora.
+
+\input{tables/tab05_falsified_hypotheses_and_confounds.tex}
+
+\section{Discussion: Typological Falsification, Open Frontier, and Proper AI Use}
+
+\subsection{Six-Family Constraint Satisfaction}
+Evaluating six candidate models against constraints $C_1\text{--}C_6$ (\texttt{Exp 24D}, Table~\ref{tab:six_family_matrix}) falsifies Para-Munda (polarity inversion on $C_1$ and $C_2$) and Proto-Indo-Aryan (post-1900 BCE arrival, absent \texttt{Mod 905} bridge flip, and tension with \texttt{BNGL} closer recombination $H = 1.482$ bits), while flagging concord and scale tensions for Elamite (suppression of repeated \texttt{740}, numeral-driven \texttt{PE\_\allowbreak FULL:}).
+
+\input{tables/tab06_six_family_constraint_matrix.tex}
+
+\subsection{The Surviving Two-Model Frontier}
+On open $L = 4\text{--}8$ corpora, two models remain tied: (1) a \textbf{head-final agglutinative language} (\texttt{Proto-Dravidian} or an extinct \texttt{SOV} suffixing isolate), which accounts for right-edge closer cliffs, left-selected bridges, \texttt{Mod 905} inversion, free \texttt{BNGL} core recombination, and $V \sim 400$ logo-syllabic scale; and (2) a \textbf{non-linguistic institutional slot code} (\texttt{Null 3}), which reproduces short-string entropy and bridge metrics without spoken syntax yet faces tension on \texttt{Mod 905} functional inversion and $83\%+$ R$\to$L linearity up to $L = 17$.
+
+\subsection{High-Leverage Targets to Break the Tie}
+Resolving the tie requires expanding comparanda to digitized Elamite/Susa seals, Egyptian Middle Kingdom title scarabs, and Shang bronze clan emblems, alongside four museum-locked targets detailed in \texttt{FUTURE\_\allowbreak ROADMAP.md}: (i) $33$ \texttt{needs\_\allowbreak primary\_\allowbreak check} contact orphans and multi-seal clay bullae (\texttt{Susa Sb 5614}, Bahrain/Failaka double-stamped bullae); (ii) 3D/RTI macro-imaging of palimpsest seals and \texttt{Mod 905} carving order; (iii) the full $>15{,}000$-sherd Tamil Nadu graffiti database; and (iv) room- and floor-level excavation provenance across HARP Harappa, Dholavira, Rakhigarhi, Farmana, and Binjor.
+
+\subsection{Proper Use of AI in Computational Epigraphy: Data Thresholds, Failure Modes, and Decipherment Conditions}
+Information theory and comparative epigraphy establish clear boundaries for AI-assisted decipherment: \textbf{computational decipherment succeeds when physical and comparative constraints exceed Shannon's unicity distance \citep{shannon1949} and fails when those constraints are absent \citep{coe1992}.} Where adequate corpus length, phonetic/cognate structure, and segmentation exist, statistical and neural decipherment models recover lost scripts quantitatively---achieving high mapping accuracy on Ugaritic--Old Hebrew and Linear B--Mycenaean Greek benchmarks \citep{snyder2010,luo2019}. Conversely, on short $L = 4\text{--}8$ formulaic seal corpora lacking bilinguals, unconstrained AI translation models overfit degrees of freedom and fail wrong-language swap controls.
+
+To prevent pareidolia while maximizing cumulative structural discovery, we formalize a \textbf{4-Rule Proper-AI Epigraphy Standard}: (1) strict role separation among hypothesis synthesis (\texttt{Neon}), deterministic verification (\texttt{Hydrogen}), and fresh-context adversarial auditing (\texttt{Carbon}); (2) mandatory exact-cell, length-stratified, and shuffled negative controls ($q_{\mathrm{BH}} \le 0.01$) alongside attested Bronze Age positive controls; (3) primary-plate and parser hygiene prior to modeling; and (4) transparent publication of all falsified hypotheses and referee catches (Table~\ref{tab:falsified_confounds}). Under these rules, AI acts as a bridge-builder prior to decipherment---reconciling siloed museum archives, enforcing morphological controls, and narrowing the typological search space so that newly digitized bullae or longer texts can push the problem past unicity distance.
+
+\section{Limitations, AI Transparency, and Data Availability}
+This work proposes zero phonetic readings or translations. Empirical limits include $n = 7\text{--}8$ verified Gulf \texttt{v4} seals (\texttt{BMAC} $n = 3$ and \texttt{Iran} $n = 4$ remain underpowered), $1$-object fragility on \texttt{ROD [Stroke]+700} ($n = 2/15$), $33$ quarantined contact orphans, and $66\%\text{--}85\%$ unambiguous \texttt{ICIT} $\to$ \texttt{M77} mapping coverage. Complete provenance of our \texttt{Neon}/\texttt{Hydrogen}/\texttt{Carbon} workflow is documented in \texttt{METHODOLOGY\_\allowbreak AND\_\allowbreak AI\_\allowbreak DISCLOSURE.md}. Original code (\texttt{MIT}), derived JSONs, tables, and figures (\texttt{CC-BY-4.0}) are hosted at \url{https://github.com/xaoino/indus-computational-lab}, with excluded upstream corpora and open-access PDFs reconstructible via \texttt{scripts/\allowbreak fetch\_\allowbreak open\_\allowbreak data.py} and \texttt{SHA256SUMS.txt}.
+
+\appendix
+\section{Master Experiment Registry (Exp 01--Exp 24)}
+All $26$ experiment records (covering \texttt{Exp 01}--\texttt{Exp 24}, \texttt{Exp 05c}, and \texttt{Exp 12B v2}), their fixed seeds, $n_{\mathrm{perm}} = 2{,}000$, authoritative post-Carbon verdicts, JSON paths, and audit notes are indexed in \texttt{results/\allowbreak master\_\allowbreak experiment\_\allowbreak registry.json}.
+
+\section{Contact-Zone and Biscript Provenance Summary}
+\texttt{data/\allowbreak parsed/\allowbreak seals\_\allowbreak gulf\_\allowbreak primary\_\allowbreak v4.json} ($n = 58$) contains $37$ \texttt{verified}, $20$ \texttt{not\_\allowbreak confirmed}, and $1$ \texttt{needs\_\allowbreak primary\_\allowbreak check} records; \texttt{data/\allowbreak parsed/\allowbreak contact\_\allowbreak orphans\_\allowbreak v1.json} ($n = 38$) contains $5$ \texttt{verified} ($1$ \texttt{sequence\_\allowbreak verified}: Jalalabad \texttt{NMI 2698}; $2$ script-swapped carriers \texttt{Ur Gadd 1} and \texttt{Linear Elamite Text V}) and $33$ strictly quarantined \texttt{needs\_\allowbreak primary\_\allowbreak check} leads.
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\end{document}

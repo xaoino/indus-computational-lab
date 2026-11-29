@@ -1,0 +1,85 @@
+{
+  "gate_passed": true,
+  "smoke_test": {
+    "ok_count": 87,
+    "known_windows_artifact_fails": [
+      "toy output reproduced: outputs/TOY/cond_entropy_curve.csv",
+      "toy output reproduced: outputs/TOY/ngrams_2.csv",
+      "toy output reproduced: outputs/TOY/ngrams_3.csv",
+      "toy output reproduced: outputs/TOY/ngrams_4.csv",
+      "toy output reproduced: outputs/TOY/positional.csv",
+      "toy output reproduced: outputs/TOY/segments_branching_entropy.csv",
+      "toy output reproduced: outputs/TOY/sign_frequency.csv",
+      "toy output reproduced: outputs/summary_toy.json",
+      "tools/check_public.py clean"
+    ],
+    "unexpected_fail_count": 0,
+    "windows_artifact_explanation": "7 outputs/TOY/*.csv fail raw filecmp due to Windows CRLF vs LF; outputs/summary_toy.json differs by 1 ULP in zipf float64 (1e-16); tools/check_public.py fails due to os.walk Windows backslash paths without git."
+  },
+  "independent_toy_verification": {
+    "csvs_lf_byte_identical": 7,
+    "summary_toy_float_tol_1e_12": true
+  },
+  "toy_evaluate_key": {
+    "real": 0.2,
+    "within_mean": 0.024,
+    "drop_within": 0.176,
+    "p_within": 0.1373
+  },
+  "shipped_positive_controls": {
+    "sanskrit_classical_M3": {
+      "real": 0.5352,
+      "within": 0.3343,
+      "drop_within": 0.2009,
+      "p_within": 0.005,
+      "drop_posglobal": 0.2234
+    },
+    "akkadian_ORACC_M1": {
+      "real": 0.9793,
+      "within": 0.7301,
+      "drop_within": 0.2492,
+      "p_within": 0.005,
+      "drop_posglobal": 0.3387
+    },
+    "yajnadevam_indus_M3_negative_control": {
+      "real": 0.5792,
+      "within": 0.592,
+      "drop_within": -0.0128,
+      "p_within": 0.9552
+    }
+  },
+  "staged_corpus_baselines": {
+    "M77": {
+      "n_segments": 3574,
+      "n_tokens": 13372,
+      "n_types": 417,
+      "mean_seg_len": 3.7415,
+      "H_unigram_bits": 6.6294,
+      "H_cond_real_bits": 3.1729,
+      "H_cond_within_shuffle_mean_bits": 4.7099,
+      "H_cond_within_shuffle_sd_bits": 0.013,
+      "H_cond_drop_bits": 1.537,
+      "n_permutations": 1000,
+      "seed": 42,
+      "p_one_sided_lower_H": 0.000999000999000999,
+      "n_inscriptions": 3573,
+      "n_non_breaker_tokens": 13372
+    },
+    "ICIT_lipi": {
+      "n_segments": 5826,
+      "n_tokens": 18050,
+      "n_types": 712,
+      "mean_seg_len": 3.0982,
+      "H_unigram_bits": 6.8883,
+      "H_cond_real_bits": 3.2955,
+      "H_cond_within_shuffle_mean_bits": 4.6867,
+      "H_cond_within_shuffle_sd_bits": 0.0125,
+      "H_cond_drop_bits": 1.3912,
+      "n_permutations": 1000,
+      "seed": 42,
+      "p_one_sided_lower_H": 0.000999000999000999,
+      "n_csv_rows": 5680,
+      "n_nonempty_inscriptions": 5532
+    }
+  }
+}

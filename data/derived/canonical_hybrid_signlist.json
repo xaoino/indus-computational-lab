@@ -1,0 +1,7317 @@
+{
+  "schema_version": "1.0",
+  "source_concordance": "external_corpora/indus-valley-script-corpus/features/P*.json",
+  "source_icit": "external_corpora/raw_corpora/icit_lipi/inscriptions.csv",
+  "source_m77": "external_corpora/raw_corpora/m77/m77_indusscript_real_corpus.csv",
+  "merge_count": 6,
+  "merged_allograph_groups": [
+    {
+      "hyb_id": "HYB:070",
+      "merged_icit_signs": [
+        "ICIT:070",
+        "ICIT:072"
+      ],
+      "parpola_parent": "Parpola:114",
+      "m77_refs": [
+        "M77:155"
+      ],
+      "description": "A single vertical line, with two person arms; head may be circle or continuation of line",
+      "corpus_counts_by_member": {
+        "ICIT:070": 38,
+        "ICIT:072": 15
+      },
+      "merged_total_count": 53
+    },
+    {
+      "hyb_id": "HYB:435",
+      "merged_icit_signs": [
+        "ICIT:435",
+        "ICIT:436"
+      ],
+      "parpola_parent": "Parpola:188",
+      "m77_refs": [
+        "M77:130"
+      ],
+      "description": "Vertical line with diagonal going down from top right, diagonal going up from bottom left",
+      "corpus_counts_by_member": {
+        "ICIT:435": 75,
+        "ICIT:436": 17
+      },
+      "merged_total_count": 92
+    },
+    {
+      "hyb_id": "HYB:526",
+      "merged_icit_signs": [
+        "ICIT:526",
+        "ICIT:527"
+      ],
+      "parpola_parent": "Parpola:301",
+      "m77_refs": [
+        "M77:254"
+      ],
+      "description": "Small box with horizontal hatching, vertical lines coming from top left and bottom right corners",
+      "corpus_counts_by_member": {
+        "ICIT:526": 13,
+        "ICIT:527": 63
+      },
+      "merged_total_count": 76
+    },
+    {
+      "hyb_id": "HYB:705",
+      "merged_icit_signs": [
+        "ICIT:705",
+        "ICIT:706"
+      ],
+      "parpola_parent": "Parpola:316",
+      "m77_refs": [
+        "M77:336"
+      ],
+      "description": "U with a long vertical stroke inserted into the gap of U",
+      "corpus_counts_by_member": {
+        "ICIT:705": 219,
+        "ICIT:706": 102
+      },
+      "merged_total_count": 321
+    },
+    {
+      "hyb_id": "HYB:803",
+      "merged_icit_signs": [
+        "ICIT:803",
+        "ICIT:806"
+      ],
+      "parpola_parent": "Parpola:364",
+      "m77_refs": [
+        "M77:387"
+      ],
+      "description": "Leaf with tree at bottom",
+      "corpus_counts_by_member": {
+        "ICIT:803": 135,
+        "ICIT:806": 135
+      },
+      "merged_total_count": 270
+    },
+    {
+      "hyb_id": "HYB:904",
+      "merged_icit_signs": [
+        "ICIT:904",
+        "ICIT:927"
+      ],
+      "parpola_parent": "Parpola:172",
+      "m77_refs": [
+        "M77:294"
+      ],
+      "description": "Two slightly nested right parentheses",
+      "corpus_counts_by_member": {
+        "ICIT:904": 64,
+        "ICIT:927": 11
+      },
+      "merged_total_count": 75
+    }
+  ],
+  "protected_splits": {
+    "stroke_numerals_partial": {
+      "parpola": [
+        "Parpola:121",
+        "Parpola:122",
+        "Parpola:123",
+        "Parpola:124"
+      ],
+      "icit": [
+        "ICIT:001",
+        "ICIT:002",
+        "ICIT:003",
+        "ICIT:004",
+        "ICIT:014"
+      ],
+      "hyb": [
+        "HYB:001",
+        "HYB:002",
+        "HYB:003",
+        "HYB:004",
+        "HYB:014"
+      ],
+      "m77": [
+        "M77:097",
+        "M77:098",
+        "M77:099",
+        "M77:100",
+        "M77:102",
+        "M77:103",
+        "M77:104",
+        "M77:105"
+      ]
+    },
+    "stroke_numerals_full": {
+      "parpola": [
+        "Parpola:144",
+        "Parpola:145",
+        "Parpola:146",
+        "Parpola:147",
+        "Parpola:148",
+        "Parpola:149",
+        "Parpola:150"
+      ],
+      "icit": [
+        "ICIT:031",
+        "ICIT:032",
+        "ICIT:033",
+        "ICIT:034",
+        "ICIT:044",
+        "ICIT:045",
+        "ICIT:046"
+      ],
+      "hyb": [
+        "HYB:031",
+        "HYB:032",
+        "HYB:033",
+        "HYB:034",
+        "HYB:044",
+        "HYB:045",
+        "HYB:046"
+      ],
+      "m77": [
+        "M77:086",
+        "M77:087",
+        "M77:088",
+        "M77:089",
+        "M77:090",
+        "M77:091",
+        "M77:092",
+        "M77:095"
+      ]
+    },
+    "under_split_comb_u_bar": {
+      "parpola_parent": "Parpola:091",
+      "m77_refs": [
+        "M77:174",
+        "M77:175"
+      ],
+      "icit_preserved_split": [
+        "ICIT:350",
+        "ICIT:353"
+      ],
+      "hyb_preserved_split": [
+        "HYB:350",
+        "HYB:353"
+      ]
+    }
+  },
+  "icit_to_hyb": {
+    "ICIT:001": "HYB:001",
+    "ICIT:002": "HYB:002",
+    "ICIT:003": "HYB:003",
+    "ICIT:004": "HYB:004",
+    "ICIT:005": "HYB:005",
+    "ICIT:006": "HYB:006",
+    "ICIT:007": "HYB:007",
+    "ICIT:012": "HYB:012",
+    "ICIT:013": "HYB:013",
+    "ICIT:014": "HYB:014",
+    "ICIT:015": "HYB:015",
+    "ICIT:016": "HYB:016",
+    "ICIT:017": "HYB:017",
+    "ICIT:018": "HYB:018",
+    "ICIT:019": "HYB:019",
+    "ICIT:020": "HYB:020",
+    "ICIT:025": "HYB:025",
+    "ICIT:026": "HYB:026",
+    "ICIT:027": "HYB:027",
+    "ICIT:028": "HYB:028",
+    "ICIT:029": "HYB:029",
+    "ICIT:031": "HYB:031",
+    "ICIT:032": "HYB:032",
+    "ICIT:033": "HYB:033",
+    "ICIT:034": "HYB:034",
+    "ICIT:035": "HYB:035",
+    "ICIT:036": "HYB:036",
+    "ICIT:037": "HYB:037",
+    "ICIT:039": "HYB:039",
+    "ICIT:041": "HYB:041",
+    "ICIT:042": "HYB:042",
+    "ICIT:043": "HYB:043",
+    "ICIT:044": "HYB:044",
+    "ICIT:045": "HYB:045",
+    "ICIT:046": "HYB:046",
+    "ICIT:047": "HYB:047",
+    "ICIT:048": "HYB:048",
+    "ICIT:049": "HYB:049",
+    "ICIT:050": "HYB:050",
+    "ICIT:051": "HYB:051",
+    "ICIT:055": "HYB:055",
+    "ICIT:056": "HYB:056",
+    "ICIT:057": "HYB:057",
+    "ICIT:058": "HYB:058",
+    "ICIT:059": "HYB:059",
+    "ICIT:060": "HYB:060",
+    "ICIT:061": "HYB:061",
+    "ICIT:062": "HYB:062",
+    "ICIT:063": "HYB:063",
+    "ICIT:064": "HYB:064",
+    "ICIT:065": "HYB:065",
+    "ICIT:066": "HYB:066",
+    "ICIT:067": "HYB:067",
+    "ICIT:068": "HYB:068",
+    "ICIT:069": "HYB:069",
+    "ICIT:070": "HYB:070",
+    "ICIT:071": "HYB:071",
+    "ICIT:072": "HYB:070",
+    "ICIT:073": "HYB:073",
+    "ICIT:074": "HYB:074",
+    "ICIT:075": "HYB:075",
+    "ICIT:080": "HYB:080",
+    "ICIT:081": "HYB:081",
+    "ICIT:082": "HYB:082",
+    "ICIT:083": "HYB:083",
+    "ICIT:084": "HYB:084",
+    "ICIT:085": "HYB:085",
+    "ICIT:090": "HYB:090",
+    "ICIT:091": "HYB:091",
+    "ICIT:092": "HYB:092",
+    "ICIT:093": "HYB:093",
+    "ICIT:094": "HYB:094",
+    "ICIT:095": "HYB:095",
+    "ICIT:096": "HYB:096",
+    "ICIT:097": "HYB:097",
+    "ICIT:098": "HYB:098",
+    "ICIT:099": "HYB:099",
+    "ICIT:100": "HYB:100",
+    "ICIT:101": "HYB:101",
+    "ICIT:102": "HYB:102",
+    "ICIT:103": "HYB:103",
+    "ICIT:104": "HYB:104",
+    "ICIT:105": "HYB:105",
+    "ICIT:106": "HYB:106",
+    "ICIT:107": "HYB:107",
+    "ICIT:110": "HYB:110",
+    "ICIT:111": "HYB:111",
+    "ICIT:112": "HYB:112",
+    "ICIT:113": "HYB:113",
+    "ICIT:115": "HYB:115",
+    "ICIT:116": "HYB:116",
+    "ICIT:117": "HYB:117",
+    "ICIT:118": "HYB:118",
+    "ICIT:119": "HYB:119",
+    "ICIT:121": "HYB:121",
+    "ICIT:122": "HYB:122",
+    "ICIT:123": "HYB:123",
+    "ICIT:125": "HYB:125",
+    "ICIT:126": "HYB:126",
+    "ICIT:127": "HYB:127",
+    "ICIT:128": "HYB:128",
+    "ICIT:129": "HYB:129",
+    "ICIT:130": "HYB:130",
+    "ICIT:131": "HYB:131",
+    "ICIT:132": "HYB:132",
+    "ICIT:133": "HYB:133",
+    "ICIT:134": "HYB:134",
+    "ICIT:135": "HYB:135",
+    "ICIT:136": "HYB:136",
+    "ICIT:137": "HYB:137",
+    "ICIT:138": "HYB:138",
+    "ICIT:139": "HYB:139",
+    "ICIT:140": "HYB:140",
+    "ICIT:141": "HYB:141",
+    "ICIT:142": "HYB:142",
+    "ICIT:143": "HYB:143",
+    "ICIT:144": "HYB:144",
+    "ICIT:145": "HYB:145",
+    "ICIT:146": "HYB:146",
+    "ICIT:147": "HYB:147",
+    "ICIT:148": "HYB:148",
+    "ICIT:150": "HYB:150",
+    "ICIT:151": "HYB:151",
+    "ICIT:152": "HYB:152",
+    "ICIT:153": "HYB:153",
+    "ICIT:154": "HYB:154",
+    "ICIT:155": "HYB:155",
+    "ICIT:156": "HYB:156",
+    "ICIT:157": "HYB:157",
+    "ICIT:158": "HYB:158",
+    "ICIT:159": "HYB:159",
+    "ICIT:160": "HYB:160",
+    "ICIT:161": "HYB:161",
+    "ICIT:165": "HYB:165",
+    "ICIT:166": "HYB:166",
+    "ICIT:167": "HYB:167",
+    "ICIT:168": "HYB:168",
+    "ICIT:169": "HYB:169",
+    "ICIT:170": "HYB:170",
+    "ICIT:171": "HYB:171",
+    "ICIT:172": "HYB:172",
+    "ICIT:173": "HYB:173",
+    "ICIT:175": "HYB:175",
+    "ICIT:176": "HYB:176",
+    "ICIT:177": "HYB:177",
+    "ICIT:178": "HYB:178",
+    "ICIT:179": "HYB:179",
+    "ICIT:180": "HYB:180",
+    "ICIT:190": "HYB:190",
+    "ICIT:191": "HYB:191",
+    "ICIT:192": "HYB:192",
+    "ICIT:193": "HYB:193",
+    "ICIT:194": "HYB:194",
+    "ICIT:195": "HYB:195",
+    "ICIT:200": "HYB:200",
+    "ICIT:201": "HYB:201",
+    "ICIT:202": "HYB:202",
+    "ICIT:203": "HYB:203",
+    "ICIT:204": "HYB:204",
+    "ICIT:205": "HYB:205",
+    "ICIT:206": "HYB:206",
+    "ICIT:207": "HYB:207",
+    "ICIT:208": "HYB:208",
+    "ICIT:209": "HYB:209",
+    "ICIT:215": "HYB:215",
+    "ICIT:216": "HYB:216",
+    "ICIT:217": "HYB:217",
+    "ICIT:219": "HYB:219",
+    "ICIT:220": "HYB:220",
+    "ICIT:221": "HYB:221",
+    "ICIT:222": "HYB:222",
+    "ICIT:223": "HYB:223",
+    "ICIT:224": "HYB:224",
+    "ICIT:225": "HYB:225",
+    "ICIT:226": "HYB:226",
+    "ICIT:227": "HYB:227",
+    "ICIT:228": "HYB:228",
+    "ICIT:229": "HYB:229",
+    "ICIT:230": "HYB:230",
+    "ICIT:231": "HYB:231",
+    "ICIT:232": "HYB:232",
+    "ICIT:233": "HYB:233",
+    "ICIT:234": "HYB:234",
+    "ICIT:235": "HYB:235",
+    "ICIT:236": "HYB:236",
+    "ICIT:237": "HYB:237",
+    "ICIT:240": "HYB:240",
+    "ICIT:241": "HYB:241",
+    "ICIT:242": "HYB:242",
+    "ICIT:243": "HYB:243",
+    "ICIT:244": "HYB:244",
+    "ICIT:250": "HYB:250",
+    "ICIT:251": "HYB:251",
+    "ICIT:252": "HYB:252",
+    "ICIT:253": "HYB:253",
+    "ICIT:255": "HYB:255",
+    "ICIT:256": "HYB:256",
+    "ICIT:257": "HYB:257",
+    "ICIT:260": "HYB:260",
+    "ICIT:261": "HYB:261",
+    "ICIT:262": "HYB:262",
+    "ICIT:263": "HYB:263",
+    "ICIT:264": "HYB:264",
+    "ICIT:265": "HYB:265",
+    "ICIT:266": "HYB:266",
+    "ICIT:267": "HYB:267",
+    "ICIT:268": "HYB:268",
+    "ICIT:269": "HYB:269",
+    "ICIT:270": "HYB:270",
+    "ICIT:271": "HYB:271",
+    "ICIT:272": "HYB:272",
+    "ICIT:276": "HYB:276",
+    "ICIT:277": "HYB:277",
+    "ICIT:278": "HYB:278",
+    "ICIT:279": "HYB:279",
+    "ICIT:280": "HYB:280",
+    "ICIT:281": "HYB:281",
+    "ICIT:285": "HYB:285",
+    "ICIT:286": "HYB:286",
+    "ICIT:287": "HYB:287",
+    "ICIT:289": "HYB:289",
+    "ICIT:290": "HYB:290",
+    "ICIT:291": "HYB:291",
+    "ICIT:292": "HYB:292",
+    "ICIT:293": "HYB:293",
+    "ICIT:294": "HYB:294",
+    "ICIT:295": "HYB:295",
+    "ICIT:296": "HYB:296",
+    "ICIT:297": "HYB:297",
+    "ICIT:298": "HYB:298",
+    "ICIT:299": "HYB:299",
+    "ICIT:300": "HYB:300",
+    "ICIT:301": "HYB:301",
+    "ICIT:302": "HYB:302",
+    "ICIT:303": "HYB:303",
+    "ICIT:304": "HYB:304",
+    "ICIT:305": "HYB:305",
+    "ICIT:306": "HYB:306",
+    "ICIT:307": "HYB:307",
+    "ICIT:308": "HYB:308",
+    "ICIT:309": "HYB:309",
+    "ICIT:310": "HYB:310",
+    "ICIT:311": "HYB:311",
+    "ICIT:315": "HYB:315",
+    "ICIT:316": "HYB:316",
+    "ICIT:317": "HYB:317",
+    "ICIT:318": "HYB:318",
+    "ICIT:319": "HYB:319",
+    "ICIT:320": "HYB:320",
+    "ICIT:321": "HYB:321",
+    "ICIT:322": "HYB:322",
+    "ICIT:323": "HYB:323",
+    "ICIT:324": "HYB:324",
+    "ICIT:325": "HYB:325",
+    "ICIT:326": "HYB:326",
+    "ICIT:327": "HYB:327",
+    "ICIT:328": "HYB:328",
+    "ICIT:329": "HYB:329",
+    "ICIT:330": "HYB:330",
+    "ICIT:335": "HYB:335",
+    "ICIT:336": "HYB:336",
+    "ICIT:337": "HYB:337",
+    "ICIT:338": "HYB:338",
+    "ICIT:340": "HYB:340",
+    "ICIT:341": "HYB:341",
+    "ICIT:342": "HYB:342",
+    "ICIT:343": "HYB:343",
+    "ICIT:344": "HYB:344",
+    "ICIT:345": "HYB:345",
+    "ICIT:346": "HYB:346",
+    "ICIT:347": "HYB:347",
+    "ICIT:348": "HYB:348",
+    "ICIT:350": "HYB:350",
+    "ICIT:351": "HYB:351",
+    "ICIT:352": "HYB:352",
+    "ICIT:353": "HYB:353",
+    "ICIT:354": "HYB:354",
+    "ICIT:360": "HYB:360",
+    "ICIT:361": "HYB:361",
+    "ICIT:362": "HYB:362",
+    "ICIT:363": "HYB:363",
+    "ICIT:365": "HYB:365",
+    "ICIT:367": "HYB:367",
+    "ICIT:368": "HYB:368",
+    "ICIT:370": "HYB:370",
+    "ICIT:371": "HYB:371",
+    "ICIT:372": "HYB:372",
+    "ICIT:373": "HYB:373",
+    "ICIT:374": "HYB:374",
+    "ICIT:375": "HYB:375",
+    "ICIT:376": "HYB:376",
+    "ICIT:380": "HYB:380",
+    "ICIT:381": "HYB:381",
+    "ICIT:382": "HYB:382",
+    "ICIT:383": "HYB:383",
+    "ICIT:384": "HYB:384",
+    "ICIT:385": "HYB:385",
+    "ICIT:386": "HYB:386",
+    "ICIT:387": "HYB:387",
+    "ICIT:388": "HYB:388",
+    "ICIT:389": "HYB:389",
+    "ICIT:390": "HYB:390",
+    "ICIT:391": "HYB:391",
+    "ICIT:392": "HYB:392",
+    "ICIT:393": "HYB:393",
+    "ICIT:394": "HYB:394",
+    "ICIT:400": "HYB:400",
+    "ICIT:401": "HYB:401",
+    "ICIT:402": "HYB:402",
+    "ICIT:403": "HYB:403",
+    "ICIT:404": "HYB:404",
+    "ICIT:405": "HYB:405",
+    "ICIT:406": "HYB:406",
+    "ICIT:407": "HYB:407",
+    "ICIT:408": "HYB:408",
+    "ICIT:409": "HYB:409",
+    "ICIT:410": "HYB:410",
+    "ICIT:411": "HYB:411",
+    "ICIT:412": "HYB:412",
+    "ICIT:413": "HYB:413",
+    "ICIT:415": "HYB:415",
+    "ICIT:416": "HYB:416",
+    "ICIT:417": "HYB:417",
+    "ICIT:418": "HYB:418",
+    "ICIT:420": "HYB:420",
+    "ICIT:421": "HYB:421",
+    "ICIT:422": "HYB:422",
+    "ICIT:423": "HYB:423",
+    "ICIT:424": "HYB:424",
+    "ICIT:425": "HYB:425",
+    "ICIT:426": "HYB:426",
+    "ICIT:427": "HYB:427",
+    "ICIT:428": "HYB:428",
+    "ICIT:429": "HYB:429",
+    "ICIT:430": "HYB:430",
+    "ICIT:435": "HYB:435",
+    "ICIT:436": "HYB:435",
+    "ICIT:440": "HYB:440",
+    "ICIT:441": "HYB:441",
+    "ICIT:442": "HYB:442",
+    "ICIT:443": "HYB:443",
+    "ICIT:444": "HYB:444",
+    "ICIT:445": "HYB:445",
+    "ICIT:450": "HYB:450",
+    "ICIT:451": "HYB:451",
+    "ICIT:452": "HYB:452",
+    "ICIT:453": "HYB:453",
+    "ICIT:454": "HYB:454",
+    "ICIT:455": "HYB:455",
+    "ICIT:456": "HYB:456",
+    "ICIT:457": "HYB:457",
+    "ICIT:458": "HYB:458",
+    "ICIT:460": "HYB:460",
+    "ICIT:461": "HYB:461",
+    "ICIT:462": "HYB:462",
+    "ICIT:463": "HYB:463",
+    "ICIT:465": "HYB:465",
+    "ICIT:466": "HYB:466",
+    "ICIT:467": "HYB:467",
+    "ICIT:468": "HYB:468",
+    "ICIT:469": "HYB:469",
+    "ICIT:470": "HYB:470",
+    "ICIT:471": "HYB:471",
+    "ICIT:472": "HYB:472",
+    "ICIT:473": "HYB:473",
+    "ICIT:474": "HYB:474",
+    "ICIT:475": "HYB:475",
+    "ICIT:479": "HYB:479",
+    "ICIT:480": "HYB:480",
+    "ICIT:481": "HYB:481",
+    "ICIT:482": "HYB:482",
+    "ICIT:483": "HYB:483",
+    "ICIT:484": "HYB:484",
+    "ICIT:490": "HYB:490",
+    "ICIT:491": "HYB:491",
+    "ICIT:492": "HYB:492",
+    "ICIT:493": "HYB:493",
+    "ICIT:494": "HYB:494",
+    "ICIT:495": "HYB:495",
+    "ICIT:500": "HYB:500",
+    "ICIT:501": "HYB:501",
+    "ICIT:502": "HYB:502",
+    "ICIT:503": "HYB:503",
+    "ICIT:504": "HYB:504",
+    "ICIT:505": "HYB:505",
+    "ICIT:506": "HYB:506",
+    "ICIT:510": "HYB:510",
+    "ICIT:511": "HYB:511",
+    "ICIT:512": "HYB:512",
+    "ICIT:513": "HYB:513",
+    "ICIT:514": "HYB:514",
+    "ICIT:515": "HYB:515",
+    "ICIT:516": "HYB:516",
+    "ICIT:517": "HYB:517",
+    "ICIT:518": "HYB:518",
+    "ICIT:519": "HYB:519",
+    "ICIT:520": "HYB:520",
+    "ICIT:521": "HYB:521",
+    "ICIT:525": "HYB:525",
+    "ICIT:526": "HYB:526",
+    "ICIT:527": "HYB:526",
+    "ICIT:528": "HYB:528",
+    "ICIT:530": "HYB:530",
+    "ICIT:531": "HYB:531",
+    "ICIT:532": "HYB:532",
+    "ICIT:533": "HYB:533",
+    "ICIT:534": "HYB:534",
+    "ICIT:535": "HYB:535",
+    "ICIT:540": "HYB:540",
+    "ICIT:541": "HYB:541",
+    "ICIT:542": "HYB:542",
+    "ICIT:543": "HYB:543",
+    "ICIT:544": "HYB:544",
+    "ICIT:545": "HYB:545",
+    "ICIT:546": "HYB:546",
+    "ICIT:547": "HYB:547",
+    "ICIT:550": "HYB:550",
+    "ICIT:551": "HYB:551",
+    "ICIT:552": "HYB:552",
+    "ICIT:554": "HYB:554",
+    "ICIT:555": "HYB:555",
+    "ICIT:556": "HYB:556",
+    "ICIT:560": "HYB:560",
+    "ICIT:561": "HYB:561",
+    "ICIT:562": "HYB:562",
+    "ICIT:563": "HYB:563",
+    "ICIT:564": "HYB:564",
+    "ICIT:565": "HYB:565",
+    "ICIT:570": "HYB:570",
+    "ICIT:571": "HYB:571",
+    "ICIT:572": "HYB:572",
+    "ICIT:573": "HYB:573",
+    "ICIT:575": "HYB:575",
+    "ICIT:576": "HYB:576",
+    "ICIT:577": "HYB:577",
+    "ICIT:578": "HYB:578",
+    "ICIT:579": "HYB:579",
+    "ICIT:585": "HYB:585",
+    "ICIT:586": "HYB:586",
+    "ICIT:590": "HYB:590",
+    "ICIT:591": "HYB:591",
+    "ICIT:592": "HYB:592",
+    "ICIT:593": "HYB:593",
+    "ICIT:595": "HYB:595",
+    "ICIT:596": "HYB:596",
+    "ICIT:597": "HYB:597",
+    "ICIT:599": "HYB:599",
+    "ICIT:600": "HYB:600",
+    "ICIT:601": "HYB:601",
+    "ICIT:602": "HYB:602",
+    "ICIT:603": "HYB:603",
+    "ICIT:604": "HYB:604",
+    "ICIT:605": "HYB:605",
+    "ICIT:606": "HYB:606",
+    "ICIT:610": "HYB:610",
+    "ICIT:611": "HYB:611",
+    "ICIT:615": "HYB:615",
+    "ICIT:616": "HYB:616",
+    "ICIT:617": "HYB:617",
+    "ICIT:620": "HYB:620",
+    "ICIT:621": "HYB:621",
+    "ICIT:622": "HYB:622",
+    "ICIT:623": "HYB:623",
+    "ICIT:625": "HYB:625",
+    "ICIT:626": "HYB:626",
+    "ICIT:627": "HYB:627",
+    "ICIT:628": "HYB:628",
+    "ICIT:629": "HYB:629",
+    "ICIT:630": "HYB:630",
+    "ICIT:631": "HYB:631",
+    "ICIT:632": "HYB:632",
+    "ICIT:633": "HYB:633",
+    "ICIT:634": "HYB:634",
+    "ICIT:635": "HYB:635",
+    "ICIT:636": "HYB:636",
+    "ICIT:637": "HYB:637",
+    "ICIT:638": "HYB:638",
+    "ICIT:639": "HYB:639",
+    "ICIT:640": "HYB:640",
+    "ICIT:641": "HYB:641",
+    "ICIT:642": "HYB:642",
+    "ICIT:643": "HYB:643",
+    "ICIT:645": "HYB:645",
+    "ICIT:646": "HYB:646",
+    "ICIT:647": "HYB:647",
+    "ICIT:678": "HYB:678",
+    "ICIT:679": "HYB:679",
+    "ICIT:680": "HYB:680",
+    "ICIT:681": "HYB:681",
+    "ICIT:682": "HYB:682",
+    "ICIT:683": "HYB:683",
+    "ICIT:684": "HYB:684",
+    "ICIT:685": "HYB:685",
+    "ICIT:686": "HYB:686",
+    "ICIT:687": "HYB:687",
+    "ICIT:688": "HYB:688",
+    "ICIT:689": "HYB:689",
+    "ICIT:690": "HYB:690",
+    "ICIT:692": "HYB:692",
+    "ICIT:693": "HYB:693",
+    "ICIT:694": "HYB:694",
+    "ICIT:697": "HYB:697",
+    "ICIT:698": "HYB:698",
+    "ICIT:699": "HYB:699",
+    "ICIT:700": "HYB:700",
+    "ICIT:701": "HYB:701",
+    "ICIT:702": "HYB:702",
+    "ICIT:703": "HYB:703",
+    "ICIT:704": "HYB:704",
+    "ICIT:705": "HYB:705",
+    "ICIT:706": "HYB:705",
+    "ICIT:707": "HYB:707",
+    "ICIT:708": "HYB:708",
+    "ICIT:709": "HYB:709",
+    "ICIT:710": "HYB:710",
+    "ICIT:711": "HYB:711",
+    "ICIT:712": "HYB:712",
+    "ICIT:713": "HYB:713",
+    "ICIT:714": "HYB:714",
+    "ICIT:715": "HYB:715",
+    "ICIT:716": "HYB:716",
+    "ICIT:717": "HYB:717",
+    "ICIT:718": "HYB:718",
+    "ICIT:719": "HYB:719",
+    "ICIT:720": "HYB:720",
+    "ICIT:721": "HYB:721",
+    "ICIT:722": "HYB:722",
+    "ICIT:723": "HYB:723",
+    "ICIT:725": "HYB:725",
+    "ICIT:727": "HYB:727",
+    "ICIT:728": "HYB:728",
+    "ICIT:729": "HYB:729",
+    "ICIT:731": "HYB:731",
+    "ICIT:732": "HYB:732",
+    "ICIT:733": "HYB:733",
+    "ICIT:734": "HYB:734",
+    "ICIT:735": "HYB:735",
+    "ICIT:736": "HYB:736",
+    "ICIT:740": "HYB:740",
+    "ICIT:741": "HYB:741",
+    "ICIT:742": "HYB:742",
+    "ICIT:743": "HYB:743",
+    "ICIT:744": "HYB:744",
+    "ICIT:745": "HYB:745",
+    "ICIT:746": "HYB:746",
+    "ICIT:747": "HYB:747",
+    "ICIT:748": "HYB:748",
+    "ICIT:749": "HYB:749",
+    "ICIT:750": "HYB:750",
+    "ICIT:751": "HYB:751",
+    "ICIT:752": "HYB:752",
+    "ICIT:753": "HYB:753",
+    "ICIT:759": "HYB:759",
+    "ICIT:760": "HYB:760",
+    "ICIT:761": "HYB:761",
+    "ICIT:762": "HYB:762",
+    "ICIT:763": "HYB:763",
+    "ICIT:764": "HYB:764",
+    "ICIT:765": "HYB:765",
+    "ICIT:766": "HYB:766",
+    "ICIT:767": "HYB:767",
+    "ICIT:768": "HYB:768",
+    "ICIT:770": "HYB:770",
+    "ICIT:772": "HYB:772",
+    "ICIT:773": "HYB:773",
+    "ICIT:775": "HYB:775",
+    "ICIT:776": "HYB:776",
+    "ICIT:777": "HYB:777",
+    "ICIT:778": "HYB:778",
+    "ICIT:780": "HYB:780",
+    "ICIT:781": "HYB:781",
+    "ICIT:782": "HYB:782",
+    "ICIT:783": "HYB:783",
+    "ICIT:784": "HYB:784",
+    "ICIT:785": "HYB:785",
+    "ICIT:786": "HYB:786",
+    "ICIT:790": "HYB:790",
+    "ICIT:791": "HYB:791",
+    "ICIT:792": "HYB:792",
+    "ICIT:793": "HYB:793",
+    "ICIT:794": "HYB:794",
+    "ICIT:795": "HYB:795",
+    "ICIT:796": "HYB:796",
+    "ICIT:797": "HYB:797",
+    "ICIT:798": "HYB:798",
+    "ICIT:799": "HYB:799",
+    "ICIT:801": "HYB:801",
+    "ICIT:803": "HYB:803",
+    "ICIT:804": "HYB:804",
+    "ICIT:805": "HYB:805",
+    "ICIT:806": "HYB:803",
+    "ICIT:807": "HYB:807",
+    "ICIT:808": "HYB:808",
+    "ICIT:809": "HYB:809",
+    "ICIT:810": "HYB:810",
+    "ICIT:811": "HYB:811",
+    "ICIT:812": "HYB:812",
+    "ICIT:813": "HYB:813",
+    "ICIT:814": "HYB:814",
+    "ICIT:815": "HYB:815",
+    "ICIT:816": "HYB:816",
+    "ICIT:817": "HYB:817",
+    "ICIT:818": "HYB:818",
+    "ICIT:820": "HYB:820",
+    "ICIT:821": "HYB:821",
+    "ICIT:822": "HYB:822",
+    "ICIT:823": "HYB:823",
+    "ICIT:824": "HYB:824",
+    "ICIT:825": "HYB:825",
+    "ICIT:826": "HYB:826",
+    "ICIT:827": "HYB:827",
+    "ICIT:828": "HYB:828",
+    "ICIT:829": "HYB:829",
+    "ICIT:830": "HYB:830",
+    "ICIT:831": "HYB:831",
+    "ICIT:832": "HYB:832",
+    "ICIT:833": "HYB:833",
+    "ICIT:834": "HYB:834",
+    "ICIT:835": "HYB:835",
+    "ICIT:836": "HYB:836",
+    "ICIT:837": "HYB:837",
+    "ICIT:838": "HYB:838",
+    "ICIT:839": "HYB:839",
+    "ICIT:840": "HYB:840",
+    "ICIT:841": "HYB:841",
+    "ICIT:842": "HYB:842",
+    "ICIT:843": "HYB:843",
+    "ICIT:844": "HYB:844",
+    "ICIT:845": "HYB:845",
+    "ICIT:849": "HYB:849",
+    "ICIT:850": "HYB:850",
+    "ICIT:851": "HYB:851",
+    "ICIT:852": "HYB:852",
+    "ICIT:853": "HYB:853",
+    "ICIT:854": "HYB:854",
+    "ICIT:855": "HYB:855",
+    "ICIT:856": "HYB:856",
+    "ICIT:857": "HYB:857",
+    "ICIT:858": "HYB:858",
+    "ICIT:859": "HYB:859",
+    "ICIT:860": "HYB:860",
+    "ICIT:861": "HYB:861",
+    "ICIT:862": "HYB:862",
+    "ICIT:863": "HYB:863",
+    "ICIT:864": "HYB:864",
+    "ICIT:865": "HYB:865",
+    "ICIT:866": "HYB:866",
+    "ICIT:868": "HYB:868",
+    "ICIT:869": "HYB:869",
+    "ICIT:870": "HYB:870",
+    "ICIT:871": "HYB:871",
+    "ICIT:872": "HYB:872",
+    "ICIT:874": "HYB:874",
+    "ICIT:875": "HYB:875",
+    "ICIT:876": "HYB:876",
+    "ICIT:877": "HYB:877",
+    "ICIT:878": "HYB:878",
+    "ICIT:879": "HYB:879",
+    "ICIT:880": "HYB:880",
+    "ICIT:890": "HYB:890",
+    "ICIT:891": "HYB:891",
+    "ICIT:892": "HYB:892",
+    "ICIT:893": "HYB:893",
+    "ICIT:894": "HYB:894",
+    "ICIT:895": "HYB:895",
+    "ICIT:896": "HYB:896",
+    "ICIT:897": "HYB:897",
+    "ICIT:898": "HYB:898",
+    "ICIT:899": "HYB:899",
+    "ICIT:900": "HYB:900",
+    "ICIT:901": "HYB:901",
+    "ICIT:902": "HYB:902",
+    "ICIT:903": "HYB:903",
+    "ICIT:904": "HYB:904",
+    "ICIT:905": "HYB:905",
+    "ICIT:906": "HYB:906",
+    "ICIT:907": "HYB:907",
+    "ICIT:908": "HYB:908",
+    "ICIT:909": "HYB:909",
+    "ICIT:910": "HYB:910",
+    "ICIT:911": "HYB:911",
+    "ICIT:912": "HYB:912",
+    "ICIT:913": "HYB:913",
+    "ICIT:914": "HYB:914",
+    "ICIT:918": "HYB:918",
+    "ICIT:919": "HYB:919",
+    "ICIT:920": "HYB:920",
+    "ICIT:921": "HYB:921",
+    "ICIT:922": "HYB:922",
+    "ICIT:923": "HYB:923",
+    "ICIT:924": "HYB:924",
+    "ICIT:925": "HYB:925",
+    "ICIT:926": "HYB:926",
+    "ICIT:927": "HYB:904",
+    "ICIT:928": "HYB:928",
+    "ICIT:930": "HYB:930",
+    "ICIT:931": "HYB:931",
+    "ICIT:932": "HYB:932",
+    "ICIT:933": "HYB:933",
+    "ICIT:940": "HYB:940",
+    "ICIT:942": "HYB:942",
+    "ICIT:943": "HYB:943",
+    "ICIT:944": "HYB:944",
+    "ICIT:945": "HYB:945",
+    "ICIT:946": "HYB:946",
+    "ICIT:947": "HYB:947",
+    "ICIT:950": "HYB:950",
+    "ICIT:951": "HYB:951",
+    "ICIT:952": "HYB:952",
+    "ICIT:953": "HYB:953",
+    "ICIT:956": "HYB:956",
+    "ICIT:957": "HYB:957",
+    "ICIT:958": "HYB:958"
+  },
+  "hyb_to_icit": {
+    "HYB:001": [
+      "ICIT:001"
+    ],
+    "HYB:002": [
+      "ICIT:002"
+    ],
+    "HYB:003": [
+      "ICIT:003"
+    ],
+    "HYB:004": [
+      "ICIT:004"
+    ],
+    "HYB:005": [
+      "ICIT:005"
+    ],
+    "HYB:006": [
+      "ICIT:006"
+    ],
+    "HYB:007": [
+      "ICIT:007"
+    ],
+    "HYB:012": [
+      "ICIT:012"
+    ],
+    "HYB:013": [
+      "ICIT:013"
+    ],
+    "HYB:014": [
+      "ICIT:014"
+    ],
+    "HYB:015": [
+      "ICIT:015"
+    ],
+    "HYB:016": [
+      "ICIT:016"
+    ],
+    "HYB:017": [
+      "ICIT:017"
+    ],
+    "HYB:018": [
+      "ICIT:018"
+    ],
+    "HYB:019": [
+      "ICIT:019"
+    ],
+    "HYB:020": [
+      "ICIT:020"
+    ],
+    "HYB:025": [
+      "ICIT:025"
+    ],
+    "HYB:026": [
+      "ICIT:026"
+    ],
+    "HYB:027": [
+      "ICIT:027"
+    ],
+    "HYB:028": [
+      "ICIT:028"
+    ],
+    "HYB:029": [
+      "ICIT:029"
+    ],
+    "HYB:031": [
+      "ICIT:031"
+    ],
+    "HYB:032": [
+      "ICIT:032"
+    ],
+    "HYB:033": [
+      "ICIT:033"
+    ],
+    "HYB:034": [
+      "ICIT:034"
+    ],
+    "HYB:035": [
+      "ICIT:035"
+    ],
+    "HYB:036": [
+      "ICIT:036"
+    ],
+    "HYB:037": [
+      "ICIT:037"
+    ],
+    "HYB:039": [
+      "ICIT:039"
+    ],
+    "HYB:041": [
+      "ICIT:041"
+    ],
+    "HYB:042": [
+      "ICIT:042"
+    ],
+    "HYB:043": [
+      "ICIT:043"
+    ],
+    "HYB:044": [
+      "ICIT:044"
+    ],
+    "HYB:045": [
+      "ICIT:045"
+    ],
+    "HYB:046": [
+      "ICIT:046"
+    ],
+    "HYB:047": [
+      "ICIT:047"
+    ],
+    "HYB:048": [
+      "ICIT:048"
+    ],
+    "HYB:049": [
+      "ICIT:049"
+    ],
+    "HYB:050": [
+      "ICIT:050"
+    ],
+    "HYB:051": [
+      "ICIT:051"
+    ],
+    "HYB:055": [
+      "ICIT:055"
+    ],
+    "HYB:056": [
+      "ICIT:056"
+    ],
+    "HYB:057": [
+      "ICIT:057"
+    ],
+    "HYB:058": [
+      "ICIT:058"
+    ],
+    "HYB:059": [
+      "ICIT:059"
+    ],
+    "HYB:060": [
+      "ICIT:060"
+    ],
+    "HYB:061": [
+      "ICIT:061"
+    ],
+    "HYB:062": [
+      "ICIT:062"
+    ],
+    "HYB:063": [
+      "ICIT:063"
+    ],
+    "HYB:064": [
+      "ICIT:064"
+    ],
+    "HYB:065": [
+      "ICIT:065"
+    ],
+    "HYB:066": [
+      "ICIT:066"
+    ],
+    "HYB:067": [
+      "ICIT:067"
+    ],
+    "HYB:068": [
+      "ICIT:068"
+    ],
+    "HYB:069": [
+      "ICIT:069"
+    ],
+    "HYB:070": [
+      "ICIT:070",
+      "ICIT:072"
+    ],
+    "HYB:071": [
+      "ICIT:071"
+    ],
+    "HYB:073": [
+      "ICIT:073"
+    ],
+    "HYB:074": [
+      "ICIT:074"
+    ],
+    "HYB:075": [
+      "ICIT:075"
+    ],
+    "HYB:080": [
+      "ICIT:080"
+    ],
+    "HYB:081": [
+      "ICIT:081"
+    ],
+    "HYB:082": [
+      "ICIT:082"
+    ],
+    "HYB:083": [
+      "ICIT:083"
+    ],
+    "HYB:084": [
+      "ICIT:084"
+    ],
+    "HYB:085": [
+      "ICIT:085"
+    ],
+    "HYB:090": [
+      "ICIT:090"
+    ],
+    "HYB:091": [
+      "ICIT:091"
+    ],
+    "HYB:092": [
+      "ICIT:092"
+    ],
+    "HYB:093": [
+      "ICIT:093"
+    ],
+    "HYB:094": [
+      "ICIT:094"
+    ],
+    "HYB:095": [
+      "ICIT:095"
+    ],
+    "HYB:096": [
+      "ICIT:096"
+    ],
+    "HYB:097": [
+      "ICIT:097"
+    ],
+    "HYB:098": [
+      "ICIT:098"
+    ],
+    "HYB:099": [
+      "ICIT:099"
+    ],
+    "HYB:100": [
+      "ICIT:100"
+    ],
+    "HYB:101": [
+      "ICIT:101"
+    ],
+    "HYB:102": [
+      "ICIT:102"
+    ],
+    "HYB:103": [
+      "ICIT:103"
+    ],
+    "HYB:104": [
+      "ICIT:104"
+    ],
+    "HYB:105": [
+      "ICIT:105"
+    ],
+    "HYB:106": [
+      "ICIT:106"
+    ],
+    "HYB:107": [
+      "ICIT:107"
+    ],
+    "HYB:110": [
+      "ICIT:110"
+    ],
+    "HYB:111": [
+      "ICIT:111"
+    ],
+    "HYB:112": [
+      "ICIT:112"
+    ],
+    "HYB:113": [
+      "ICIT:113"
+    ],
+    "HYB:115": [
+      "ICIT:115"
+    ],
+    "HYB:116": [
+      "ICIT:116"
+    ],
+    "HYB:117": [
+      "ICIT:117"
+    ],
+    "HYB:118": [
+      "ICIT:118"
+    ],
+    "HYB:119": [
+      "ICIT:119"
+    ],
+    "HYB:121": [
+      "ICIT:121"
+    ],
+    "HYB:122": [
+      "ICIT:122"
+    ],
+    "HYB:123": [
+      "ICIT:123"
+    ],
+    "HYB:125": [
+      "ICIT:125"
+    ],
+    "HYB:126": [
+      "ICIT:126"
+    ],
+    "HYB:127": [
+      "ICIT:127"
+    ],
+    "HYB:128": [
+      "ICIT:128"
+    ],
+    "HYB:129": [
+      "ICIT:129"
+    ],
+    "HYB:130": [
+      "ICIT:130"
+    ],
+    "HYB:131": [
+      "ICIT:131"
+    ],
+    "HYB:132": [
+      "ICIT:132"
+    ],
+    "HYB:133": [
+      "ICIT:133"
+    ],
+    "HYB:134": [
+      "ICIT:134"
+    ],
+    "HYB:135": [
+      "ICIT:135"
+    ],
+    "HYB:136": [
+      "ICIT:136"
+    ],
+    "HYB:137": [
+      "ICIT:137"
+    ],
+    "HYB:138": [
+      "ICIT:138"
+    ],
+    "HYB:139": [
+      "ICIT:139"
+    ],
+    "HYB:140": [
+      "ICIT:140"
+    ],
+    "HYB:141": [
+      "ICIT:141"
+    ],
+    "HYB:142": [
+      "ICIT:142"
+    ],
+    "HYB:143": [
+      "ICIT:143"
+    ],
+    "HYB:144": [
+      "ICIT:144"
+    ],
+    "HYB:145": [
+      "ICIT:145"
+    ],
+    "HYB:146": [
+      "ICIT:146"
+    ],
+    "HYB:147": [
+      "ICIT:147"
+    ],
+    "HYB:148": [
+      "ICIT:148"
+    ],
+    "HYB:150": [
+      "ICIT:150"
+    ],
+    "HYB:151": [
+      "ICIT:151"
+    ],
+    "HYB:152": [
+      "ICIT:152"
+    ],
+    "HYB:153": [
+      "ICIT:153"
+    ],
+    "HYB:154": [
+      "ICIT:154"
+    ],
+    "HYB:155": [
+      "ICIT:155"
+    ],
+    "HYB:156": [
+      "ICIT:156"
+    ],
+    "HYB:157": [
+      "ICIT:157"
+    ],
+    "HYB:158": [
+      "ICIT:158"
+    ],
+    "HYB:159": [
+      "ICIT:159"
+    ],
+    "HYB:160": [
+      "ICIT:160"
+    ],
+    "HYB:161": [
+      "ICIT:161"
+    ],
+    "HYB:165": [
+      "ICIT:165"
+    ],
+    "HYB:166": [
+      "ICIT:166"
+    ],
+    "HYB:167": [
+      "ICIT:167"
+    ],
+    "HYB:168": [
+      "ICIT:168"
+    ],
+    "HYB:169": [
+      "ICIT:169"
+    ],
+    "HYB:170": [
+      "ICIT:170"
+    ],
+    "HYB:171": [
+      "ICIT:171"
+    ],
+    "HYB:172": [
+      "ICIT:172"
+    ],
+    "HYB:173": [
+      "ICIT:173"
+    ],
+    "HYB:175": [
+      "ICIT:175"
+    ],
+    "HYB:176": [
+      "ICIT:176"
+    ],
+    "HYB:177": [
+      "ICIT:177"
+    ],
+    "HYB:178": [
+      "ICIT:178"
+    ],
+    "HYB:179": [
+      "ICIT:179"
+    ],
+    "HYB:180": [
+      "ICIT:180"
+    ],
+    "HYB:190": [
+      "ICIT:190"
+    ],
+    "HYB:191": [
+      "ICIT:191"
+    ],
+    "HYB:192": [
+      "ICIT:192"
+    ],
+    "HYB:193": [
+      "ICIT:193"
+    ],
+    "HYB:194": [
+      "ICIT:194"
+    ],
+    "HYB:195": [
+      "ICIT:195"
+    ],
+    "HYB:200": [
+      "ICIT:200"
+    ],
+    "HYB:201": [
+      "ICIT:201"
+    ],
+    "HYB:202": [
+      "ICIT:202"
+    ],
+    "HYB:203": [
+      "ICIT:203"
+    ],
+    "HYB:204": [
+      "ICIT:204"
+    ],
+    "HYB:205": [
+      "ICIT:205"
+    ],
+    "HYB:206": [
+      "ICIT:206"
+    ],
+    "HYB:207": [
+      "ICIT:207"
+    ],
+    "HYB:208": [
+      "ICIT:208"
+    ],
+    "HYB:209": [
+      "ICIT:209"
+    ],
+    "HYB:215": [
+      "ICIT:215"
+    ],
+    "HYB:216": [
+      "ICIT:216"
+    ],
+    "HYB:217": [
+      "ICIT:217"
+    ],
+    "HYB:219": [
+      "ICIT:219"
+    ],
+    "HYB:220": [
+      "ICIT:220"
+    ],
+    "HYB:221": [
+      "ICIT:221"
+    ],
+    "HYB:222": [
+      "ICIT:222"
+    ],
+    "HYB:223": [
+      "ICIT:223"
+    ],
+    "HYB:224": [
+      "ICIT:224"
+    ],
+    "HYB:225": [
+      "ICIT:225"
+    ],
+    "HYB:226": [
+      "ICIT:226"
+    ],
+    "HYB:227": [
+      "ICIT:227"
+    ],
+    "HYB:228": [
+      "ICIT:228"
+    ],
+    "HYB:229": [
+      "ICIT:229"
+    ],
+    "HYB:230": [
+      "ICIT:230"
+    ],
+    "HYB:231": [
+      "ICIT:231"
+    ],
+    "HYB:232": [
+      "ICIT:232"
+    ],
+    "HYB:233": [
+      "ICIT:233"
+    ],
+    "HYB:234": [
+      "ICIT:234"
+    ],
+    "HYB:235": [
+      "ICIT:235"
+    ],
+    "HYB:236": [
+      "ICIT:236"
+    ],
+    "HYB:237": [
+      "ICIT:237"
+    ],
+    "HYB:240": [
+      "ICIT:240"
+    ],
+    "HYB:241": [
+      "ICIT:241"
+    ],
+    "HYB:242": [
+      "ICIT:242"
+    ],
+    "HYB:243": [
+      "ICIT:243"
+    ],
+    "HYB:244": [
+      "ICIT:244"
+    ],
+    "HYB:250": [
+      "ICIT:250"
+    ],
+    "HYB:251": [
+      "ICIT:251"
+    ],
+    "HYB:252": [
+      "ICIT:252"
+    ],
+    "HYB:253": [
+      "ICIT:253"
+    ],
+    "HYB:255": [
+      "ICIT:255"
+    ],
+    "HYB:256": [
+      "ICIT:256"
+    ],
+    "HYB:257": [
+      "ICIT:257"
+    ],
+    "HYB:260": [
+      "ICIT:260"
+    ],
+    "HYB:261": [
+      "ICIT:261"
+    ],
+    "HYB:262": [
+      "ICIT:262"
+    ],
+    "HYB:263": [
+      "ICIT:263"
+    ],
+    "HYB:264": [
+      "ICIT:264"
+    ],
+    "HYB:265": [
+      "ICIT:265"
+    ],
+    "HYB:266": [
+      "ICIT:266"
+    ],
+    "HYB:267": [
+      "ICIT:267"
+    ],
+    "HYB:268": [
+      "ICIT:268"
+    ],
+    "HYB:269": [
+      "ICIT:269"
+    ],
+    "HYB:270": [
+      "ICIT:270"
+    ],
+    "HYB:271": [
+      "ICIT:271"
+    ],
+    "HYB:272": [
+      "ICIT:272"
+    ],
+    "HYB:276": [
+      "ICIT:276"
+    ],
+    "HYB:277": [
+      "ICIT:277"
+    ],
+    "HYB:278": [
+      "ICIT:278"
+    ],
+    "HYB:279": [
+      "ICIT:279"
+    ],
+    "HYB:280": [
+      "ICIT:280"
+    ],
+    "HYB:281": [
+      "ICIT:281"
+    ],
+    "HYB:285": [
+      "ICIT:285"
+    ],
+    "HYB:286": [
+      "ICIT:286"
+    ],
+    "HYB:287": [
+      "ICIT:287"
+    ],
+    "HYB:289": [
+      "ICIT:289"
+    ],
+    "HYB:290": [
+      "ICIT:290"
+    ],
+    "HYB:291": [
+      "ICIT:291"
+    ],
+    "HYB:292": [
+      "ICIT:292"
+    ],
+    "HYB:293": [
+      "ICIT:293"
+    ],
+    "HYB:294": [
+      "ICIT:294"
+    ],
+    "HYB:295": [
+      "ICIT:295"
+    ],
+    "HYB:296": [
+      "ICIT:296"
+    ],
+    "HYB:297": [
+      "ICIT:297"
+    ],
+    "HYB:298": [
+      "ICIT:298"
+    ],
+    "HYB:299": [
+      "ICIT:299"
+    ],
+    "HYB:300": [
+      "ICIT:300"
+    ],
+    "HYB:301": [
+      "ICIT:301"
+    ],
+    "HYB:302": [
+      "ICIT:302"
+    ],
+    "HYB:303": [
+      "ICIT:303"
+    ],
+    "HYB:304": [
+      "ICIT:304"
+    ],
+    "HYB:305": [
+      "ICIT:305"
+    ],
+    "HYB:306": [
+      "ICIT:306"
+    ],
+    "HYB:307": [
+      "ICIT:307"
+    ],
+    "HYB:308": [
+      "ICIT:308"
+    ],
+    "HYB:309": [
+      "ICIT:309"
+    ],
+    "HYB:310": [
+      "ICIT:310"
+    ],
+    "HYB:311": [
+      "ICIT:311"
+    ],
+    "HYB:315": [
+      "ICIT:315"
+    ],
+    "HYB:316": [
+      "ICIT:316"
+    ],
+    "HYB:317": [
+      "ICIT:317"
+    ],
+    "HYB:318": [
+      "ICIT:318"
+    ],
+    "HYB:319": [
+      "ICIT:319"
+    ],
+    "HYB:320": [
+      "ICIT:320"
+    ],
+    "HYB:321": [
+      "ICIT:321"
+    ],
+    "HYB:322": [
+      "ICIT:322"
+    ],
+    "HYB:323": [
+      "ICIT:323"
+    ],
+    "HYB:324": [
+      "ICIT:324"
+    ],
+    "HYB:325": [
+      "ICIT:325"
+    ],
+    "HYB:326": [
+      "ICIT:326"
+    ],
+    "HYB:327": [
+      "ICIT:327"
+    ],
+    "HYB:328": [
+      "ICIT:328"
+    ],
+    "HYB:329": [
+      "ICIT:329"
+    ],
+    "HYB:330": [
+      "ICIT:330"
+    ],
+    "HYB:335": [
+      "ICIT:335"
+    ],
+    "HYB:336": [
+      "ICIT:336"
+    ],
+    "HYB:337": [
+      "ICIT:337"
+    ],
+    "HYB:338": [
+      "ICIT:338"
+    ],
+    "HYB:340": [
+      "ICIT:340"
+    ],
+    "HYB:341": [
+      "ICIT:341"
+    ],
+    "HYB:342": [
+      "ICIT:342"
+    ],
+    "HYB:343": [
+      "ICIT:343"
+    ],
+    "HYB:344": [
+      "ICIT:344"
+    ],
+    "HYB:345": [
+      "ICIT:345"
+    ],
+    "HYB:346": [
+      "ICIT:346"
+    ],
+    "HYB:347": [
+      "ICIT:347"
+    ],
+    "HYB:348": [
+      "ICIT:348"
+    ],
+    "HYB:350": [
+      "ICIT:350"
+    ],
+    "HYB:351": [
+      "ICIT:351"
+    ],
+    "HYB:352": [
+      "ICIT:352"
+    ],
+    "HYB:353": [
+      "ICIT:353"
+    ],
+    "HYB:354": [
+      "ICIT:354"
+    ],
+    "HYB:360": [
+      "ICIT:360"
+    ],
+    "HYB:361": [
+      "ICIT:361"
+    ],
+    "HYB:362": [
+      "ICIT:362"
+    ],
+    "HYB:363": [
+      "ICIT:363"
+    ],
+    "HYB:365": [
+      "ICIT:365"
+    ],
+    "HYB:367": [
+      "ICIT:367"
+    ],
+    "HYB:368": [
+      "ICIT:368"
+    ],
+    "HYB:370": [
+      "ICIT:370"
+    ],
+    "HYB:371": [
+      "ICIT:371"
+    ],
+    "HYB:372": [
+      "ICIT:372"
+    ],
+    "HYB:373": [
+      "ICIT:373"
+    ],
+    "HYB:374": [
+      "ICIT:374"
+    ],
+    "HYB:375": [
+      "ICIT:375"
+    ],
+    "HYB:376": [
+      "ICIT:376"
+    ],
+    "HYB:380": [
+      "ICIT:380"
+    ],
+    "HYB:381": [
+      "ICIT:381"
+    ],
+    "HYB:382": [
+      "ICIT:382"
+    ],
+    "HYB:383": [
+      "ICIT:383"
+    ],
+    "HYB:384": [
+      "ICIT:384"
+    ],
+    "HYB:385": [
+      "ICIT:385"
+    ],
+    "HYB:386": [
+      "ICIT:386"
+    ],
+    "HYB:387": [
+      "ICIT:387"
+    ],
+    "HYB:388": [
+      "ICIT:388"
+    ],
+    "HYB:389": [
+      "ICIT:389"
+    ],
+    "HYB:390": [
+      "ICIT:390"
+    ],
+    "HYB:391": [
+      "ICIT:391"
+    ],
+    "HYB:392": [
+      "ICIT:392"
+    ],
+    "HYB:393": [
+      "ICIT:393"
+    ],
+    "HYB:394": [
+      "ICIT:394"
+    ],
+    "HYB:400": [
+      "ICIT:400"
+    ],
+    "HYB:401": [
+      "ICIT:401"
+    ],
+    "HYB:402": [
+      "ICIT:402"
+    ],
+    "HYB:403": [
+      "ICIT:403"
+    ],
+    "HYB:404": [
+      "ICIT:404"
+    ],
+    "HYB:405": [
+      "ICIT:405"
+    ],
+    "HYB:406": [
+      "ICIT:406"
+    ],
+    "HYB:407": [
+      "ICIT:407"
+    ],
+    "HYB:408": [
+      "ICIT:408"
+    ],
+    "HYB:409": [
+      "ICIT:409"
+    ],
+    "HYB:410": [
+      "ICIT:410"
+    ],
+    "HYB:411": [
+      "ICIT:411"
+    ],
+    "HYB:412": [
+      "ICIT:412"
+    ],
+    "HYB:413": [
+      "ICIT:413"
+    ],
+    "HYB:415": [
+      "ICIT:415"
+    ],
+    "HYB:416": [
+      "ICIT:416"
+    ],
+    "HYB:417": [
+      "ICIT:417"
+    ],
+    "HYB:418": [
+      "ICIT:418"
+    ],
+    "HYB:420": [
+      "ICIT:420"
+    ],
+    "HYB:421": [
+      "ICIT:421"
+    ],
+    "HYB:422": [
+      "ICIT:422"
+    ],
+    "HYB:423": [
+      "ICIT:423"
+    ],
+    "HYB:424": [
+      "ICIT:424"
+    ],
+    "HYB:425": [
+      "ICIT:425"
+    ],
+    "HYB:426": [
+      "ICIT:426"
+    ],
+    "HYB:427": [
+      "ICIT:427"
+    ],
+    "HYB:428": [
+      "ICIT:428"
+    ],
+    "HYB:429": [
+      "ICIT:429"
+    ],
+    "HYB:430": [
+      "ICIT:430"
+    ],
+    "HYB:435": [
+      "ICIT:435",
+      "ICIT:436"
+    ],
+    "HYB:440": [
+      "ICIT:440"
+    ],
+    "HYB:441": [
+      "ICIT:441"
+    ],
+    "HYB:442": [
+      "ICIT:442"
+    ],
+    "HYB:443": [
+      "ICIT:443"
+    ],
+    "HYB:444": [
+      "ICIT:444"
+    ],
+    "HYB:445": [
+      "ICIT:445"
+    ],
+    "HYB:450": [
+      "ICIT:450"
+    ],
+    "HYB:451": [
+      "ICIT:451"
+    ],
+    "HYB:452": [
+      "ICIT:452"
+    ],
+    "HYB:453": [
+      "ICIT:453"
+    ],
+    "HYB:454": [
+      "ICIT:454"
+    ],
+    "HYB:455": [
+      "ICIT:455"
+    ],
+    "HYB:456": [
+      "ICIT:456"
+    ],
+    "HYB:457": [
+      "ICIT:457"
+    ],
+    "HYB:458": [
+      "ICIT:458"
+    ],
+    "HYB:460": [
+      "ICIT:460"
+    ],
+    "HYB:461": [
+      "ICIT:461"
+    ],
+    "HYB:462": [
+      "ICIT:462"
+    ],
+    "HYB:463": [
+      "ICIT:463"
+    ],
+    "HYB:465": [
+      "ICIT:465"
+    ],
+    "HYB:466": [
+      "ICIT:466"
+    ],
+    "HYB:467": [
+      "ICIT:467"
+    ],
+    "HYB:468": [
+      "ICIT:468"
+    ],
+    "HYB:469": [
+      "ICIT:469"
+    ],
+    "HYB:470": [
+      "ICIT:470"
+    ],
+    "HYB:471": [
+      "ICIT:471"
+    ],
+    "HYB:472": [
+      "ICIT:472"
+    ],
+    "HYB:473": [
+      "ICIT:473"
+    ],
+    "HYB:474": [
+      "ICIT:474"
+    ],
+    "HYB:475": [
+      "ICIT:475"
+    ],
+    "HYB:479": [
+      "ICIT:479"
+    ],
+    "HYB:480": [
+      "ICIT:480"
+    ],
+    "HYB:481": [
+      "ICIT:481"
+    ],
+    "HYB:482": [
+      "ICIT:482"
+    ],
+    "HYB:483": [
+      "ICIT:483"
+    ],
+    "HYB:484": [
+      "ICIT:484"
+    ],
+    "HYB:490": [
+      "ICIT:490"
+    ],
+    "HYB:491": [
+      "ICIT:491"
+    ],
+    "HYB:492": [
+      "ICIT:492"
+    ],
+    "HYB:493": [
+      "ICIT:493"
+    ],
+    "HYB:494": [
+      "ICIT:494"
+    ],
+    "HYB:495": [
+      "ICIT:495"
+    ],
+    "HYB:500": [
+      "ICIT:500"
+    ],
+    "HYB:501": [
+      "ICIT:501"
+    ],
+    "HYB:502": [
+      "ICIT:502"
+    ],
+    "HYB:503": [
+      "ICIT:503"
+    ],
+    "HYB:504": [
+      "ICIT:504"
+    ],
+    "HYB:505": [
+      "ICIT:505"
+    ],
+    "HYB:506": [
+      "ICIT:506"
+    ],
+    "HYB:510": [
+      "ICIT:510"
+    ],
+    "HYB:511": [
+      "ICIT:511"
+    ],
+    "HYB:512": [
+      "ICIT:512"
+    ],
+    "HYB:513": [
+      "ICIT:513"
+    ],
+    "HYB:514": [
+      "ICIT:514"
+    ],
+    "HYB:515": [
+      "ICIT:515"
+    ],
+    "HYB:516": [
+      "ICIT:516"
+    ],
+    "HYB:517": [
+      "ICIT:517"
+    ],
+    "HYB:518": [
+      "ICIT:518"
+    ],
+    "HYB:519": [
+      "ICIT:519"
+    ],
+    "HYB:520": [
+      "ICIT:520"
+    ],
+    "HYB:521": [
+      "ICIT:521"
+    ],
+    "HYB:525": [
+      "ICIT:525"
+    ],
+    "HYB:526": [
+      "ICIT:526",
+      "ICIT:527"
+    ],
+    "HYB:528": [
+      "ICIT:528"
+    ],
+    "HYB:530": [
+      "ICIT:530"
+    ],
+    "HYB:531": [
+      "ICIT:531"
+    ],
+    "HYB:532": [
+      "ICIT:532"
+    ],
+    "HYB:533": [
+      "ICIT:533"
+    ],
+    "HYB:534": [
+      "ICIT:534"
+    ],
+    "HYB:535": [
+      "ICIT:535"
+    ],
+    "HYB:540": [
+      "ICIT:540"
+    ],
+    "HYB:541": [
+      "ICIT:541"
+    ],
+    "HYB:542": [
+      "ICIT:542"
+    ],
+    "HYB:543": [
+      "ICIT:543"
+    ],
+    "HYB:544": [
+      "ICIT:544"
+    ],
+    "HYB:545": [
+      "ICIT:545"
+    ],
+    "HYB:546": [
+      "ICIT:546"
+    ],
+    "HYB:547": [
+      "ICIT:547"
+    ],
+    "HYB:550": [
+      "ICIT:550"
+    ],
+    "HYB:551": [
+      "ICIT:551"
+    ],
+    "HYB:552": [
+      "ICIT:552"
+    ],
+    "HYB:554": [
+      "ICIT:554"
+    ],
+    "HYB:555": [
+      "ICIT:555"
+    ],
+    "HYB:556": [
+      "ICIT:556"
+    ],
+    "HYB:560": [
+      "ICIT:560"
+    ],
+    "HYB:561": [
+      "ICIT:561"
+    ],
+    "HYB:562": [
+      "ICIT:562"
+    ],
+    "HYB:563": [
+      "ICIT:563"
+    ],
+    "HYB:564": [
+      "ICIT:564"
+    ],
+    "HYB:565": [
+      "ICIT:565"
+    ],
+    "HYB:570": [
+      "ICIT:570"
+    ],
+    "HYB:571": [
+      "ICIT:571"
+    ],
+    "HYB:572": [
+      "ICIT:572"
+    ],
+    "HYB:573": [
+      "ICIT:573"
+    ],
+    "HYB:575": [
+      "ICIT:575"
+    ],
+    "HYB:576": [
+      "ICIT:576"
+    ],
+    "HYB:577": [
+      "ICIT:577"
+    ],
+    "HYB:578": [
+      "ICIT:578"
+    ],
+    "HYB:579": [
+      "ICIT:579"
+    ],
+    "HYB:585": [
+      "ICIT:585"
+    ],
+    "HYB:586": [
+      "ICIT:586"
+    ],
+    "HYB:590": [
+      "ICIT:590"
+    ],
+    "HYB:591": [
+      "ICIT:591"
+    ],
+    "HYB:592": [
+      "ICIT:592"
+    ],
+    "HYB:593": [
+      "ICIT:593"
+    ],
+    "HYB:595": [
+      "ICIT:595"
+    ],
+    "HYB:596": [
+      "ICIT:596"
+    ],
+    "HYB:597": [
+      "ICIT:597"
+    ],
+    "HYB:599": [
+      "ICIT:599"
+    ],
+    "HYB:600": [
+      "ICIT:600"
+    ],
+    "HYB:601": [
+      "ICIT:601"
+    ],
+    "HYB:602": [
+      "ICIT:602"
+    ],
+    "HYB:603": [
+      "ICIT:603"
+    ],
+    "HYB:604": [
+      "ICIT:604"
+    ],
+    "HYB:605": [
+      "ICIT:605"
+    ],
+    "HYB:606": [
+      "ICIT:606"
+    ],
+    "HYB:610": [
+      "ICIT:610"
+    ],
+    "HYB:611": [
+      "ICIT:611"
+    ],
+    "HYB:615": [
+      "ICIT:615"
+    ],
+    "HYB:616": [
+      "ICIT:616"
+    ],
+    "HYB:617": [
+      "ICIT:617"
+    ],
+    "HYB:620": [
+      "ICIT:620"
+    ],
+    "HYB:621": [
+      "ICIT:621"
+    ],
+    "HYB:622": [
+      "ICIT:622"
+    ],
+    "HYB:623": [
+      "ICIT:623"
+    ],
+    "HYB:625": [
+      "ICIT:625"
+    ],
+    "HYB:626": [
+      "ICIT:626"
+    ],
+    "HYB:627": [
+      "ICIT:627"
+    ],
+    "HYB:628": [
+      "ICIT:628"
+    ],
+    "HYB:629": [
+      "ICIT:629"
+    ],
+    "HYB:630": [
+      "ICIT:630"
+    ],
+    "HYB:631": [
+      "ICIT:631"
+    ],
+    "HYB:632": [
+      "ICIT:632"
+    ],
+    "HYB:633": [
+      "ICIT:633"
+    ],
+    "HYB:634": [
+      "ICIT:634"
+    ],
+    "HYB:635": [
+      "ICIT:635"
+    ],
+    "HYB:636": [
+      "ICIT:636"
+    ],
+    "HYB:637": [
+      "ICIT:637"
+    ],
+    "HYB:638": [
+      "ICIT:638"
+    ],
+    "HYB:639": [
+      "ICIT:639"
+    ],
+    "HYB:640": [
+      "ICIT:640"
+    ],
+    "HYB:641": [
+      "ICIT:641"
+    ],
+    "HYB:642": [
+      "ICIT:642"
+    ],
+    "HYB:643": [
+      "ICIT:643"
+    ],
+    "HYB:645": [
+      "ICIT:645"
+    ],
+    "HYB:646": [
+      "ICIT:646"
+    ],
+    "HYB:647": [
+      "ICIT:647"
+    ],
+    "HYB:678": [
+      "ICIT:678"
+    ],
+    "HYB:679": [
+      "ICIT:679"
+    ],
+    "HYB:680": [
+      "ICIT:680"
+    ],
+    "HYB:681": [
+      "ICIT:681"
+    ],
+    "HYB:682": [
+      "ICIT:682"
+    ],
+    "HYB:683": [
+      "ICIT:683"
+    ],
+    "HYB:684": [
+      "ICIT:684"
+    ],
+    "HYB:685": [
+      "ICIT:685"
+    ],
+    "HYB:686": [
+      "ICIT:686"
+    ],
+    "HYB:687": [
+      "ICIT:687"
+    ],
+    "HYB:688": [
+      "ICIT:688"
+    ],
+    "HYB:689": [
+      "ICIT:689"
+    ],
+    "HYB:690": [
+      "ICIT:690"
+    ],
+    "HYB:692": [
+      "ICIT:692"
+    ],
+    "HYB:693": [
+      "ICIT:693"
+    ],
+    "HYB:694": [
+      "ICIT:694"
+    ],
+    "HYB:697": [
+      "ICIT:697"
+    ],
+    "HYB:698": [
+      "ICIT:698"
+    ],
+    "HYB:699": [
+      "ICIT:699"
+    ],
+    "HYB:700": [
+      "ICIT:700"
+    ],
+    "HYB:701": [
+      "ICIT:701"
+    ],
+    "HYB:702": [
+      "ICIT:702"
+    ],
+    "HYB:703": [
+      "ICIT:703"
+    ],
+    "HYB:704": [
+      "ICIT:704"
+    ],
+    "HYB:705": [
+      "ICIT:705",
+      "ICIT:706"
+    ],
+    "HYB:707": [
+      "ICIT:707"
+    ],
+    "HYB:708": [
+      "ICIT:708"
+    ],
+    "HYB:709": [
+      "ICIT:709"
+    ],
+    "HYB:710": [
+      "ICIT:710"
+    ],
+    "HYB:711": [
+      "ICIT:711"
+    ],
+    "HYB:712": [
+      "ICIT:712"
+    ],
+    "HYB:713": [
+      "ICIT:713"
+    ],
+    "HYB:714": [
+      "ICIT:714"
+    ],
+    "HYB:715": [
+      "ICIT:715"
+    ],
+    "HYB:716": [
+      "ICIT:716"
+    ],
+    "HYB:717": [
+      "ICIT:717"
+    ],
+    "HYB:718": [
+      "ICIT:718"
+    ],
+    "HYB:719": [
+      "ICIT:719"
+    ],
+    "HYB:720": [
+      "ICIT:720"
+    ],
+    "HYB:721": [
+      "ICIT:721"
+    ],
+    "HYB:722": [
+      "ICIT:722"
+    ],
+    "HYB:723": [
+      "ICIT:723"
+    ],
+    "HYB:725": [
+      "ICIT:725"
+    ],
+    "HYB:727": [
+      "ICIT:727"
+    ],
+    "HYB:728": [
+      "ICIT:728"
+    ],
+    "HYB:729": [
+      "ICIT:729"
+    ],
+    "HYB:731": [
+      "ICIT:731"
+    ],
+    "HYB:732": [
+      "ICIT:732"
+    ],
+    "HYB:733": [
+      "ICIT:733"
+    ],
+    "HYB:734": [
+      "ICIT:734"
+    ],
+    "HYB:735": [
+      "ICIT:735"
+    ],
+    "HYB:736": [
+      "ICIT:736"
+    ],
+    "HYB:740": [
+      "ICIT:740"
+    ],
+    "HYB:741": [
+      "ICIT:741"
+    ],
+    "HYB:742": [
+      "ICIT:742"
+    ],
+    "HYB:743": [
+      "ICIT:743"
+    ],
+    "HYB:744": [
+      "ICIT:744"
+    ],
+    "HYB:745": [
+      "ICIT:745"
+    ],
+    "HYB:746": [
+      "ICIT:746"
+    ],
+    "HYB:747": [
+      "ICIT:747"
+    ],
+    "HYB:748": [
+      "ICIT:748"
+    ],
+    "HYB:749": [
+      "ICIT:749"
+    ],
+    "HYB:750": [
+      "ICIT:750"
+    ],
+    "HYB:751": [
+      "ICIT:751"
+    ],
+    "HYB:752": [
+      "ICIT:752"
+    ],
+    "HYB:753": [
+      "ICIT:753"
+    ],
+    "HYB:759": [
+      "ICIT:759"
+    ],
+    "HYB:760": [
+      "ICIT:760"
+    ],
+    "HYB:761": [
+      "ICIT:761"
+    ],
+    "HYB:762": [
+      "ICIT:762"
+    ],
+    "HYB:763": [
+      "ICIT:763"
+    ],
+    "HYB:764": [
+      "ICIT:764"
+    ],
+    "HYB:765": [
+      "ICIT:765"
+    ],
+    "HYB:766": [
+      "ICIT:766"
+    ],
+    "HYB:767": [
+      "ICIT:767"
+    ],
+    "HYB:768": [
+      "ICIT:768"
+    ],
+    "HYB:770": [
+      "ICIT:770"
+    ],
+    "HYB:772": [
+      "ICIT:772"
+    ],
+    "HYB:773": [
+      "ICIT:773"
+    ],
+    "HYB:775": [
+      "ICIT:775"
+    ],
+    "HYB:776": [
+      "ICIT:776"
+    ],
+    "HYB:777": [
+      "ICIT:777"
+    ],
+    "HYB:778": [
+      "ICIT:778"
+    ],
+    "HYB:780": [
+      "ICIT:780"
+    ],
+    "HYB:781": [
+      "ICIT:781"
+    ],
+    "HYB:782": [
+      "ICIT:782"
+    ],
+    "HYB:783": [
+      "ICIT:783"
+    ],
+    "HYB:784": [
+      "ICIT:784"
+    ],
+    "HYB:785": [
+      "ICIT:785"
+    ],
+    "HYB:786": [
+      "ICIT:786"
+    ],
+    "HYB:790": [
+      "ICIT:790"
+    ],
+    "HYB:791": [
+      "ICIT:791"
+    ],
+    "HYB:792": [
+      "ICIT:792"
+    ],
+    "HYB:793": [
+      "ICIT:793"
+    ],
+    "HYB:794": [
+      "ICIT:794"
+    ],
+    "HYB:795": [
+      "ICIT:795"
+    ],
+    "HYB:796": [
+      "ICIT:796"
+    ],
+    "HYB:797": [
+      "ICIT:797"
+    ],
+    "HYB:798": [
+      "ICIT:798"
+    ],
+    "HYB:799": [
+      "ICIT:799"
+    ],
+    "HYB:801": [
+      "ICIT:801"
+    ],
+    "HYB:803": [
+      "ICIT:803",
+      "ICIT:806"
+    ],
+    "HYB:804": [
+      "ICIT:804"
+    ],
+    "HYB:805": [
+      "ICIT:805"
+    ],
+    "HYB:807": [
+      "ICIT:807"
+    ],
+    "HYB:808": [
+      "ICIT:808"
+    ],
+    "HYB:809": [
+      "ICIT:809"
+    ],
+    "HYB:810": [
+      "ICIT:810"
+    ],
+    "HYB:811": [
+      "ICIT:811"
+    ],
+    "HYB:812": [
+      "ICIT:812"
+    ],
+    "HYB:813": [
+      "ICIT:813"
+    ],
+    "HYB:814": [
+      "ICIT:814"
+    ],
+    "HYB:815": [
+      "ICIT:815"
+    ],
+    "HYB:816": [
+      "ICIT:816"
+    ],
+    "HYB:817": [
+      "ICIT:817"
+    ],
+    "HYB:818": [
+      "ICIT:818"
+    ],
+    "HYB:820": [
+      "ICIT:820"
+    ],
+    "HYB:821": [
+      "ICIT:821"
+    ],
+    "HYB:822": [
+      "ICIT:822"
+    ],
+    "HYB:823": [
+      "ICIT:823"
+    ],
+    "HYB:824": [
+      "ICIT:824"
+    ],
+    "HYB:825": [
+      "ICIT:825"
+    ],
+    "HYB:826": [
+      "ICIT:826"
+    ],
+    "HYB:827": [
+      "ICIT:827"
+    ],
+    "HYB:828": [
+      "ICIT:828"
+    ],
+    "HYB:829": [
+      "ICIT:829"
+    ],
+    "HYB:830": [
+      "ICIT:830"
+    ],
+    "HYB:831": [
+      "ICIT:831"
+    ],
+    "HYB:832": [
+      "ICIT:832"
+    ],
+    "HYB:833": [
+      "ICIT:833"
+    ],
+    "HYB:834": [
+      "ICIT:834"
+    ],
+    "HYB:835": [
+      "ICIT:835"
+    ],
+    "HYB:836": [
+      "ICIT:836"
+    ],
+    "HYB:837": [
+      "ICIT:837"
+    ],
+    "HYB:838": [
+      "ICIT:838"
+    ],
+    "HYB:839": [
+      "ICIT:839"
+    ],
+    "HYB:840": [
+      "ICIT:840"
+    ],
+    "HYB:841": [
+      "ICIT:841"
+    ],
+    "HYB:842": [
+      "ICIT:842"
+    ],
+    "HYB:843": [
+      "ICIT:843"
+    ],
+    "HYB:844": [
+      "ICIT:844"
+    ],
+    "HYB:845": [
+      "ICIT:845"
+    ],
+    "HYB:849": [
+      "ICIT:849"
+    ],
+    "HYB:850": [
+      "ICIT:850"
+    ],
+    "HYB:851": [
+      "ICIT:851"
+    ],
+    "HYB:852": [
+      "ICIT:852"
+    ],
+    "HYB:853": [
+      "ICIT:853"
+    ],
+    "HYB:854": [
+      "ICIT:854"
+    ],
+    "HYB:855": [
+      "ICIT:855"
+    ],
+    "HYB:856": [
+      "ICIT:856"
+    ],
+    "HYB:857": [
+      "ICIT:857"
+    ],
+    "HYB:858": [
+      "ICIT:858"
+    ],
+    "HYB:859": [
+      "ICIT:859"
+    ],
+    "HYB:860": [
+      "ICIT:860"
+    ],
+    "HYB:861": [
+      "ICIT:861"
+    ],
+    "HYB:862": [
+      "ICIT:862"
+    ],
+    "HYB:863": [
+      "ICIT:863"
+    ],
+    "HYB:864": [
+      "ICIT:864"
+    ],
+    "HYB:865": [
+      "ICIT:865"
+    ],
+    "HYB:866": [
+      "ICIT:866"
+    ],
+    "HYB:868": [
+      "ICIT:868"
+    ],
+    "HYB:869": [
+      "ICIT:869"
+    ],
+    "HYB:870": [
+      "ICIT:870"
+    ],
+    "HYB:871": [
+      "ICIT:871"
+    ],
+    "HYB:872": [
+      "ICIT:872"
+    ],
+    "HYB:874": [
+      "ICIT:874"
+    ],
+    "HYB:875": [
+      "ICIT:875"
+    ],
+    "HYB:876": [
+      "ICIT:876"
+    ],
+    "HYB:877": [
+      "ICIT:877"
+    ],
+    "HYB:878": [
+      "ICIT:878"
+    ],
+    "HYB:879": [
+      "ICIT:879"
+    ],
+    "HYB:880": [
+      "ICIT:880"
+    ],
+    "HYB:890": [
+      "ICIT:890"
+    ],
+    "HYB:891": [
+      "ICIT:891"
+    ],
+    "HYB:892": [
+      "ICIT:892"
+    ],
+    "HYB:893": [
+      "ICIT:893"
+    ],
+    "HYB:894": [
+      "ICIT:894"
+    ],
+    "HYB:895": [
+      "ICIT:895"
+    ],
+    "HYB:896": [
+      "ICIT:896"
+    ],
+    "HYB:897": [
+      "ICIT:897"
+    ],
+    "HYB:898": [
+      "ICIT:898"
+    ],
+    "HYB:899": [
+      "ICIT:899"
+    ],
+    "HYB:900": [
+      "ICIT:900"
+    ],
+    "HYB:901": [
+      "ICIT:901"
+    ],
+    "HYB:902": [
+      "ICIT:902"
+    ],
+    "HYB:903": [
+      "ICIT:903"
+    ],
+    "HYB:904": [
+      "ICIT:904",
+      "ICIT:927"
+    ],
+    "HYB:905": [
+      "ICIT:905"
+    ],
+    "HYB:906": [
+      "ICIT:906"
+    ],
+    "HYB:907": [
+      "ICIT:907"
+    ],
+    "HYB:908": [
+      "ICIT:908"
+    ],
+    "HYB:909": [
+      "ICIT:909"
+    ],
+    "HYB:910": [
+      "ICIT:910"
+    ],
+    "HYB:911": [
+      "ICIT:911"
+    ],
+    "HYB:912": [
+      "ICIT:912"
+    ],
+    "HYB:913": [
+      "ICIT:913"
+    ],
+    "HYB:914": [
+      "ICIT:914"
+    ],
+    "HYB:918": [
+      "ICIT:918"
+    ],
+    "HYB:919": [
+      "ICIT:919"
+    ],
+    "HYB:920": [
+      "ICIT:920"
+    ],
+    "HYB:921": [
+      "ICIT:921"
+    ],
+    "HYB:922": [
+      "ICIT:922"
+    ],
+    "HYB:923": [
+      "ICIT:923"
+    ],
+    "HYB:924": [
+      "ICIT:924"
+    ],
+    "HYB:925": [
+      "ICIT:925"
+    ],
+    "HYB:926": [
+      "ICIT:926"
+    ],
+    "HYB:928": [
+      "ICIT:928"
+    ],
+    "HYB:930": [
+      "ICIT:930"
+    ],
+    "HYB:931": [
+      "ICIT:931"
+    ],
+    "HYB:932": [
+      "ICIT:932"
+    ],
+    "HYB:933": [
+      "ICIT:933"
+    ],
+    "HYB:940": [
+      "ICIT:940"
+    ],
+    "HYB:942": [
+      "ICIT:942"
+    ],
+    "HYB:943": [
+      "ICIT:943"
+    ],
+    "HYB:944": [
+      "ICIT:944"
+    ],
+    "HYB:945": [
+      "ICIT:945"
+    ],
+    "HYB:946": [
+      "ICIT:946"
+    ],
+    "HYB:947": [
+      "ICIT:947"
+    ],
+    "HYB:950": [
+      "ICIT:950"
+    ],
+    "HYB:951": [
+      "ICIT:951"
+    ],
+    "HYB:952": [
+      "ICIT:952"
+    ],
+    "HYB:953": [
+      "ICIT:953"
+    ],
+    "HYB:956": [
+      "ICIT:956"
+    ],
+    "HYB:957": [
+      "ICIT:957"
+    ],
+    "HYB:958": [
+      "ICIT:958"
+    ]
+  },
+  "parpola_to_m77": {
+    "Parpola:001": [
+      "M77:012"
+    ],
+    "Parpola:002": [
+      "M77:013"
+    ],
+    "Parpola:003": [
+      "M77:011",
+      "M77:014"
+    ],
+    "Parpola:004": [
+      "M77:015"
+    ],
+    "Parpola:005": [],
+    "Parpola:006": [
+      "M77:016"
+    ],
+    "Parpola:007": [
+      "M77:004"
+    ],
+    "Parpola:008": [
+      "M77:005"
+    ],
+    "Parpola:009": [
+      "M77:008"
+    ],
+    "Parpola:010": [
+      "M77:009"
+    ],
+    "Parpola:011": [
+      "M77:017"
+    ],
+    "Parpola:012": [
+      "M77:007"
+    ],
+    "Parpola:013": [
+      "M77:001"
+    ],
+    "Parpola:014": [
+      "M77:003"
+    ],
+    "Parpola:015": [
+      "M77:002"
+    ],
+    "Parpola:016": [
+      "M77:002"
+    ],
+    "Parpola:017": [
+      "M77:043"
+    ],
+    "Parpola:018": [],
+    "Parpola:019": [
+      "M77:040"
+    ],
+    "Parpola:020": [
+      "M77:041"
+    ],
+    "Parpola:021": [
+      "M77:042"
+    ],
+    "Parpola:022": [
+      "M77:038"
+    ],
+    "Parpola:023": [
+      "M77:018"
+    ],
+    "Parpola:024": [
+      "M77:037"
+    ],
+    "Parpola:025": [
+      "M77:021"
+    ],
+    "Parpola:026": [
+      "M77:019"
+    ],
+    "Parpola:027": [
+      "M77:020"
+    ],
+    "Parpola:028": [
+      "M77:023"
+    ],
+    "Parpola:029": [
+      "M77:024"
+    ],
+    "Parpola:030": [],
+    "Parpola:031": [
+      "M77:025"
+    ],
+    "Parpola:032": [
+      "M77:026"
+    ],
+    "Parpola:033": [],
+    "Parpola:034": [
+      "M77:027"
+    ],
+    "Parpola:035": [
+      "M77:028"
+    ],
+    "Parpola:036": [
+      "M77:029"
+    ],
+    "Parpola:037": [
+      "M77:036"
+    ],
+    "Parpola:038": [
+      "M77:030"
+    ],
+    "Parpola:039": [
+      "M77:031"
+    ],
+    "Parpola:040": [
+      "M77:032"
+    ],
+    "Parpola:041": [
+      "M77:034"
+    ],
+    "Parpola:042": [
+      "M77:035"
+    ],
+    "Parpola:043": [
+      "M77:050"
+    ],
+    "Parpola:044": [
+      "M77:050"
+    ],
+    "Parpola:045": [
+      "M77:084"
+    ],
+    "Parpola:046": [
+      "M77:085"
+    ],
+    "Parpola:047": [
+      "M77:398"
+    ],
+    "Parpola:048": [
+      "M77:075"
+    ],
+    "Parpola:049": [],
+    "Parpola:050": [
+      "M77:059"
+    ],
+    "Parpola:051": [
+      "M77:060"
+    ],
+    "Parpola:052": [
+      "M77:061"
+    ],
+    "Parpola:053": [
+      "M77:062"
+    ],
+    "Parpola:054": [
+      "M77:064"
+    ],
+    "Parpola:055": [
+      "M77:064"
+    ],
+    "Parpola:056": [
+      "M77:070"
+    ],
+    "Parpola:057": [
+      "M77:071"
+    ],
+    "Parpola:058": [
+      "M77:072"
+    ],
+    "Parpola:059": [
+      "M77:073"
+    ],
+    "Parpola:060": [
+      "M77:065"
+    ],
+    "Parpola:061": [
+      "M77:066"
+    ],
+    "Parpola:062": [
+      "M77:067"
+    ],
+    "Parpola:063": [
+      "M77:068"
+    ],
+    "Parpola:064": [
+      "M77:074"
+    ],
+    "Parpola:065": [
+      "M77:083"
+    ],
+    "Parpola:066": [
+      "M77:076",
+      "M77:077",
+      "M77:078"
+    ],
+    "Parpola:067": [
+      "M77:081"
+    ],
+    "Parpola:068": [
+      "M77:082"
+    ],
+    "Parpola:069": [
+      "M77:079"
+    ],
+    "Parpola:070": [
+      "M77:080"
+    ],
+    "Parpola:071": [
+      "M77:076"
+    ],
+    "Parpola:072": [],
+    "Parpola:073": [
+      "M77:051"
+    ],
+    "Parpola:074": [
+      "M77:052"
+    ],
+    "Parpola:075": [
+      "M77:053"
+    ],
+    "Parpola:076": [
+      "M77:054",
+      "M77:055"
+    ],
+    "Parpola:077": [
+      "M77:412"
+    ],
+    "Parpola:078": [
+      "M77:310"
+    ],
+    "Parpola:079": [
+      "M77:410"
+    ],
+    "Parpola:080": [
+      "M77:413"
+    ],
+    "Parpola:081": [],
+    "Parpola:082": [
+      "M77:057"
+    ],
+    "Parpola:083": [
+      "M77:056"
+    ],
+    "Parpola:084": [
+      "M77:395"
+    ],
+    "Parpola:085": [
+      "M77:161"
+    ],
+    "Parpola:086": [
+      "M77:161",
+      "M77:162",
+      "M77:167",
+      "M77:168",
+      "M77:169"
+    ],
+    "Parpola:087": [
+      "M77:164"
+    ],
+    "Parpola:088": [
+      "M77:165",
+      "M77:166"
+    ],
+    "Parpola:089": [
+      "M77:163"
+    ],
+    "Parpola:090": [],
+    "Parpola:091": [
+      "M77:174",
+      "M77:175"
+    ],
+    "Parpola:092": [
+      "M77:171"
+    ],
+    "Parpola:093": [
+      "M77:172"
+    ],
+    "Parpola:094": [],
+    "Parpola:095": [
+      "M77:173"
+    ],
+    "Parpola:096": [
+      "M77:348"
+    ],
+    "Parpola:097": [],
+    "Parpola:098": [
+      "M77:176"
+    ],
+    "Parpola:099": [
+      "M77:177"
+    ],
+    "Parpola:100": [
+      "M77:168"
+    ],
+    "Parpola:101": [
+      "M77:167"
+    ],
+    "Parpola:102": [],
+    "Parpola:103": [
+      "M77:400"
+    ],
+    "Parpola:104": [
+      "M77:401"
+    ],
+    "Parpola:105": [],
+    "Parpola:106": [
+      "M77:351"
+    ],
+    "Parpola:107": [
+      "M77:372"
+    ],
+    "Parpola:108": [
+      "M77:397"
+    ],
+    "Parpola:109": [
+      "M77:377"
+    ],
+    "Parpola:110": [
+      "M77:327"
+    ],
+    "Parpola:111": [
+      "M77:325"
+    ],
+    "Parpola:112": [
+      "M77:326"
+    ],
+    "Parpola:113": [],
+    "Parpola:114": [
+      "M77:155"
+    ],
+    "Parpola:115": [
+      "M77:156"
+    ],
+    "Parpola:116": [
+      "M77:157"
+    ],
+    "Parpola:117": [
+      "M77:367"
+    ],
+    "Parpola:118": [
+      "M77:362",
+      "M77:363",
+      "M77:364"
+    ],
+    "Parpola:119": [
+      "M77:099"
+    ],
+    "Parpola:120": [
+      "M77:123"
+    ],
+    "Parpola:121": [
+      "M77:097",
+      "M77:098"
+    ],
+    "Parpola:122": [
+      "M77:099",
+      "M77:100"
+    ],
+    "Parpola:123": [
+      "M77:102",
+      "M77:103"
+    ],
+    "Parpola:124": [
+      "M77:104",
+      "M77:105"
+    ],
+    "Parpola:125": [
+      "M77:106",
+      "M77:107"
+    ],
+    "Parpola:126": [
+      "M77:108",
+      "M77:109"
+    ],
+    "Parpola:127": [
+      "M77:110",
+      "M77:112"
+    ],
+    "Parpola:128": [
+      "M77:114"
+    ],
+    "Parpola:129": [
+      "M77:115",
+      "M77:116"
+    ],
+    "Parpola:130": [
+      "M77:118"
+    ],
+    "Parpola:131": [
+      "M77:312"
+    ],
+    "Parpola:132": [
+      "M77:313"
+    ],
+    "Parpola:133": [
+      "M77:314"
+    ],
+    "Parpola:134": [],
+    "Parpola:135": [],
+    "Parpola:136": [
+      "M77:111",
+      "M77:113"
+    ],
+    "Parpola:137": [
+      "M77:117"
+    ],
+    "Parpola:138": [
+      "M77:153"
+    ],
+    "Parpola:139": [
+      "M77:103"
+    ],
+    "Parpola:140": [
+      "M77:101"
+    ],
+    "Parpola:141": [
+      "M77:119",
+      "M77:120"
+    ],
+    "Parpola:142": [
+      "M77:121"
+    ],
+    "Parpola:143": [
+      "M77:122"
+    ],
+    "Parpola:144": [
+      "M77:086"
+    ],
+    "Parpola:145": [
+      "M77:087"
+    ],
+    "Parpola:146": [
+      "M77:088"
+    ],
+    "Parpola:147": [
+      "M77:089"
+    ],
+    "Parpola:148": [
+      "M77:090",
+      "M77:091"
+    ],
+    "Parpola:149": [
+      "M77:092"
+    ],
+    "Parpola:150": [
+      "M77:095"
+    ],
+    "Parpola:151": [
+      "M77:096"
+    ],
+    "Parpola:152": [
+      "M77:093",
+      "M77:094"
+    ],
+    "Parpola:153": [],
+    "Parpola:154": [
+      "M77:287"
+    ],
+    "Parpola:155": [
+      "M77:289"
+    ],
+    "Parpola:156": [
+      "M77:288"
+    ],
+    "Parpola:157": [],
+    "Parpola:158": [],
+    "Parpola:159": [],
+    "Parpola:160": [
+      "M77:293"
+    ],
+    "Parpola:161": [],
+    "Parpola:162": [
+      "M77:290"
+    ],
+    "Parpola:163": [
+      "M77:299"
+    ],
+    "Parpola:164": [
+      "M77:300"
+    ],
+    "Parpola:165": [
+      "M77:301"
+    ],
+    "Parpola:166": [],
+    "Parpola:167": [],
+    "Parpola:168": [],
+    "Parpola:169": [],
+    "Parpola:170": [],
+    "Parpola:171": [
+      "M77:292"
+    ],
+    "Parpola:172": [
+      "M77:294"
+    ],
+    "Parpola:173": [
+      "M77:295"
+    ],
+    "Parpola:174": [
+      "M77:303"
+    ],
+    "Parpola:175": [
+      "M77:296"
+    ],
+    "Parpola:176": [
+      "M77:297"
+    ],
+    "Parpola:177": [
+      "M77:298"
+    ],
+    "Parpola:178": [
+      "M77:304"
+    ],
+    "Parpola:179": [
+      "M77:305"
+    ],
+    "Parpola:180": [
+      "M77:306"
+    ],
+    "Parpola:181": [
+      "M77:311"
+    ],
+    "Parpola:182": [
+      "M77:307"
+    ],
+    "Parpola:183": [
+      "M77:308"
+    ],
+    "Parpola:184": [
+      "M77:134"
+    ],
+    "Parpola:185": [
+      "M77:129"
+    ],
+    "Parpola:186": [
+      "M77:178"
+    ],
+    "Parpola:187": [
+      "M77:179"
+    ],
+    "Parpola:188": [
+      "M77:130"
+    ],
+    "Parpola:189": [
+      "M77:131"
+    ],
+    "Parpola:190": [],
+    "Parpola:191": [
+      "M77:132"
+    ],
+    "Parpola:192": [
+      "M77:133"
+    ],
+    "Parpola:193": [
+      "M77:047"
+    ],
+    "Parpola:194": [
+      "M77:048"
+    ],
+    "Parpola:195": [
+      "M77:136"
+    ],
+    "Parpola:196": [
+      "M77:323"
+    ],
+    "Parpola:197": [
+      "M77:135"
+    ],
+    "Parpola:198": [
+      "M77:259"
+    ],
+    "Parpola:199": [],
+    "Parpola:200": [
+      "M77:258"
+    ],
+    "Parpola:201": [],
+    "Parpola:202": [
+      "M77:402"
+    ],
+    "Parpola:203": [
+      "M77:126"
+    ],
+    "Parpola:204": [
+      "M77:124",
+      "M77:125"
+    ],
+    "Parpola:205": [
+      "M77:180"
+    ],
+    "Parpola:206": [
+      "M77:181"
+    ],
+    "Parpola:207": [],
+    "Parpola:208": [
+      "M77:209"
+    ],
+    "Parpola:209": [
+      "M77:210"
+    ],
+    "Parpola:210": [
+      "M77:204"
+    ],
+    "Parpola:211": [
+      "M77:206"
+    ],
+    "Parpola:212": [
+      "M77:207"
+    ],
+    "Parpola:213": [
+      "M77:208"
+    ],
+    "Parpola:214": [],
+    "Parpola:215": [
+      "M77:230"
+    ],
+    "Parpola:216": [
+      "M77:231"
+    ],
+    "Parpola:217": [
+      "M77:211"
+    ],
+    "Parpola:218": [],
+    "Parpola:219": [],
+    "Parpola:221": [
+      "M77:233"
+    ],
+    "Parpola:222": [
+      "M77:234"
+    ],
+    "Parpola:223": [
+      "M77:235"
+    ],
+    "Parpola:224": [
+      "M77:214"
+    ],
+    "Parpola:225": [],
+    "Parpola:226": [
+      "M77:215"
+    ],
+    "Parpola:227": [
+      "M77:225"
+    ],
+    "Parpola:228": [
+      "M77:228",
+      "M77:309"
+    ],
+    "Parpola:229": [
+      "M77:226"
+    ],
+    "Parpola:230": [
+      "M77:216"
+    ],
+    "Parpola:231": [
+      "M77:221"
+    ],
+    "Parpola:232": [
+      "M77:219"
+    ],
+    "Parpola:233": [
+      "M77:220"
+    ],
+    "Parpola:234": [
+      "M77:216"
+    ],
+    "Parpola:235": [
+      "M77:227"
+    ],
+    "Parpola:236": [],
+    "Parpola:237": [
+      "M77:223"
+    ],
+    "Parpola:238": [
+      "M77:224"
+    ],
+    "Parpola:239": [],
+    "Parpola:240": [
+      "M77:137"
+    ],
+    "Parpola:241": [],
+    "Parpola:242": [
+      "M77:140"
+    ],
+    "Parpola:243": [
+      "M77:139"
+    ],
+    "Parpola:244": [
+      "M77:138"
+    ],
+    "Parpola:245": [
+      "M77:141"
+    ],
+    "Parpola:246": [
+      "M77:143"
+    ],
+    "Parpola:247": [
+      "M77:144"
+    ],
+    "Parpola:248": [
+      "M77:142"
+    ],
+    "Parpola:249": [
+      "M77:145"
+    ],
+    "Parpola:250": [
+      "M77:158"
+    ],
+    "Parpola:251": [
+      "M77:160"
+    ],
+    "Parpola:252": [],
+    "Parpola:253": [
+      "M77:159"
+    ],
+    "Parpola:254": [
+      "M77:146",
+      "M77:147"
+    ],
+    "Parpola:255": [
+      "M77:149"
+    ],
+    "Parpola:256": [
+      "M77:150"
+    ],
+    "Parpola:257": [
+      "M77:151"
+    ],
+    "Parpola:258": [
+      "M77:152"
+    ],
+    "Parpola:259": [],
+    "Parpola:260": [
+      "M77:264"
+    ],
+    "Parpola:261": [],
+    "Parpola:262": [
+      "M77:237"
+    ],
+    "Parpola:263": [],
+    "Parpola:264": [
+      "M77:238"
+    ],
+    "Parpola:265": [
+      "M77:242"
+    ],
+    "Parpola:266": [
+      "M77:243"
+    ],
+    "Parpola:267": [
+      "M77:239"
+    ],
+    "Parpola:268": [
+      "M77:241",
+      "M77:245"
+    ],
+    "Parpola:269": [
+      "M77:246"
+    ],
+    "Parpola:270": [
+      "M77:244"
+    ],
+    "Parpola:271": [],
+    "Parpola:272": [
+      "M77:201"
+    ],
+    "Parpola:273": [],
+    "Parpola:274": [
+      "M77:257"
+    ],
+    "Parpola:275": [
+      "M77:253"
+    ],
+    "Parpola:276": [
+      "M77:249"
+    ],
+    "Parpola:277": [
+      "M77:250"
+    ],
+    "Parpola:278": [
+      "M77:251"
+    ],
+    "Parpola:279": [],
+    "Parpola:280": [
+      "M77:252"
+    ],
+    "Parpola:281": [
+      "M77:256"
+    ],
+    "Parpola:282": [
+      "M77:170"
+    ],
+    "Parpola:283": [
+      "M77:127"
+    ],
+    "Parpola:284": [
+      "M77:128"
+    ],
+    "Parpola:285": [
+      "M77:195"
+    ],
+    "Parpola:286": [
+      "M77:196"
+    ],
+    "Parpola:287": [],
+    "Parpola:288": [
+      "M77:194"
+    ],
+    "Parpola:289": [
+      "M77:197"
+    ],
+    "Parpola:290": [
+      "M77:198"
+    ],
+    "Parpola:291": [],
+    "Parpola:292": [
+      "M77:199",
+      "M77:200"
+    ],
+    "Parpola:293": [
+      "M77:199"
+    ],
+    "Parpola:294": [
+      "M77:203"
+    ],
+    "Parpola:295": [
+      "M77:188"
+    ],
+    "Parpola:296": [
+      "M77:186"
+    ],
+    "Parpola:297": [],
+    "Parpola:298": [],
+    "Parpola:299": [
+      "M77:185"
+    ],
+    "Parpola:300": [
+      "M77:187"
+    ],
+    "Parpola:301": [
+      "M77:254"
+    ],
+    "Parpola:302": [
+      "M77:255"
+    ],
+    "Parpola:303": [
+      "M77:182"
+    ],
+    "Parpola:304": [
+      "M77:183"
+    ],
+    "Parpola:305": [
+      "M77:189"
+    ],
+    "Parpola:306": [
+      "M77:190"
+    ],
+    "Parpola:307": [
+      "M77:191"
+    ],
+    "Parpola:308": [
+      "M77:192"
+    ],
+    "Parpola:309": [
+      "M77:193"
+    ],
+    "Parpola:310": [
+      "M77:328"
+    ],
+    "Parpola:311": [
+      "M77:329"
+    ],
+    "Parpola:312": [
+      "M77:330"
+    ],
+    "Parpola:313": [
+      "M77:332"
+    ],
+    "Parpola:314": [
+      "M77:334"
+    ],
+    "Parpola:315": [
+      "M77:365"
+    ],
+    "Parpola:316": [
+      "M77:336"
+    ],
+    "Parpola:317": [
+      "M77:335"
+    ],
+    "Parpola:318": [],
+    "Parpola:319": [],
+    "Parpola:320": [
+      "M77:341"
+    ],
+    "Parpola:321": [
+      "M77:339"
+    ],
+    "Parpola:322": [
+      "M77:338"
+    ],
+    "Parpola:323": [],
+    "Parpola:324": [
+      "M77:342"
+    ],
+    "Parpola:325": [
+      "M77:343"
+    ],
+    "Parpola:326": [
+      "M77:344"
+    ],
+    "Parpola:327": [
+      "M77:345"
+    ],
+    "Parpola:328": [],
+    "Parpola:329": [
+      "M77:346"
+    ],
+    "Parpola:330": [],
+    "Parpola:331": [
+      "M77:352"
+    ],
+    "Parpola:332": [
+      "M77:347",
+      "M77:358"
+    ],
+    "Parpola:333": [
+      "M77:357"
+    ],
+    "Parpola:334": [
+      "M77:356"
+    ],
+    "Parpola:335": [
+      "M77:349"
+    ],
+    "Parpola:336": [
+      "M77:350"
+    ],
+    "Parpola:337": [
+      "M77:355"
+    ],
+    "Parpola:338": [
+      "M77:317"
+    ],
+    "Parpola:339": [
+      "M77:393"
+    ],
+    "Parpola:340": [
+      "M77:316"
+    ],
+    "Parpola:341": [
+      "M77:318"
+    ],
+    "Parpola:342": [
+      "M77:319"
+    ],
+    "Parpola:343": [
+      "M77:320"
+    ],
+    "Parpola:344": [
+      "M77:321"
+    ],
+    "Parpola:345": [
+      "M77:322"
+    ],
+    "Parpola:346": [
+      "M77:409"
+    ],
+    "Parpola:347": [
+      "M77:408"
+    ],
+    "Parpola:348": [
+      "M77:409"
+    ],
+    "Parpola:349": [
+      "M77:403"
+    ],
+    "Parpola:350": [
+      "M77:404"
+    ],
+    "Parpola:351": [
+      "M77:405"
+    ],
+    "Parpola:352": [
+      "M77:407"
+    ],
+    "Parpola:353": [
+      "M77:415",
+      "M77:417"
+    ],
+    "Parpola:354": [
+      "M77:416"
+    ],
+    "Parpola:355": [
+      "M77:261",
+      "M77:373",
+      "M77:374"
+    ],
+    "Parpola:356": [
+      "M77:262"
+    ],
+    "Parpola:357": [],
+    "Parpola:358": [],
+    "Parpola:359": [
+      "M77:264"
+    ],
+    "Parpola:360": [
+      "M77:399"
+    ],
+    "Parpola:361": [
+      "M77:263"
+    ],
+    "Parpola:362": [],
+    "Parpola:363": [
+      "M77:266"
+    ],
+    "Parpola:364": [
+      "M77:387"
+    ],
+    "Parpola:365": [
+      "M77:388",
+      "M77:390"
+    ],
+    "Parpola:366": [
+      "M77:375"
+    ],
+    "Parpola:367": [
+      "M77:376"
+    ],
+    "Parpola:368": [],
+    "Parpola:369": [
+      "M77:381"
+    ],
+    "Parpola:370": [],
+    "Parpola:371": [
+      "M77:383"
+    ],
+    "Parpola:372": [
+      "M77:379"
+    ],
+    "Parpola:373": [],
+    "Parpola:374": [],
+    "Parpola:375": [
+      "M77:384"
+    ],
+    "Parpola:376": [
+      "M77:380"
+    ],
+    "Parpola:377": [],
+    "Parpola:378": [
+      "M77:391"
+    ],
+    "Parpola:379": [
+      "M77:392"
+    ],
+    "Parpola:380": [
+      "M77:247"
+    ],
+    "Parpola:381": [],
+    "Parpola:382": [
+      "M77:284"
+    ],
+    "Parpola:383": [
+      "M77:285"
+    ],
+    "Parpola:384": [
+      "M77:286"
+    ],
+    "Parpola:385": [
+      "M77:267"
+    ],
+    "Parpola:386": [
+      "M77:268"
+    ],
+    "Parpola:387": [
+      "M77:276"
+    ],
+    "Parpola:388": [
+      "M77:275"
+    ],
+    "Parpola:389": [
+      "M77:272"
+    ],
+    "Parpola:390": [
+      "M77:277",
+      "M77:279",
+      "M77:280",
+      "M77:282",
+      "M77:283"
+    ],
+    "Parpola:391": [
+      "M77:278"
+    ],
+    "Parpola:392": [
+      "M77:270"
+    ],
+    "Parpola:393": [
+      "M77:271"
+    ],
+    "Parpola:394": [
+      "M77:274"
+    ],
+    "Parpola:395": [
+      "M77:273"
+    ],
+    "Parpola:396": [
+      "M77:236"
+    ]
+  },
+  "parpola_to_icit": {
+    "Parpola:001": [
+      "ICIT:151"
+    ],
+    "Parpola:002": [],
+    "Parpola:003": [
+      "ICIT:159",
+      "ICIT:160",
+      "ICIT:161"
+    ],
+    "Parpola:004": [
+      "ICIT:153",
+      "ICIT:154",
+      "ICIT:155",
+      "ICIT:156",
+      "ICIT:158"
+    ],
+    "Parpola:005": [],
+    "Parpola:006": [
+      "ICIT:123"
+    ],
+    "Parpola:007": [
+      "ICIT:105",
+      "ICIT:107"
+    ],
+    "Parpola:008": [
+      "ICIT:106"
+    ],
+    "Parpola:009": [
+      "ICIT:100"
+    ],
+    "Parpola:010": [
+      "ICIT:101",
+      "ICIT:103"
+    ],
+    "Parpola:011": [
+      "ICIT:140"
+    ],
+    "Parpola:012": [
+      "ICIT:098"
+    ],
+    "Parpola:013": [
+      "ICIT:090"
+    ],
+    "Parpola:014": [
+      "ICIT:093"
+    ],
+    "Parpola:015": [
+      "ICIT:097"
+    ],
+    "Parpola:016": [
+      "ICIT:091"
+    ],
+    "Parpola:017": [],
+    "Parpola:018": [],
+    "Parpola:019": [
+      "ICIT:137"
+    ],
+    "Parpola:020": [
+      "ICIT:104"
+    ],
+    "Parpola:021": [
+      "ICIT:118"
+    ],
+    "Parpola:022": [
+      "ICIT:094"
+    ],
+    "Parpola:023": [
+      "ICIT:095"
+    ],
+    "Parpola:024": [
+      "ICIT:121"
+    ],
+    "Parpola:025": [],
+    "Parpola:026": [
+      "ICIT:130"
+    ],
+    "Parpola:027": [
+      "ICIT:131"
+    ],
+    "Parpola:028": [
+      "ICIT:133"
+    ],
+    "Parpola:029": [
+      "ICIT:134"
+    ],
+    "Parpola:030": [
+      "ICIT:145"
+    ],
+    "Parpola:031": [
+      "ICIT:142"
+    ],
+    "Parpola:032": [
+      "ICIT:144"
+    ],
+    "Parpola:033": [
+      "ICIT:143"
+    ],
+    "Parpola:034": [
+      "ICIT:146"
+    ],
+    "Parpola:035": [
+      "ICIT:125",
+      "ICIT:126"
+    ],
+    "Parpola:036": [
+      "ICIT:127"
+    ],
+    "Parpola:037": [
+      "ICIT:122"
+    ],
+    "Parpola:038": [
+      "ICIT:119"
+    ],
+    "Parpola:039": [
+      "ICIT:117"
+    ],
+    "Parpola:040": [
+      "ICIT:110",
+      "ICIT:111"
+    ],
+    "Parpola:041": [
+      "ICIT:112"
+    ],
+    "Parpola:042": [
+      "ICIT:113"
+    ],
+    "Parpola:043": [
+      "ICIT:340",
+      "ICIT:341",
+      "ICIT:342",
+      "ICIT:343",
+      "ICIT:344",
+      "ICIT:345",
+      "ICIT:347",
+      "ICIT:348"
+    ],
+    "Parpola:044": [
+      "ICIT:346"
+    ],
+    "Parpola:045": [
+      "ICIT:280"
+    ],
+    "Parpola:046": [
+      "ICIT:281"
+    ],
+    "Parpola:047": [
+      "ICIT:517",
+      "ICIT:518"
+    ],
+    "Parpola:048": [
+      "ICIT:243"
+    ],
+    "Parpola:049": [],
+    "Parpola:050": [
+      "ICIT:220"
+    ],
+    "Parpola:051": [
+      "ICIT:226"
+    ],
+    "Parpola:052": [
+      "ICIT:944"
+    ],
+    "Parpola:053": [
+      "ICIT:222"
+    ],
+    "Parpola:054": [
+      "ICIT:940"
+    ],
+    "Parpola:055": [
+      "ICIT:942",
+      "ICIT:943"
+    ],
+    "Parpola:056": [
+      "ICIT:231"
+    ],
+    "Parpola:057": [
+      "ICIT:232"
+    ],
+    "Parpola:058": [
+      "ICIT:233"
+    ],
+    "Parpola:059": [
+      "ICIT:234"
+    ],
+    "Parpola:060": [
+      "ICIT:235"
+    ],
+    "Parpola:061": [
+      "ICIT:236"
+    ],
+    "Parpola:062": [
+      "ICIT:240",
+      "ICIT:242"
+    ],
+    "Parpola:063": [
+      "ICIT:241"
+    ],
+    "Parpola:064": [
+      "ICIT:227",
+      "ICIT:228"
+    ],
+    "Parpola:065": [
+      "ICIT:244"
+    ],
+    "Parpola:066": [
+      "ICIT:264",
+      "ICIT:266",
+      "ICIT:268"
+    ],
+    "Parpola:067": [
+      "ICIT:265",
+      "ICIT:267",
+      "ICIT:269",
+      "ICIT:270",
+      "ICIT:271"
+    ],
+    "Parpola:068": [
+      "ICIT:952"
+    ],
+    "Parpola:069": [
+      "ICIT:262"
+    ],
+    "Parpola:070": [
+      "ICIT:272"
+    ],
+    "Parpola:071": [
+      "ICIT:260"
+    ],
+    "Parpola:072": [],
+    "Parpola:073": [
+      "ICIT:255"
+    ],
+    "Parpola:074": [
+      "ICIT:256"
+    ],
+    "Parpola:075": [
+      "ICIT:193",
+      "ICIT:797",
+      "ICIT:798"
+    ],
+    "Parpola:076": [
+      "ICIT:190",
+      "ICIT:192",
+      "ICIT:194"
+    ],
+    "Parpola:077": [
+      "ICIT:201"
+    ],
+    "Parpola:078": [
+      "ICIT:894"
+    ],
+    "Parpola:079": [
+      "ICIT:200"
+    ],
+    "Parpola:080": [
+      "ICIT:203"
+    ],
+    "Parpola:081": [],
+    "Parpola:082": [
+      "ICIT:205",
+      "ICIT:206",
+      "ICIT:207",
+      "ICIT:208",
+      "ICIT:209"
+    ],
+    "Parpola:083": [
+      "ICIT:204"
+    ],
+    "Parpola:084": [
+      "ICIT:285",
+      "ICIT:286",
+      "ICIT:287"
+    ],
+    "Parpola:085": [
+      "ICIT:064"
+    ],
+    "Parpola:086": [
+      "ICIT:390",
+      "ICIT:392",
+      "ICIT:405",
+      "ICIT:406",
+      "ICIT:407",
+      "ICIT:408"
+    ],
+    "Parpola:087": [
+      "ICIT:393"
+    ],
+    "Parpola:088": [
+      "ICIT:394"
+    ],
+    "Parpola:089": [
+      "ICIT:391"
+    ],
+    "Parpola:090": [
+      "ICIT:956"
+    ],
+    "Parpola:091": [
+      "ICIT:350",
+      "ICIT:352",
+      "ICIT:353",
+      "ICIT:354"
+    ],
+    "Parpola:092": [
+      "ICIT:415"
+    ],
+    "Parpola:093": [
+      "ICIT:417"
+    ],
+    "Parpola:094": [
+      "ICIT:521"
+    ],
+    "Parpola:095": [
+      "ICIT:416"
+    ],
+    "Parpola:096": [
+      "ICIT:770",
+      "ICIT:772",
+      "ICIT:773"
+    ],
+    "Parpola:097": [
+      "ICIT:642"
+    ],
+    "Parpola:098": [
+      "ICIT:400",
+      "ICIT:402"
+    ],
+    "Parpola:099": [
+      "ICIT:413"
+    ],
+    "Parpola:100": [
+      "ICIT:411"
+    ],
+    "Parpola:101": [],
+    "Parpola:102": [
+      "ICIT:412"
+    ],
+    "Parpola:103": [
+      "ICIT:374"
+    ],
+    "Parpola:104": [
+      "ICIT:375"
+    ],
+    "Parpola:105": [],
+    "Parpola:106": [
+      "ICIT:767"
+    ],
+    "Parpola:107": [
+      "ICIT:768"
+    ],
+    "Parpola:108": [
+      "ICIT:370",
+      "ICIT:371",
+      "ICIT:372"
+    ],
+    "Parpola:109": [
+      "ICIT:946"
+    ],
+    "Parpola:110": [
+      "ICIT:388"
+    ],
+    "Parpola:111": [
+      "ICIT:382"
+    ],
+    "Parpola:112": [
+      "ICIT:384",
+      "ICIT:385"
+    ],
+    "Parpola:113": [],
+    "Parpola:114": [
+      "ICIT:070",
+      "ICIT:072"
+    ],
+    "Parpola:115": [
+      "ICIT:073"
+    ],
+    "Parpola:116": [
+      "ICIT:071"
+    ],
+    "Parpola:117": [
+      "ICIT:776",
+      "ICIT:783",
+      "ICIT:784",
+      "ICIT:785",
+      "ICIT:786"
+    ],
+    "Parpola:118": [
+      "ICIT:777",
+      "ICIT:778",
+      "ICIT:782"
+    ],
+    "Parpola:119": [],
+    "Parpola:120": [
+      "ICIT:060"
+    ],
+    "Parpola:121": [
+      "ICIT:001"
+    ],
+    "Parpola:122": [
+      "ICIT:002"
+    ],
+    "Parpola:123": [
+      "ICIT:003"
+    ],
+    "Parpola:124": [
+      "ICIT:004",
+      "ICIT:014"
+    ],
+    "Parpola:125": [
+      "ICIT:005",
+      "ICIT:015"
+    ],
+    "Parpola:126": [
+      "ICIT:006",
+      "ICIT:016"
+    ],
+    "Parpola:127": [
+      "ICIT:007",
+      "ICIT:017"
+    ],
+    "Parpola:128": [
+      "ICIT:018"
+    ],
+    "Parpola:129": [
+      "ICIT:019"
+    ],
+    "Parpola:130": [
+      "ICIT:020"
+    ],
+    "Parpola:131": [],
+    "Parpola:132": [],
+    "Parpola:133": [],
+    "Parpola:134": [],
+    "Parpola:135": [],
+    "Parpola:136": [
+      "ICIT:048",
+      "ICIT:049"
+    ],
+    "Parpola:137": [
+      "ICIT:051"
+    ],
+    "Parpola:138": [],
+    "Parpola:139": [
+      "ICIT:013"
+    ],
+    "Parpola:140": [
+      "ICIT:012"
+    ],
+    "Parpola:141": [
+      "ICIT:025",
+      "ICIT:026",
+      "ICIT:027",
+      "ICIT:028",
+      "ICIT:029"
+    ],
+    "Parpola:142": [
+      "ICIT:055"
+    ],
+    "Parpola:143": [
+      "ICIT:057"
+    ],
+    "Parpola:144": [
+      "ICIT:031"
+    ],
+    "Parpola:145": [
+      "ICIT:032"
+    ],
+    "Parpola:146": [],
+    "Parpola:147": [
+      "ICIT:033"
+    ],
+    "Parpola:148": [
+      "ICIT:045",
+      "ICIT:046"
+    ],
+    "Parpola:149": [
+      "ICIT:044"
+    ],
+    "Parpola:150": [
+      "ICIT:034"
+    ],
+    "Parpola:151": [
+      "ICIT:035"
+    ],
+    "Parpola:152": [],
+    "Parpola:153": [],
+    "Parpola:154": [
+      "ICIT:900"
+    ],
+    "Parpola:155": [
+      "ICIT:926"
+    ],
+    "Parpola:156": [
+      "ICIT:901"
+    ],
+    "Parpola:157": [],
+    "Parpola:158": [],
+    "Parpola:159": [],
+    "Parpola:160": [
+      "ICIT:920"
+    ],
+    "Parpola:161": [
+      "ICIT:922"
+    ],
+    "Parpola:162": [
+      "ICIT:903"
+    ],
+    "Parpola:163": [
+      "ICIT:909"
+    ],
+    "Parpola:164": [
+      "ICIT:902"
+    ],
+    "Parpola:165": [
+      "ICIT:921"
+    ],
+    "Parpola:166": [],
+    "Parpola:167": [],
+    "Parpola:168": [],
+    "Parpola:169": [],
+    "Parpola:170": [],
+    "Parpola:171": [],
+    "Parpola:172": [
+      "ICIT:904",
+      "ICIT:927"
+    ],
+    "Parpola:173": [
+      "ICIT:905",
+      "ICIT:928"
+    ],
+    "Parpola:174": [
+      "ICIT:906"
+    ],
+    "Parpola:175": [
+      "ICIT:923"
+    ],
+    "Parpola:176": [
+      "ICIT:924"
+    ],
+    "Parpola:177": [
+      "ICIT:908"
+    ],
+    "Parpola:178": [
+      "ICIT:890"
+    ],
+    "Parpola:179": [
+      "ICIT:891"
+    ],
+    "Parpola:180": [
+      "ICIT:796"
+    ],
+    "Parpola:181": [
+      "ICIT:896"
+    ],
+    "Parpola:182": [
+      "ICIT:892"
+    ],
+    "Parpola:183": [
+      "ICIT:895"
+    ],
+    "Parpola:184": [
+      "ICIT:480"
+    ],
+    "Parpola:185": [
+      "ICIT:066"
+    ],
+    "Parpola:186": [
+      "ICIT:465",
+      "ICIT:467",
+      "ICIT:468",
+      "ICIT:469",
+      "ICIT:470",
+      "ICIT:471",
+      "ICIT:472",
+      "ICIT:473",
+      "ICIT:474",
+      "ICIT:475"
+    ],
+    "Parpola:187": [
+      "ICIT:466"
+    ],
+    "Parpola:188": [
+      "ICIT:435",
+      "ICIT:436"
+    ],
+    "Parpola:189": [
+      "ICIT:454"
+    ],
+    "Parpola:190": [
+      "ICIT:452"
+    ],
+    "Parpola:191": [
+      "ICIT:450"
+    ],
+    "Parpola:192": [
+      "ICIT:451"
+    ],
+    "Parpola:193": [
+      "ICIT:175"
+    ],
+    "Parpola:194": [
+      "ICIT:176",
+      "ICIT:177",
+      "ICIT:178",
+      "ICIT:179"
+    ],
+    "Parpola:195": [
+      "ICIT:484"
+    ],
+    "Parpola:196": [
+      "ICIT:380"
+    ],
+    "Parpola:197": [
+      "ICIT:482"
+    ],
+    "Parpola:198": [
+      "ICIT:483"
+    ],
+    "Parpola:199": [
+      "ICIT:058"
+    ],
+    "Parpola:200": [
+      "ICIT:604",
+      "ICIT:605"
+    ],
+    "Parpola:201": [
+      "ICIT:065"
+    ],
+    "Parpola:202": [
+      "ICIT:365",
+      "ICIT:367",
+      "ICIT:368"
+    ],
+    "Parpola:203": [],
+    "Parpola:204": [
+      "ICIT:061",
+      "ICIT:062",
+      "ICIT:063"
+    ],
+    "Parpola:205": [
+      "ICIT:289",
+      "ICIT:290",
+      "ICIT:291",
+      "ICIT:292",
+      "ICIT:293",
+      "ICIT:294",
+      "ICIT:295",
+      "ICIT:296",
+      "ICIT:297",
+      "ICIT:299",
+      "ICIT:300",
+      "ICIT:301",
+      "ICIT:302",
+      "ICIT:303",
+      "ICIT:304",
+      "ICIT:305",
+      "ICIT:306"
+    ],
+    "Parpola:206": [
+      "ICIT:307",
+      "ICIT:308",
+      "ICIT:309"
+    ],
+    "Parpola:207": [
+      "ICIT:490"
+    ],
+    "Parpola:208": [
+      "ICIT:500"
+    ],
+    "Parpola:209": [
+      "ICIT:502"
+    ],
+    "Parpola:210": [
+      "ICIT:503"
+    ],
+    "Parpola:211": [
+      "ICIT:504"
+    ],
+    "Parpola:212": [],
+    "Parpola:213": [
+      "ICIT:505"
+    ],
+    "Parpola:214": [],
+    "Parpola:215": [
+      "ICIT:460"
+    ],
+    "Parpola:216": [
+      "ICIT:461"
+    ],
+    "Parpola:217": [
+      "ICIT:520"
+    ],
+    "Parpola:218": [],
+    "Parpola:219": [],
+    "Parpola:221": [
+      "ICIT:455"
+    ],
+    "Parpola:222": [
+      "ICIT:456"
+    ],
+    "Parpola:223": [
+      "ICIT:457"
+    ],
+    "Parpola:224": [
+      "ICIT:540"
+    ],
+    "Parpola:225": [
+      "ICIT:542"
+    ],
+    "Parpola:226": [
+      "ICIT:545"
+    ],
+    "Parpola:227": [
+      "ICIT:530"
+    ],
+    "Parpola:228": [
+      "ICIT:531",
+      "ICIT:533"
+    ],
+    "Parpola:229": [
+      "ICIT:554"
+    ],
+    "Parpola:230": [
+      "ICIT:550",
+      "ICIT:555"
+    ],
+    "Parpola:231": [
+      "ICIT:556"
+    ],
+    "Parpola:232": [
+      "ICIT:560",
+      "ICIT:561"
+    ],
+    "Parpola:233": [
+      "ICIT:562"
+    ],
+    "Parpola:234": [
+      "ICIT:551"
+    ],
+    "Parpola:235": [
+      "ICIT:532"
+    ],
+    "Parpola:236": [],
+    "Parpola:237": [
+      "ICIT:564"
+    ],
+    "Parpola:238": [
+      "ICIT:565"
+    ],
+    "Parpola:239": [],
+    "Parpola:240": [
+      "ICIT:645"
+    ],
+    "Parpola:241": [],
+    "Parpola:242": [
+      "ICIT:680"
+    ],
+    "Parpola:243": [
+      "ICIT:679"
+    ],
+    "Parpola:244": [
+      "ICIT:678"
+    ],
+    "Parpola:245": [
+      "ICIT:685"
+    ],
+    "Parpola:246": [
+      "ICIT:689"
+    ],
+    "Parpola:247": [
+      "ICIT:688"
+    ],
+    "Parpola:248": [],
+    "Parpola:249": [
+      "ICIT:686"
+    ],
+    "Parpola:250": [
+      "ICIT:080"
+    ],
+    "Parpola:251": [
+      "ICIT:081"
+    ],
+    "Parpola:252": [],
+    "Parpola:253": [
+      "ICIT:083"
+    ],
+    "Parpola:254": [
+      "ICIT:683",
+      "ICIT:684"
+    ],
+    "Parpola:255": [
+      "ICIT:690"
+    ],
+    "Parpola:256": [
+      "ICIT:692"
+    ],
+    "Parpola:257": [
+      "ICIT:694"
+    ],
+    "Parpola:258": [
+      "ICIT:693"
+    ],
+    "Parpola:259": [
+      "ICIT:528"
+    ],
+    "Parpola:260": [],
+    "Parpola:261": [],
+    "Parpola:262": [
+      "ICIT:600",
+      "ICIT:625"
+    ],
+    "Parpola:263": [],
+    "Parpola:264": [
+      "ICIT:603"
+    ],
+    "Parpola:265": [
+      "ICIT:621",
+      "ICIT:622"
+    ],
+    "Parpola:266": [
+      "ICIT:623"
+    ],
+    "Parpola:267": [
+      "ICIT:602"
+    ],
+    "Parpola:268": [
+      "ICIT:615"
+    ],
+    "Parpola:269": [
+      "ICIT:616"
+    ],
+    "Parpola:270": [
+      "ICIT:630",
+      "ICIT:631",
+      "ICIT:632",
+      "ICIT:633",
+      "ICIT:634",
+      "ICIT:635",
+      "ICIT:636",
+      "ICIT:637",
+      "ICIT:638",
+      "ICIT:639"
+    ],
+    "Parpola:271": [
+      "ICIT:640"
+    ],
+    "Parpola:272": [
+      "ICIT:362"
+    ],
+    "Parpola:273": [],
+    "Parpola:274": [
+      "ICIT:610"
+    ],
+    "Parpola:275": [
+      "ICIT:510",
+      "ICIT:511",
+      "ICIT:512",
+      "ICIT:513"
+    ],
+    "Parpola:276": [
+      "ICIT:590"
+    ],
+    "Parpola:277": [
+      "ICIT:592"
+    ],
+    "Parpola:278": [
+      "ICIT:593"
+    ],
+    "Parpola:279": [],
+    "Parpola:280": [
+      "ICIT:595"
+    ],
+    "Parpola:281": [
+      "ICIT:611"
+    ],
+    "Parpola:282": [
+      "ICIT:950"
+    ],
+    "Parpola:283": [
+      "ICIT:440"
+    ],
+    "Parpola:284": [
+      "ICIT:443"
+    ],
+    "Parpola:285": [
+      "ICIT:572"
+    ],
+    "Parpola:286": [
+      "ICIT:573"
+    ],
+    "Parpola:287": [],
+    "Parpola:288": [],
+    "Parpola:289": [
+      "ICIT:575"
+    ],
+    "Parpola:290": [
+      "ICIT:578",
+      "ICIT:579"
+    ],
+    "Parpola:291": [],
+    "Parpola:292": [
+      "ICIT:570",
+      "ICIT:571"
+    ],
+    "Parpola:293": [
+      "ICIT:315",
+      "ICIT:360"
+    ],
+    "Parpola:294": [
+      "ICIT:361"
+    ],
+    "Parpola:295": [
+      "ICIT:318"
+    ],
+    "Parpola:296": [
+      "ICIT:317"
+    ],
+    "Parpola:297": [],
+    "Parpola:298": [
+      "ICIT:319"
+    ],
+    "Parpola:299": [],
+    "Parpola:300": [],
+    "Parpola:301": [
+      "ICIT:526",
+      "ICIT:527"
+    ],
+    "Parpola:302": [
+      "ICIT:363"
+    ],
+    "Parpola:303": [
+      "ICIT:322",
+      "ICIT:323",
+      "ICIT:324",
+      "ICIT:325"
+    ],
+    "Parpola:304": [
+      "ICIT:321"
+    ],
+    "Parpola:305": [
+      "ICIT:420"
+    ],
+    "Parpola:306": [
+      "ICIT:421",
+      "ICIT:422",
+      "ICIT:423",
+      "ICIT:425",
+      "ICIT:426",
+      "ICIT:427",
+      "ICIT:428",
+      "ICIT:429",
+      "ICIT:430"
+    ],
+    "Parpola:307": [
+      "ICIT:329"
+    ],
+    "Parpola:308": [
+      "ICIT:335"
+    ],
+    "Parpola:309": [
+      "ICIT:336",
+      "ICIT:337",
+      "ICIT:338"
+    ],
+    "Parpola:310": [
+      "ICIT:700"
+    ],
+    "Parpola:311": [
+      "ICIT:701"
+    ],
+    "Parpola:312": [
+      "ICIT:703"
+    ],
+    "Parpola:313": [
+      "ICIT:732",
+      "ICIT:734"
+    ],
+    "Parpola:314": [
+      "ICIT:731"
+    ],
+    "Parpola:315": [],
+    "Parpola:316": [
+      "ICIT:704",
+      "ICIT:705",
+      "ICIT:706",
+      "ICIT:707"
+    ],
+    "Parpola:317": [
+      "ICIT:735",
+      "ICIT:736"
+    ],
+    "Parpola:318": [
+      "ICIT:712"
+    ],
+    "Parpola:319": [
+      "ICIT:711"
+    ],
+    "Parpola:320": [
+      "ICIT:716",
+      "ICIT:717"
+    ],
+    "Parpola:321": [
+      "ICIT:719"
+    ],
+    "Parpola:322": [
+      "ICIT:721"
+    ],
+    "Parpola:323": [
+      "ICIT:708",
+      "ICIT:709",
+      "ICIT:710"
+    ],
+    "Parpola:324": [
+      "ICIT:740"
+    ],
+    "Parpola:325": [
+      "ICIT:741"
+    ],
+    "Parpola:326": [
+      "ICIT:742",
+      "ICIT:743",
+      "ICIT:744"
+    ],
+    "Parpola:327": [
+      "ICIT:745",
+      "ICIT:746",
+      "ICIT:747"
+    ],
+    "Parpola:328": [
+      "ICIT:748"
+    ],
+    "Parpola:329": [
+      "ICIT:749"
+    ],
+    "Parpola:330": [
+      "ICIT:751"
+    ],
+    "Parpola:331": [
+      "ICIT:750"
+    ],
+    "Parpola:332": [
+      "ICIT:752",
+      "ICIT:760"
+    ],
+    "Parpola:333": [
+      "ICIT:761"
+    ],
+    "Parpola:334": [],
+    "Parpola:335": [
+      "ICIT:765"
+    ],
+    "Parpola:336": [
+      "ICIT:764"
+    ],
+    "Parpola:337": [
+      "ICIT:753"
+    ],
+    "Parpola:338": [
+      "ICIT:931"
+    ],
+    "Parpola:339": [
+      "ICIT:930"
+    ],
+    "Parpola:340": [],
+    "Parpola:341": [
+      "ICIT:932"
+    ],
+    "Parpola:342": [
+      "ICIT:165"
+    ],
+    "Parpola:343": [
+      "ICIT:166"
+    ],
+    "Parpola:344": [
+      "ICIT:167"
+    ],
+    "Parpola:345": [
+      "ICIT:168"
+    ],
+    "Parpola:346": [
+      "ICIT:171"
+    ],
+    "Parpola:347": [
+      "ICIT:169"
+    ],
+    "Parpola:348": [
+      "ICIT:170"
+    ],
+    "Parpola:349": [
+      "ICIT:840"
+    ],
+    "Parpola:350": [],
+    "Parpola:351": [
+      "ICIT:841"
+    ],
+    "Parpola:352": [
+      "ICIT:845"
+    ],
+    "Parpola:353": [
+      "ICIT:215",
+      "ICIT:216"
+    ],
+    "Parpola:354": [
+      "ICIT:217"
+    ],
+    "Parpola:355": [
+      "ICIT:790",
+      "ICIT:850"
+    ],
+    "Parpola:356": [
+      "ICIT:860"
+    ],
+    "Parpola:357": [],
+    "Parpola:358": [],
+    "Parpola:359": [
+      "ICIT:853"
+    ],
+    "Parpola:360": [
+      "ICIT:373"
+    ],
+    "Parpola:361": [
+      "ICIT:851"
+    ],
+    "Parpola:362": [
+      "ICIT:859"
+    ],
+    "Parpola:363": [
+      "ICIT:858"
+    ],
+    "Parpola:364": [
+      "ICIT:803",
+      "ICIT:805",
+      "ICIT:806"
+    ],
+    "Parpola:365": [
+      "ICIT:804",
+      "ICIT:807"
+    ],
+    "Parpola:366": [
+      "ICIT:832"
+    ],
+    "Parpola:367": [
+      "ICIT:834"
+    ],
+    "Parpola:368": [
+      "ICIT:808",
+      "ICIT:809",
+      "ICIT:810"
+    ],
+    "Parpola:369": [
+      "ICIT:812",
+      "ICIT:813",
+      "ICIT:814"
+    ],
+    "Parpola:370": [],
+    "Parpola:371": [
+      "ICIT:815",
+      "ICIT:816"
+    ],
+    "Parpola:372": [
+      "ICIT:831",
+      "ICIT:833"
+    ],
+    "Parpola:373": [],
+    "Parpola:374": [],
+    "Parpola:375": [
+      "ICIT:823"
+    ],
+    "Parpola:376": [
+      "ICIT:825"
+    ],
+    "Parpola:377": [
+      "ICIT:818"
+    ],
+    "Parpola:378": [
+      "ICIT:820"
+    ],
+    "Parpola:379": [],
+    "Parpola:380": [
+      "ICIT:626"
+    ],
+    "Parpola:381": [
+      "ICIT:879"
+    ],
+    "Parpola:382": [
+      "ICIT:877"
+    ],
+    "Parpola:383": [
+      "ICIT:878"
+    ],
+    "Parpola:384": [
+      "ICIT:880"
+    ],
+    "Parpola:385": [
+      "ICIT:817",
+      "ICIT:861"
+    ],
+    "Parpola:386": [
+      "ICIT:202"
+    ],
+    "Parpola:387": [],
+    "Parpola:388": [
+      "ICIT:868"
+    ],
+    "Parpola:389": [
+      "ICIT:865"
+    ],
+    "Parpola:390": [
+      "ICIT:869",
+      "ICIT:871"
+    ],
+    "Parpola:391": [
+      "ICIT:870"
+    ],
+    "Parpola:392": [
+      "ICIT:863"
+    ],
+    "Parpola:393": [
+      "ICIT:864"
+    ],
+    "Parpola:394": [],
+    "Parpola:395": [],
+    "Parpola:396": [
+      "ICIT:628"
+    ]
+  },
+  "icit_to_m77_unambiguous": {
+    "ICIT:012": "M77:101",
+    "ICIT:013": "M77:103",
+    "ICIT:018": "M77:114",
+    "ICIT:020": "M77:118",
+    "ICIT:031": "M77:086",
+    "ICIT:032": "M77:087",
+    "ICIT:033": "M77:089",
+    "ICIT:034": "M77:095",
+    "ICIT:035": "M77:096",
+    "ICIT:044": "M77:092",
+    "ICIT:051": "M77:117",
+    "ICIT:055": "M77:121",
+    "ICIT:057": "M77:122",
+    "ICIT:060": "M77:123",
+    "ICIT:064": "M77:161",
+    "ICIT:066": "M77:129",
+    "ICIT:070": "M77:155",
+    "ICIT:071": "M77:157",
+    "ICIT:072": "M77:155",
+    "ICIT:073": "M77:156",
+    "ICIT:080": "M77:158",
+    "ICIT:081": "M77:160",
+    "ICIT:083": "M77:159",
+    "ICIT:090": "M77:001",
+    "ICIT:091": "M77:002",
+    "ICIT:093": "M77:003",
+    "ICIT:094": "M77:038",
+    "ICIT:095": "M77:018",
+    "ICIT:097": "M77:002",
+    "ICIT:098": "M77:007",
+    "ICIT:100": "M77:008",
+    "ICIT:101": "M77:009",
+    "ICIT:103": "M77:009",
+    "ICIT:104": "M77:041",
+    "ICIT:105": "M77:004",
+    "ICIT:106": "M77:005",
+    "ICIT:107": "M77:004",
+    "ICIT:110": "M77:032",
+    "ICIT:111": "M77:032",
+    "ICIT:112": "M77:034",
+    "ICIT:113": "M77:035",
+    "ICIT:117": "M77:031",
+    "ICIT:118": "M77:042",
+    "ICIT:119": "M77:030",
+    "ICIT:121": "M77:037",
+    "ICIT:122": "M77:036",
+    "ICIT:123": "M77:016",
+    "ICIT:125": "M77:028",
+    "ICIT:126": "M77:028",
+    "ICIT:127": "M77:029",
+    "ICIT:130": "M77:019",
+    "ICIT:131": "M77:020",
+    "ICIT:133": "M77:023",
+    "ICIT:134": "M77:024",
+    "ICIT:137": "M77:040",
+    "ICIT:140": "M77:017",
+    "ICIT:142": "M77:025",
+    "ICIT:144": "M77:026",
+    "ICIT:146": "M77:027",
+    "ICIT:151": "M77:012",
+    "ICIT:153": "M77:015",
+    "ICIT:154": "M77:015",
+    "ICIT:155": "M77:015",
+    "ICIT:156": "M77:015",
+    "ICIT:158": "M77:015",
+    "ICIT:165": "M77:319",
+    "ICIT:166": "M77:320",
+    "ICIT:167": "M77:321",
+    "ICIT:168": "M77:322",
+    "ICIT:169": "M77:408",
+    "ICIT:170": "M77:409",
+    "ICIT:171": "M77:409",
+    "ICIT:175": "M77:047",
+    "ICIT:176": "M77:048",
+    "ICIT:177": "M77:048",
+    "ICIT:178": "M77:048",
+    "ICIT:179": "M77:048",
+    "ICIT:193": "M77:053",
+    "ICIT:200": "M77:410",
+    "ICIT:201": "M77:412",
+    "ICIT:202": "M77:268",
+    "ICIT:203": "M77:413",
+    "ICIT:204": "M77:056",
+    "ICIT:205": "M77:057",
+    "ICIT:206": "M77:057",
+    "ICIT:207": "M77:057",
+    "ICIT:208": "M77:057",
+    "ICIT:209": "M77:057",
+    "ICIT:217": "M77:416",
+    "ICIT:220": "M77:059",
+    "ICIT:222": "M77:062",
+    "ICIT:226": "M77:060",
+    "ICIT:227": "M77:074",
+    "ICIT:228": "M77:074",
+    "ICIT:231": "M77:070",
+    "ICIT:232": "M77:071",
+    "ICIT:233": "M77:072",
+    "ICIT:234": "M77:073",
+    "ICIT:235": "M77:065",
+    "ICIT:236": "M77:066",
+    "ICIT:240": "M77:067",
+    "ICIT:241": "M77:068",
+    "ICIT:242": "M77:067",
+    "ICIT:243": "M77:075",
+    "ICIT:244": "M77:083",
+    "ICIT:255": "M77:051",
+    "ICIT:256": "M77:052",
+    "ICIT:260": "M77:076",
+    "ICIT:262": "M77:079",
+    "ICIT:265": "M77:081",
+    "ICIT:267": "M77:081",
+    "ICIT:269": "M77:081",
+    "ICIT:270": "M77:081",
+    "ICIT:271": "M77:081",
+    "ICIT:272": "M77:080",
+    "ICIT:280": "M77:084",
+    "ICIT:281": "M77:085",
+    "ICIT:285": "M77:395",
+    "ICIT:286": "M77:395",
+    "ICIT:287": "M77:395",
+    "ICIT:289": "M77:180",
+    "ICIT:290": "M77:180",
+    "ICIT:291": "M77:180",
+    "ICIT:292": "M77:180",
+    "ICIT:293": "M77:180",
+    "ICIT:294": "M77:180",
+    "ICIT:295": "M77:180",
+    "ICIT:296": "M77:180",
+    "ICIT:297": "M77:180",
+    "ICIT:299": "M77:180",
+    "ICIT:300": "M77:180",
+    "ICIT:301": "M77:180",
+    "ICIT:302": "M77:180",
+    "ICIT:303": "M77:180",
+    "ICIT:304": "M77:180",
+    "ICIT:305": "M77:180",
+    "ICIT:306": "M77:180",
+    "ICIT:307": "M77:181",
+    "ICIT:308": "M77:181",
+    "ICIT:309": "M77:181",
+    "ICIT:315": "M77:199",
+    "ICIT:317": "M77:186",
+    "ICIT:318": "M77:188",
+    "ICIT:321": "M77:183",
+    "ICIT:322": "M77:182",
+    "ICIT:323": "M77:182",
+    "ICIT:324": "M77:182",
+    "ICIT:325": "M77:182",
+    "ICIT:329": "M77:191",
+    "ICIT:335": "M77:192",
+    "ICIT:336": "M77:193",
+    "ICIT:337": "M77:193",
+    "ICIT:338": "M77:193",
+    "ICIT:340": "M77:050",
+    "ICIT:341": "M77:050",
+    "ICIT:342": "M77:050",
+    "ICIT:343": "M77:050",
+    "ICIT:344": "M77:050",
+    "ICIT:345": "M77:050",
+    "ICIT:346": "M77:050",
+    "ICIT:347": "M77:050",
+    "ICIT:348": "M77:050",
+    "ICIT:360": "M77:199",
+    "ICIT:361": "M77:203",
+    "ICIT:362": "M77:201",
+    "ICIT:363": "M77:255",
+    "ICIT:365": "M77:402",
+    "ICIT:367": "M77:402",
+    "ICIT:368": "M77:402",
+    "ICIT:370": "M77:397",
+    "ICIT:371": "M77:397",
+    "ICIT:372": "M77:397",
+    "ICIT:373": "M77:399",
+    "ICIT:374": "M77:400",
+    "ICIT:375": "M77:401",
+    "ICIT:380": "M77:323",
+    "ICIT:382": "M77:325",
+    "ICIT:384": "M77:326",
+    "ICIT:385": "M77:326",
+    "ICIT:388": "M77:327",
+    "ICIT:391": "M77:163",
+    "ICIT:393": "M77:164",
+    "ICIT:400": "M77:176",
+    "ICIT:402": "M77:176",
+    "ICIT:411": "M77:168",
+    "ICIT:413": "M77:177",
+    "ICIT:415": "M77:171",
+    "ICIT:416": "M77:173",
+    "ICIT:417": "M77:172",
+    "ICIT:420": "M77:189",
+    "ICIT:421": "M77:190",
+    "ICIT:422": "M77:190",
+    "ICIT:423": "M77:190",
+    "ICIT:425": "M77:190",
+    "ICIT:426": "M77:190",
+    "ICIT:427": "M77:190",
+    "ICIT:428": "M77:190",
+    "ICIT:429": "M77:190",
+    "ICIT:430": "M77:190",
+    "ICIT:435": "M77:130",
+    "ICIT:436": "M77:130",
+    "ICIT:440": "M77:127",
+    "ICIT:443": "M77:128",
+    "ICIT:450": "M77:132",
+    "ICIT:451": "M77:133",
+    "ICIT:454": "M77:131",
+    "ICIT:455": "M77:233",
+    "ICIT:456": "M77:234",
+    "ICIT:457": "M77:235",
+    "ICIT:460": "M77:230",
+    "ICIT:461": "M77:231",
+    "ICIT:465": "M77:178",
+    "ICIT:466": "M77:179",
+    "ICIT:467": "M77:178",
+    "ICIT:468": "M77:178",
+    "ICIT:469": "M77:178",
+    "ICIT:470": "M77:178",
+    "ICIT:471": "M77:178",
+    "ICIT:472": "M77:178",
+    "ICIT:473": "M77:178",
+    "ICIT:474": "M77:178",
+    "ICIT:475": "M77:178",
+    "ICIT:480": "M77:134",
+    "ICIT:482": "M77:135",
+    "ICIT:483": "M77:259",
+    "ICIT:484": "M77:136",
+    "ICIT:500": "M77:209",
+    "ICIT:502": "M77:210",
+    "ICIT:503": "M77:204",
+    "ICIT:504": "M77:206",
+    "ICIT:505": "M77:208",
+    "ICIT:510": "M77:253",
+    "ICIT:511": "M77:253",
+    "ICIT:512": "M77:253",
+    "ICIT:513": "M77:253",
+    "ICIT:517": "M77:398",
+    "ICIT:518": "M77:398",
+    "ICIT:520": "M77:211",
+    "ICIT:526": "M77:254",
+    "ICIT:527": "M77:254",
+    "ICIT:530": "M77:225",
+    "ICIT:532": "M77:227",
+    "ICIT:540": "M77:214",
+    "ICIT:545": "M77:215",
+    "ICIT:550": "M77:216",
+    "ICIT:551": "M77:216",
+    "ICIT:554": "M77:226",
+    "ICIT:555": "M77:216",
+    "ICIT:556": "M77:221",
+    "ICIT:560": "M77:219",
+    "ICIT:561": "M77:219",
+    "ICIT:562": "M77:220",
+    "ICIT:564": "M77:223",
+    "ICIT:565": "M77:224",
+    "ICIT:572": "M77:195",
+    "ICIT:573": "M77:196",
+    "ICIT:575": "M77:197",
+    "ICIT:578": "M77:198",
+    "ICIT:579": "M77:198",
+    "ICIT:590": "M77:249",
+    "ICIT:592": "M77:250",
+    "ICIT:593": "M77:251",
+    "ICIT:595": "M77:252",
+    "ICIT:600": "M77:237",
+    "ICIT:602": "M77:239",
+    "ICIT:603": "M77:238",
+    "ICIT:604": "M77:258",
+    "ICIT:605": "M77:258",
+    "ICIT:610": "M77:257",
+    "ICIT:611": "M77:256",
+    "ICIT:616": "M77:246",
+    "ICIT:621": "M77:242",
+    "ICIT:622": "M77:242",
+    "ICIT:623": "M77:243",
+    "ICIT:625": "M77:237",
+    "ICIT:626": "M77:247",
+    "ICIT:628": "M77:236",
+    "ICIT:630": "M77:244",
+    "ICIT:631": "M77:244",
+    "ICIT:632": "M77:244",
+    "ICIT:633": "M77:244",
+    "ICIT:634": "M77:244",
+    "ICIT:635": "M77:244",
+    "ICIT:636": "M77:244",
+    "ICIT:637": "M77:244",
+    "ICIT:638": "M77:244",
+    "ICIT:639": "M77:244",
+    "ICIT:645": "M77:137",
+    "ICIT:678": "M77:138",
+    "ICIT:679": "M77:139",
+    "ICIT:680": "M77:140",
+    "ICIT:685": "M77:141",
+    "ICIT:686": "M77:145",
+    "ICIT:688": "M77:144",
+    "ICIT:689": "M77:143",
+    "ICIT:690": "M77:149",
+    "ICIT:692": "M77:150",
+    "ICIT:693": "M77:152",
+    "ICIT:694": "M77:151",
+    "ICIT:700": "M77:328",
+    "ICIT:701": "M77:329",
+    "ICIT:703": "M77:330",
+    "ICIT:704": "M77:336",
+    "ICIT:705": "M77:336",
+    "ICIT:706": "M77:336",
+    "ICIT:707": "M77:336",
+    "ICIT:716": "M77:341",
+    "ICIT:717": "M77:341",
+    "ICIT:719": "M77:339",
+    "ICIT:721": "M77:338",
+    "ICIT:731": "M77:334",
+    "ICIT:732": "M77:332",
+    "ICIT:734": "M77:332",
+    "ICIT:735": "M77:335",
+    "ICIT:736": "M77:335",
+    "ICIT:740": "M77:342",
+    "ICIT:741": "M77:343",
+    "ICIT:742": "M77:344",
+    "ICIT:743": "M77:344",
+    "ICIT:744": "M77:344",
+    "ICIT:745": "M77:345",
+    "ICIT:746": "M77:345",
+    "ICIT:747": "M77:345",
+    "ICIT:749": "M77:346",
+    "ICIT:750": "M77:352",
+    "ICIT:753": "M77:355",
+    "ICIT:761": "M77:357",
+    "ICIT:764": "M77:350",
+    "ICIT:765": "M77:349",
+    "ICIT:767": "M77:351",
+    "ICIT:768": "M77:372",
+    "ICIT:770": "M77:348",
+    "ICIT:772": "M77:348",
+    "ICIT:773": "M77:348",
+    "ICIT:776": "M77:367",
+    "ICIT:783": "M77:367",
+    "ICIT:784": "M77:367",
+    "ICIT:785": "M77:367",
+    "ICIT:786": "M77:367",
+    "ICIT:796": "M77:306",
+    "ICIT:797": "M77:053",
+    "ICIT:798": "M77:053",
+    "ICIT:803": "M77:387",
+    "ICIT:805": "M77:387",
+    "ICIT:806": "M77:387",
+    "ICIT:812": "M77:381",
+    "ICIT:813": "M77:381",
+    "ICIT:814": "M77:381",
+    "ICIT:815": "M77:383",
+    "ICIT:816": "M77:383",
+    "ICIT:817": "M77:267",
+    "ICIT:820": "M77:391",
+    "ICIT:823": "M77:384",
+    "ICIT:825": "M77:380",
+    "ICIT:831": "M77:379",
+    "ICIT:832": "M77:375",
+    "ICIT:833": "M77:379",
+    "ICIT:834": "M77:376",
+    "ICIT:840": "M77:403",
+    "ICIT:841": "M77:405",
+    "ICIT:845": "M77:407",
+    "ICIT:851": "M77:263",
+    "ICIT:853": "M77:264",
+    "ICIT:858": "M77:266",
+    "ICIT:860": "M77:262",
+    "ICIT:861": "M77:267",
+    "ICIT:863": "M77:270",
+    "ICIT:864": "M77:271",
+    "ICIT:865": "M77:272",
+    "ICIT:868": "M77:275",
+    "ICIT:870": "M77:278",
+    "ICIT:877": "M77:284",
+    "ICIT:878": "M77:285",
+    "ICIT:880": "M77:286",
+    "ICIT:890": "M77:304",
+    "ICIT:891": "M77:305",
+    "ICIT:892": "M77:307",
+    "ICIT:894": "M77:310",
+    "ICIT:895": "M77:308",
+    "ICIT:896": "M77:311",
+    "ICIT:900": "M77:287",
+    "ICIT:901": "M77:288",
+    "ICIT:902": "M77:300",
+    "ICIT:903": "M77:290",
+    "ICIT:904": "M77:294",
+    "ICIT:905": "M77:295",
+    "ICIT:906": "M77:303",
+    "ICIT:908": "M77:298",
+    "ICIT:909": "M77:299",
+    "ICIT:920": "M77:293",
+    "ICIT:921": "M77:301",
+    "ICIT:923": "M77:296",
+    "ICIT:924": "M77:297",
+    "ICIT:926": "M77:289",
+    "ICIT:927": "M77:294",
+    "ICIT:928": "M77:295",
+    "ICIT:930": "M77:393",
+    "ICIT:931": "M77:317",
+    "ICIT:932": "M77:318",
+    "ICIT:940": "M77:064",
+    "ICIT:942": "M77:064",
+    "ICIT:943": "M77:064",
+    "ICIT:944": "M77:061",
+    "ICIT:946": "M77:377",
+    "ICIT:950": "M77:170",
+    "ICIT:952": "M77:082"
+  },
+  "icit_to_m77_candidates": {
+    "ICIT:001": [
+      "M77:097",
+      "M77:098"
+    ],
+    "ICIT:002": [
+      "M77:099",
+      "M77:100"
+    ],
+    "ICIT:003": [
+      "M77:102",
+      "M77:103"
+    ],
+    "ICIT:004": [
+      "M77:104",
+      "M77:105"
+    ],
+    "ICIT:005": [
+      "M77:106",
+      "M77:107"
+    ],
+    "ICIT:006": [
+      "M77:108",
+      "M77:109"
+    ],
+    "ICIT:007": [
+      "M77:110",
+      "M77:112"
+    ],
+    "ICIT:012": [
+      "M77:101"
+    ],
+    "ICIT:013": [
+      "M77:103"
+    ],
+    "ICIT:014": [
+      "M77:104",
+      "M77:105"
+    ],
+    "ICIT:015": [
+      "M77:106",
+      "M77:107"
+    ],
+    "ICIT:016": [
+      "M77:108",
+      "M77:109"
+    ],
+    "ICIT:017": [
+      "M77:110",
+      "M77:112"
+    ],
+    "ICIT:018": [
+      "M77:114"
+    ],
+    "ICIT:019": [
+      "M77:115",
+      "M77:116"
+    ],
+    "ICIT:020": [
+      "M77:118"
+    ],
+    "ICIT:025": [
+      "M77:119",
+      "M77:120"
+    ],
+    "ICIT:026": [
+      "M77:119",
+      "M77:120"
+    ],
+    "ICIT:027": [
+      "M77:119",
+      "M77:120"
+    ],
+    "ICIT:028": [
+      "M77:119",
+      "M77:120"
+    ],
+    "ICIT:029": [
+      "M77:119",
+      "M77:120"
+    ],
+    "ICIT:031": [
+      "M77:086"
+    ],
+    "ICIT:032": [
+      "M77:087"
+    ],
+    "ICIT:033": [
+      "M77:089"
+    ],
+    "ICIT:034": [
+      "M77:095"
+    ],
+    "ICIT:035": [
+      "M77:096"
+    ],
+    "ICIT:044": [
+      "M77:092"
+    ],
+    "ICIT:045": [
+      "M77:090",
+      "M77:091"
+    ],
+    "ICIT:046": [
+      "M77:090",
+      "M77:091"
+    ],
+    "ICIT:048": [
+      "M77:111",
+      "M77:113"
+    ],
+    "ICIT:049": [
+      "M77:111",
+      "M77:113"
+    ],
+    "ICIT:051": [
+      "M77:117"
+    ],
+    "ICIT:055": [
+      "M77:121"
+    ],
+    "ICIT:057": [
+      "M77:122"
+    ],
+    "ICIT:060": [
+      "M77:123"
+    ],
+    "ICIT:061": [
+      "M77:124",
+      "M77:125"
+    ],
+    "ICIT:062": [
+      "M77:124",
+      "M77:125"
+    ],
+    "ICIT:063": [
+      "M77:124",
+      "M77:125"
+    ],
+    "ICIT:064": [
+      "M77:161"
+    ],
+    "ICIT:066": [
+      "M77:129"
+    ],
+    "ICIT:070": [
+      "M77:155"
+    ],
+    "ICIT:071": [
+      "M77:157"
+    ],
+    "ICIT:072": [
+      "M77:155"
+    ],
+    "ICIT:073": [
+      "M77:156"
+    ],
+    "ICIT:080": [
+      "M77:158"
+    ],
+    "ICIT:081": [
+      "M77:160"
+    ],
+    "ICIT:083": [
+      "M77:159"
+    ],
+    "ICIT:090": [
+      "M77:001"
+    ],
+    "ICIT:091": [
+      "M77:002"
+    ],
+    "ICIT:093": [
+      "M77:003"
+    ],
+    "ICIT:094": [
+      "M77:038"
+    ],
+    "ICIT:095": [
+      "M77:018"
+    ],
+    "ICIT:097": [
+      "M77:002"
+    ],
+    "ICIT:098": [
+      "M77:007"
+    ],
+    "ICIT:100": [
+      "M77:008"
+    ],
+    "ICIT:101": [
+      "M77:009"
+    ],
+    "ICIT:103": [
+      "M77:009"
+    ],
+    "ICIT:104": [
+      "M77:041"
+    ],
+    "ICIT:105": [
+      "M77:004"
+    ],
+    "ICIT:106": [
+      "M77:005"
+    ],
+    "ICIT:107": [
+      "M77:004"
+    ],
+    "ICIT:110": [
+      "M77:032"
+    ],
+    "ICIT:111": [
+      "M77:032"
+    ],
+    "ICIT:112": [
+      "M77:034"
+    ],
+    "ICIT:113": [
+      "M77:035"
+    ],
+    "ICIT:117": [
+      "M77:031"
+    ],
+    "ICIT:118": [
+      "M77:042"
+    ],
+    "ICIT:119": [
+      "M77:030"
+    ],
+    "ICIT:121": [
+      "M77:037"
+    ],
+    "ICIT:122": [
+      "M77:036"
+    ],
+    "ICIT:123": [
+      "M77:016"
+    ],
+    "ICIT:125": [
+      "M77:028"
+    ],
+    "ICIT:126": [
+      "M77:028"
+    ],
+    "ICIT:127": [
+      "M77:029"
+    ],
+    "ICIT:130": [
+      "M77:019"
+    ],
+    "ICIT:131": [
+      "M77:020"
+    ],
+    "ICIT:133": [
+      "M77:023"
+    ],
+    "ICIT:134": [
+      "M77:024"
+    ],
+    "ICIT:137": [
+      "M77:040"
+    ],
+    "ICIT:140": [
+      "M77:017"
+    ],
+    "ICIT:142": [
+      "M77:025"
+    ],
+    "ICIT:144": [
+      "M77:026"
+    ],
+    "ICIT:146": [
+      "M77:027"
+    ],
+    "ICIT:151": [
+      "M77:012"
+    ],
+    "ICIT:153": [
+      "M77:015"
+    ],
+    "ICIT:154": [
+      "M77:015"
+    ],
+    "ICIT:155": [
+      "M77:015"
+    ],
+    "ICIT:156": [
+      "M77:015"
+    ],
+    "ICIT:158": [
+      "M77:015"
+    ],
+    "ICIT:159": [
+      "M77:011",
+      "M77:014"
+    ],
+    "ICIT:160": [
+      "M77:011",
+      "M77:014"
+    ],
+    "ICIT:161": [
+      "M77:011",
+      "M77:014"
+    ],
+    "ICIT:165": [
+      "M77:319"
+    ],
+    "ICIT:166": [
+      "M77:320"
+    ],
+    "ICIT:167": [
+      "M77:321"
+    ],
+    "ICIT:168": [
+      "M77:322"
+    ],
+    "ICIT:169": [
+      "M77:408"
+    ],
+    "ICIT:170": [
+      "M77:409"
+    ],
+    "ICIT:171": [
+      "M77:409"
+    ],
+    "ICIT:175": [
+      "M77:047"
+    ],
+    "ICIT:176": [
+      "M77:048"
+    ],
+    "ICIT:177": [
+      "M77:048"
+    ],
+    "ICIT:178": [
+      "M77:048"
+    ],
+    "ICIT:179": [
+      "M77:048"
+    ],
+    "ICIT:190": [
+      "M77:054",
+      "M77:055"
+    ],
+    "ICIT:192": [
+      "M77:054",
+      "M77:055"
+    ],
+    "ICIT:193": [
+      "M77:053"
+    ],
+    "ICIT:194": [
+      "M77:054",
+      "M77:055"
+    ],
+    "ICIT:200": [
+      "M77:410"
+    ],
+    "ICIT:201": [
+      "M77:412"
+    ],
+    "ICIT:202": [
+      "M77:268"
+    ],
+    "ICIT:203": [
+      "M77:413"
+    ],
+    "ICIT:204": [
+      "M77:056"
+    ],
+    "ICIT:205": [
+      "M77:057"
+    ],
+    "ICIT:206": [
+      "M77:057"
+    ],
+    "ICIT:207": [
+      "M77:057"
+    ],
+    "ICIT:208": [
+      "M77:057"
+    ],
+    "ICIT:209": [
+      "M77:057"
+    ],
+    "ICIT:215": [
+      "M77:415",
+      "M77:417"
+    ],
+    "ICIT:216": [
+      "M77:415",
+      "M77:417"
+    ],
+    "ICIT:217": [
+      "M77:416"
+    ],
+    "ICIT:220": [
+      "M77:059"
+    ],
+    "ICIT:222": [
+      "M77:062"
+    ],
+    "ICIT:226": [
+      "M77:060"
+    ],
+    "ICIT:227": [
+      "M77:074"
+    ],
+    "ICIT:228": [
+      "M77:074"
+    ],
+    "ICIT:231": [
+      "M77:070"
+    ],
+    "ICIT:232": [
+      "M77:071"
+    ],
+    "ICIT:233": [
+      "M77:072"
+    ],
+    "ICIT:234": [
+      "M77:073"
+    ],
+    "ICIT:235": [
+      "M77:065"
+    ],
+    "ICIT:236": [
+      "M77:066"
+    ],
+    "ICIT:240": [
+      "M77:067"
+    ],
+    "ICIT:241": [
+      "M77:068"
+    ],
+    "ICIT:242": [
+      "M77:067"
+    ],
+    "ICIT:243": [
+      "M77:075"
+    ],
+    "ICIT:244": [
+      "M77:083"
+    ],
+    "ICIT:255": [
+      "M77:051"
+    ],
+    "ICIT:256": [
+      "M77:052"
+    ],
+    "ICIT:260": [
+      "M77:076"
+    ],
+    "ICIT:262": [
+      "M77:079"
+    ],
+    "ICIT:264": [
+      "M77:076",
+      "M77:077",
+      "M77:078"
+    ],
+    "ICIT:265": [
+      "M77:081"
+    ],
+    "ICIT:266": [
+      "M77:076",
+      "M77:077",
+      "M77:078"
+    ],
+    "ICIT:267": [
+      "M77:081"
+    ],
+    "ICIT:268": [
+      "M77:076",
+      "M77:077",
+      "M77:078"
+    ],
+    "ICIT:269": [
+      "M77:081"
+    ],
+    "ICIT:270": [
+      "M77:081"
+    ],
+    "ICIT:271": [
+      "M77:081"
+    ],
+    "ICIT:272": [
+      "M77:080"
+    ],
+    "ICIT:280": [
+      "M77:084"
+    ],
+    "ICIT:281": [
+      "M77:085"
+    ],
+    "ICIT:285": [
+      "M77:395"
+    ],
+    "ICIT:286": [
+      "M77:395"
+    ],
+    "ICIT:287": [
+      "M77:395"
+    ],
+    "ICIT:289": [
+      "M77:180"
+    ],
+    "ICIT:290": [
+      "M77:180"
+    ],
+    "ICIT:291": [
+      "M77:180"
+    ],
+    "ICIT:292": [
+      "M77:180"
+    ],
+    "ICIT:293": [
+      "M77:180"
+    ],
+    "ICIT:294": [
+      "M77:180"
+    ],
+    "ICIT:295": [
+      "M77:180"
+    ],
+    "ICIT:296": [
+      "M77:180"
+    ],
+    "ICIT:297": [
+      "M77:180"
+    ],
+    "ICIT:299": [
+      "M77:180"
+    ],
+    "ICIT:300": [
+      "M77:180"
+    ],
+    "ICIT:301": [
+      "M77:180"
+    ],
+    "ICIT:302": [
+      "M77:180"
+    ],
+    "ICIT:303": [
+      "M77:180"
+    ],
+    "ICIT:304": [
+      "M77:180"
+    ],
+    "ICIT:305": [
+      "M77:180"
+    ],
+    "ICIT:306": [
+      "M77:180"
+    ],
+    "ICIT:307": [
+      "M77:181"
+    ],
+    "ICIT:308": [
+      "M77:181"
+    ],
+    "ICIT:309": [
+      "M77:181"
+    ],
+    "ICIT:315": [
+      "M77:199"
+    ],
+    "ICIT:317": [
+      "M77:186"
+    ],
+    "ICIT:318": [
+      "M77:188"
+    ],
+    "ICIT:321": [
+      "M77:183"
+    ],
+    "ICIT:322": [
+      "M77:182"
+    ],
+    "ICIT:323": [
+      "M77:182"
+    ],
+    "ICIT:324": [
+      "M77:182"
+    ],
+    "ICIT:325": [
+      "M77:182"
+    ],
+    "ICIT:329": [
+      "M77:191"
+    ],
+    "ICIT:335": [
+      "M77:192"
+    ],
+    "ICIT:336": [
+      "M77:193"
+    ],
+    "ICIT:337": [
+      "M77:193"
+    ],
+    "ICIT:338": [
+      "M77:193"
+    ],
+    "ICIT:340": [
+      "M77:050"
+    ],
+    "ICIT:341": [
+      "M77:050"
+    ],
+    "ICIT:342": [
+      "M77:050"
+    ],
+    "ICIT:343": [
+      "M77:050"
+    ],
+    "ICIT:344": [
+      "M77:050"
+    ],
+    "ICIT:345": [
+      "M77:050"
+    ],
+    "ICIT:346": [
+      "M77:050"
+    ],
+    "ICIT:347": [
+      "M77:050"
+    ],
+    "ICIT:348": [
+      "M77:050"
+    ],
+    "ICIT:350": [
+      "M77:174",
+      "M77:175"
+    ],
+    "ICIT:352": [
+      "M77:174",
+      "M77:175"
+    ],
+    "ICIT:353": [
+      "M77:174",
+      "M77:175"
+    ],
+    "ICIT:354": [
+      "M77:174",
+      "M77:175"
+    ],
+    "ICIT:360": [
+      "M77:199"
+    ],
+    "ICIT:361": [
+      "M77:203"
+    ],
+    "ICIT:362": [
+      "M77:201"
+    ],
+    "ICIT:363": [
+      "M77:255"
+    ],
+    "ICIT:365": [
+      "M77:402"
+    ],
+    "ICIT:367": [
+      "M77:402"
+    ],
+    "ICIT:368": [
+      "M77:402"
+    ],
+    "ICIT:370": [
+      "M77:397"
+    ],
+    "ICIT:371": [
+      "M77:397"
+    ],
+    "ICIT:372": [
+      "M77:397"
+    ],
+    "ICIT:373": [
+      "M77:399"
+    ],
+    "ICIT:374": [
+      "M77:400"
+    ],
+    "ICIT:375": [
+      "M77:401"
+    ],
+    "ICIT:380": [
+      "M77:323"
+    ],
+    "ICIT:382": [
+      "M77:325"
+    ],
+    "ICIT:384": [
+      "M77:326"
+    ],
+    "ICIT:385": [
+      "M77:326"
+    ],
+    "ICIT:388": [
+      "M77:327"
+    ],
+    "ICIT:390": [
+      "M77:161",
+      "M77:162",
+      "M77:167",
+      "M77:168",
+      "M77:169"
+    ],
+    "ICIT:391": [
+      "M77:163"
+    ],
+    "ICIT:392": [
+      "M77:161",
+      "M77:162",
+      "M77:167",
+      "M77:168",
+      "M77:169"
+    ],
+    "ICIT:393": [
+      "M77:164"
+    ],
+    "ICIT:394": [
+      "M77:165",
+      "M77:166"
+    ],
+    "ICIT:400": [
+      "M77:176"
+    ],
+    "ICIT:402": [
+      "M77:176"
+    ],
+    "ICIT:405": [
+      "M77:161",
+      "M77:162",
+      "M77:167",
+      "M77:168",
+      "M77:169"
+    ],
+    "ICIT:406": [
+      "M77:161",
+      "M77:162",
+      "M77:167",
+      "M77:168",
+      "M77:169"
+    ],
+    "ICIT:407": [
+      "M77:161",
+      "M77:162",
+      "M77:167",
+      "M77:168",
+      "M77:169"
+    ],
+    "ICIT:408": [
+      "M77:161",
+      "M77:162",
+      "M77:167",
+      "M77:168",
+      "M77:169"
+    ],
+    "ICIT:411": [
+      "M77:168"
+    ],
+    "ICIT:413": [
+      "M77:177"
+    ],
+    "ICIT:415": [
+      "M77:171"
+    ],
+    "ICIT:416": [
+      "M77:173"
+    ],
+    "ICIT:417": [
+      "M77:172"
+    ],
+    "ICIT:420": [
+      "M77:189"
+    ],
+    "ICIT:421": [
+      "M77:190"
+    ],
+    "ICIT:422": [
+      "M77:190"
+    ],
+    "ICIT:423": [
+      "M77:190"
+    ],
+    "ICIT:425": [
+      "M77:190"
+    ],
+    "ICIT:426": [
+      "M77:190"
+    ],
+    "ICIT:427": [
+      "M77:190"
+    ],
+    "ICIT:428": [
+      "M77:190"
+    ],
+    "ICIT:429": [
+      "M77:190"
+    ],
+    "ICIT:430": [
+      "M77:190"
+    ],
+    "ICIT:435": [
+      "M77:130"
+    ],
+    "ICIT:436": [
+      "M77:130"
+    ],
+    "ICIT:440": [
+      "M77:127"
+    ],
+    "ICIT:443": [
+      "M77:128"
+    ],
+    "ICIT:450": [
+      "M77:132"
+    ],
+    "ICIT:451": [
+      "M77:133"
+    ],
+    "ICIT:454": [
+      "M77:131"
+    ],
+    "ICIT:455": [
+      "M77:233"
+    ],
+    "ICIT:456": [
+      "M77:234"
+    ],
+    "ICIT:457": [
+      "M77:235"
+    ],
+    "ICIT:460": [
+      "M77:230"
+    ],
+    "ICIT:461": [
+      "M77:231"
+    ],
+    "ICIT:465": [
+      "M77:178"
+    ],
+    "ICIT:466": [
+      "M77:179"
+    ],
+    "ICIT:467": [
+      "M77:178"
+    ],
+    "ICIT:468": [
+      "M77:178"
+    ],
+    "ICIT:469": [
+      "M77:178"
+    ],
+    "ICIT:470": [
+      "M77:178"
+    ],
+    "ICIT:471": [
+      "M77:178"
+    ],
+    "ICIT:472": [
+      "M77:178"
+    ],
+    "ICIT:473": [
+      "M77:178"
+    ],
+    "ICIT:474": [
+      "M77:178"
+    ],
+    "ICIT:475": [
+      "M77:178"
+    ],
+    "ICIT:480": [
+      "M77:134"
+    ],
+    "ICIT:482": [
+      "M77:135"
+    ],
+    "ICIT:483": [
+      "M77:259"
+    ],
+    "ICIT:484": [
+      "M77:136"
+    ],
+    "ICIT:500": [
+      "M77:209"
+    ],
+    "ICIT:502": [
+      "M77:210"
+    ],
+    "ICIT:503": [
+      "M77:204"
+    ],
+    "ICIT:504": [
+      "M77:206"
+    ],
+    "ICIT:505": [
+      "M77:208"
+    ],
+    "ICIT:510": [
+      "M77:253"
+    ],
+    "ICIT:511": [
+      "M77:253"
+    ],
+    "ICIT:512": [
+      "M77:253"
+    ],
+    "ICIT:513": [
+      "M77:253"
+    ],
+    "ICIT:517": [
+      "M77:398"
+    ],
+    "ICIT:518": [
+      "M77:398"
+    ],
+    "ICIT:520": [
+      "M77:211"
+    ],
+    "ICIT:526": [
+      "M77:254"
+    ],
+    "ICIT:527": [
+      "M77:254"
+    ],
+    "ICIT:530": [
+      "M77:225"
+    ],
+    "ICIT:531": [
+      "M77:228",
+      "M77:309"
+    ],
+    "ICIT:532": [
+      "M77:227"
+    ],
+    "ICIT:533": [
+      "M77:228",
+      "M77:309"
+    ],
+    "ICIT:540": [
+      "M77:214"
+    ],
+    "ICIT:545": [
+      "M77:215"
+    ],
+    "ICIT:550": [
+      "M77:216"
+    ],
+    "ICIT:551": [
+      "M77:216"
+    ],
+    "ICIT:554": [
+      "M77:226"
+    ],
+    "ICIT:555": [
+      "M77:216"
+    ],
+    "ICIT:556": [
+      "M77:221"
+    ],
+    "ICIT:560": [
+      "M77:219"
+    ],
+    "ICIT:561": [
+      "M77:219"
+    ],
+    "ICIT:562": [
+      "M77:220"
+    ],
+    "ICIT:564": [
+      "M77:223"
+    ],
+    "ICIT:565": [
+      "M77:224"
+    ],
+    "ICIT:570": [
+      "M77:199",
+      "M77:200"
+    ],
+    "ICIT:571": [
+      "M77:199",
+      "M77:200"
+    ],
+    "ICIT:572": [
+      "M77:195"
+    ],
+    "ICIT:573": [
+      "M77:196"
+    ],
+    "ICIT:575": [
+      "M77:197"
+    ],
+    "ICIT:578": [
+      "M77:198"
+    ],
+    "ICIT:579": [
+      "M77:198"
+    ],
+    "ICIT:590": [
+      "M77:249"
+    ],
+    "ICIT:592": [
+      "M77:250"
+    ],
+    "ICIT:593": [
+      "M77:251"
+    ],
+    "ICIT:595": [
+      "M77:252"
+    ],
+    "ICIT:600": [
+      "M77:237"
+    ],
+    "ICIT:602": [
+      "M77:239"
+    ],
+    "ICIT:603": [
+      "M77:238"
+    ],
+    "ICIT:604": [
+      "M77:258"
+    ],
+    "ICIT:605": [
+      "M77:258"
+    ],
+    "ICIT:610": [
+      "M77:257"
+    ],
+    "ICIT:611": [
+      "M77:256"
+    ],
+    "ICIT:615": [
+      "M77:241",
+      "M77:245"
+    ],
+    "ICIT:616": [
+      "M77:246"
+    ],
+    "ICIT:621": [
+      "M77:242"
+    ],
+    "ICIT:622": [
+      "M77:242"
+    ],
+    "ICIT:623": [
+      "M77:243"
+    ],
+    "ICIT:625": [
+      "M77:237"
+    ],
+    "ICIT:626": [
+      "M77:247"
+    ],
+    "ICIT:628": [
+      "M77:236"
+    ],
+    "ICIT:630": [
+      "M77:244"
+    ],
+    "ICIT:631": [
+      "M77:244"
+    ],
+    "ICIT:632": [
+      "M77:244"
+    ],
+    "ICIT:633": [
+      "M77:244"
+    ],
+    "ICIT:634": [
+      "M77:244"
+    ],
+    "ICIT:635": [
+      "M77:244"
+    ],
+    "ICIT:636": [
+      "M77:244"
+    ],
+    "ICIT:637": [
+      "M77:244"
+    ],
+    "ICIT:638": [
+      "M77:244"
+    ],
+    "ICIT:639": [
+      "M77:244"
+    ],
+    "ICIT:645": [
+      "M77:137"
+    ],
+    "ICIT:678": [
+      "M77:138"
+    ],
+    "ICIT:679": [
+      "M77:139"
+    ],
+    "ICIT:680": [
+      "M77:140"
+    ],
+    "ICIT:683": [
+      "M77:146",
+      "M77:147"
+    ],
+    "ICIT:684": [
+      "M77:146",
+      "M77:147"
+    ],
+    "ICIT:685": [
+      "M77:141"
+    ],
+    "ICIT:686": [
+      "M77:145"
+    ],
+    "ICIT:688": [
+      "M77:144"
+    ],
+    "ICIT:689": [
+      "M77:143"
+    ],
+    "ICIT:690": [
+      "M77:149"
+    ],
+    "ICIT:692": [
+      "M77:150"
+    ],
+    "ICIT:693": [
+      "M77:152"
+    ],
+    "ICIT:694": [
+      "M77:151"
+    ],
+    "ICIT:700": [
+      "M77:328"
+    ],
+    "ICIT:701": [
+      "M77:329"
+    ],
+    "ICIT:703": [
+      "M77:330"
+    ],
+    "ICIT:704": [
+      "M77:336"
+    ],
+    "ICIT:705": [
+      "M77:336"
+    ],
+    "ICIT:706": [
+      "M77:336"
+    ],
+    "ICIT:707": [
+      "M77:336"
+    ],
+    "ICIT:716": [
+      "M77:341"
+    ],
+    "ICIT:717": [
+      "M77:341"
+    ],
+    "ICIT:719": [
+      "M77:339"
+    ],
+    "ICIT:721": [
+      "M77:338"
+    ],
+    "ICIT:731": [
+      "M77:334"
+    ],
+    "ICIT:732": [
+      "M77:332"
+    ],
+    "ICIT:734": [
+      "M77:332"
+    ],
+    "ICIT:735": [
+      "M77:335"
+    ],
+    "ICIT:736": [
+      "M77:335"
+    ],
+    "ICIT:740": [
+      "M77:342"
+    ],
+    "ICIT:741": [
+      "M77:343"
+    ],
+    "ICIT:742": [
+      "M77:344"
+    ],
+    "ICIT:743": [
+      "M77:344"
+    ],
+    "ICIT:744": [
+      "M77:344"
+    ],
+    "ICIT:745": [
+      "M77:345"
+    ],
+    "ICIT:746": [
+      "M77:345"
+    ],
+    "ICIT:747": [
+      "M77:345"
+    ],
+    "ICIT:749": [
+      "M77:346"
+    ],
+    "ICIT:750": [
+      "M77:352"
+    ],
+    "ICIT:752": [
+      "M77:347",
+      "M77:358"
+    ],
+    "ICIT:753": [
+      "M77:355"
+    ],
+    "ICIT:760": [
+      "M77:347",
+      "M77:358"
+    ],
+    "ICIT:761": [
+      "M77:357"
+    ],
+    "ICIT:764": [
+      "M77:350"
+    ],
+    "ICIT:765": [
+      "M77:349"
+    ],
+    "ICIT:767": [
+      "M77:351"
+    ],
+    "ICIT:768": [
+      "M77:372"
+    ],
+    "ICIT:770": [
+      "M77:348"
+    ],
+    "ICIT:772": [
+      "M77:348"
+    ],
+    "ICIT:773": [
+      "M77:348"
+    ],
+    "ICIT:776": [
+      "M77:367"
+    ],
+    "ICIT:777": [
+      "M77:362",
+      "M77:363",
+      "M77:364"
+    ],
+    "ICIT:778": [
+      "M77:362",
+      "M77:363",
+      "M77:364"
+    ],
+    "ICIT:782": [
+      "M77:362",
+      "M77:363",
+      "M77:364"
+    ],
+    "ICIT:783": [
+      "M77:367"
+    ],
+    "ICIT:784": [
+      "M77:367"
+    ],
+    "ICIT:785": [
+      "M77:367"
+    ],
+    "ICIT:786": [
+      "M77:367"
+    ],
+    "ICIT:790": [
+      "M77:261",
+      "M77:373",
+      "M77:374"
+    ],
+    "ICIT:796": [
+      "M77:306"
+    ],
+    "ICIT:797": [
+      "M77:053"
+    ],
+    "ICIT:798": [
+      "M77:053"
+    ],
+    "ICIT:803": [
+      "M77:387"
+    ],
+    "ICIT:804": [
+      "M77:388",
+      "M77:390"
+    ],
+    "ICIT:805": [
+      "M77:387"
+    ],
+    "ICIT:806": [
+      "M77:387"
+    ],
+    "ICIT:807": [
+      "M77:388",
+      "M77:390"
+    ],
+    "ICIT:812": [
+      "M77:381"
+    ],
+    "ICIT:813": [
+      "M77:381"
+    ],
+    "ICIT:814": [
+      "M77:381"
+    ],
+    "ICIT:815": [
+      "M77:383"
+    ],
+    "ICIT:816": [
+      "M77:383"
+    ],
+    "ICIT:817": [
+      "M77:267"
+    ],
+    "ICIT:820": [
+      "M77:391"
+    ],
+    "ICIT:823": [
+      "M77:384"
+    ],
+    "ICIT:825": [
+      "M77:380"
+    ],
+    "ICIT:831": [
+      "M77:379"
+    ],
+    "ICIT:832": [
+      "M77:375"
+    ],
+    "ICIT:833": [
+      "M77:379"
+    ],
+    "ICIT:834": [
+      "M77:376"
+    ],
+    "ICIT:840": [
+      "M77:403"
+    ],
+    "ICIT:841": [
+      "M77:405"
+    ],
+    "ICIT:845": [
+      "M77:407"
+    ],
+    "ICIT:850": [
+      "M77:261",
+      "M77:373",
+      "M77:374"
+    ],
+    "ICIT:851": [
+      "M77:263"
+    ],
+    "ICIT:853": [
+      "M77:264"
+    ],
+    "ICIT:858": [
+      "M77:266"
+    ],
+    "ICIT:860": [
+      "M77:262"
+    ],
+    "ICIT:861": [
+      "M77:267"
+    ],
+    "ICIT:863": [
+      "M77:270"
+    ],
+    "ICIT:864": [
+      "M77:271"
+    ],
+    "ICIT:865": [
+      "M77:272"
+    ],
+    "ICIT:868": [
+      "M77:275"
+    ],
+    "ICIT:869": [
+      "M77:277",
+      "M77:279",
+      "M77:280",
+      "M77:282",
+      "M77:283"
+    ],
+    "ICIT:870": [
+      "M77:278"
+    ],
+    "ICIT:871": [
+      "M77:277",
+      "M77:279",
+      "M77:280",
+      "M77:282",
+      "M77:283"
+    ],
+    "ICIT:877": [
+      "M77:284"
+    ],
+    "ICIT:878": [
+      "M77:285"
+    ],
+    "ICIT:880": [
+      "M77:286"
+    ],
+    "ICIT:890": [
+      "M77:304"
+    ],
+    "ICIT:891": [
+      "M77:305"
+    ],
+    "ICIT:892": [
+      "M77:307"
+    ],
+    "ICIT:894": [
+      "M77:310"
+    ],
+    "ICIT:895": [
+      "M77:308"
+    ],
+    "ICIT:896": [
+      "M77:311"
+    ],
+    "ICIT:900": [
+      "M77:287"
+    ],
+    "ICIT:901": [
+      "M77:288"
+    ],
+    "ICIT:902": [
+      "M77:300"
+    ],
+    "ICIT:903": [
+      "M77:290"
+    ],
+    "ICIT:904": [
+      "M77:294"
+    ],
+    "ICIT:905": [
+      "M77:295"
+    ],
+    "ICIT:906": [
+      "M77:303"
+    ],
+    "ICIT:908": [
+      "M77:298"
+    ],
+    "ICIT:909": [
+      "M77:299"
+    ],
+    "ICIT:920": [
+      "M77:293"
+    ],
+    "ICIT:921": [
+      "M77:301"
+    ],
+    "ICIT:923": [
+      "M77:296"
+    ],
+    "ICIT:924": [
+      "M77:297"
+    ],
+    "ICIT:926": [
+      "M77:289"
+    ],
+    "ICIT:927": [
+      "M77:294"
+    ],
+    "ICIT:928": [
+      "M77:295"
+    ],
+    "ICIT:930": [
+      "M77:393"
+    ],
+    "ICIT:931": [
+      "M77:317"
+    ],
+    "ICIT:932": [
+      "M77:318"
+    ],
+    "ICIT:940": [
+      "M77:064"
+    ],
+    "ICIT:942": [
+      "M77:064"
+    ],
+    "ICIT:943": [
+      "M77:064"
+    ],
+    "ICIT:944": [
+      "M77:061"
+    ],
+    "ICIT:946": [
+      "M77:377"
+    ],
+    "ICIT:950": [
+      "M77:170"
+    ],
+    "ICIT:952": [
+      "M77:082"
+    ]
+  },
+  "corpus_entropy_impact_undamaged_icit": {
+    "raw_icit": {
+      "n_segments": 3593,
+      "n_tokens": 13192,
+      "n_types": 637,
+      "n_internal_bigrams": 9599,
+      "h_uni_bits": 6.882789,
+      "h_cond_bigram_bits": 3.11502,
+      "shuffle_h_cond_mean_bits": 4.52378,
+      "shuffle_h_cond_sd_bits": 0.01377,
+      "entropy_drop_bits": 1.40876,
+      "p_shuffle_lower": 0.000999000999000999
+    },
+    "canonical_hybrid_hyb": {
+      "n_segments": 3593,
+      "n_tokens": 13192,
+      "n_types": 631,
+      "n_internal_bigrams": 9599,
+      "h_uni_bits": 6.837944,
+      "h_cond_bigram_bits": 3.105267,
+      "shuffle_h_cond_mean_bits": 4.524508,
+      "shuffle_h_cond_sd_bits": 0.01392,
+      "entropy_drop_bits": 1.419241,
+      "p_shuffle_lower": 0.000999000999000999
+    },
+    "delta_types": -6,
+    "delta_h_uni_bits": -0.044845,
+    "delta_h_cond_bigram_bits": -0.009753
+  }
+}

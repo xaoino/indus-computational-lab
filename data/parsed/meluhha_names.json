@@ -1,0 +1,470 @@
+{
+  "source": "knowledge_base/01_neon_indus_dossier.md",
+  "section": "Part II: Master Inventory of Attested Meluhha Cuneiform Records (CDLI / ORACC / BDTNS)",
+  "personal_names_count": 11,
+  "commodities_and_terms_count": 12,
+  "context_texts_count": 6,
+  "personal_names": [
+    {
+      "name_transliteration": "(...)ib-ra (damaged initial signs)",
+      "canonical_forms": [
+        "(...)ib-ra"
+      ],
+      "role_epithet": "*\"man of Meluhha\"* (listed among rebel kings/rulers subdued by Naram-Sin)",
+      "period_site": "Old Akkadian (Naram-Sin, c. 2254–2218 BCE); Mesopotamia",
+      "cdli_ids": [],
+      "bdtns_ids": [],
+      "museum_ids": [],
+      "cdli_museum_raw": "NOT_CONFIRMED_IN_SEARCH (Frayne, RIME 2 Naram-Sin inscription)",
+      "linguistic_classification": "Likely Meluhhan (Foreign) — non-Sumerian/non-Akkadian fragment; earliest named ruler/chief linked to Meluhha",
+      "is_likely_non_sumerian_meluhhan": true,
+      "is_semantic_calque": false,
+      "is_damaged": true,
+      "cuneiform_sign_count": null,
+      "syllable_count_min": 2,
+      "syllable_count_max": 2,
+      "has_syllable_reduplication": false,
+      "primary_source": "[Frayne, RIME 2; Possehl, 1996; Laursen & Steinkeller, 2017]",
+      "audit_status": "not_confirmed"
+    },
+    {
+      "name_transliteration": "Na-na-za (rev. 2015) / Na-na-sa₃ (rev. 2017, Ozaki/Englund)",
+      "canonical_forms": [
+        "Na-na-za",
+        "Na-na-sa₃"
+      ],
+      "role_epithet": "*\"Meluhhan, royal donated slave, bezoar shepherd\"* (lú me-luḫ-ḫa{ki}-me a-ru-a lugal sipad a-dara₄-me); receives 1 sila sesame oil",
+      "period_site": "Ur III (Šu-Suen year 6, month 12; c. 2031 BCE); Irisagrig / Urusagrig",
+      "cdli_ids": [
+        "CDLI:P453801",
+        "CDLI:P516366"
+      ],
+      "bdtns_ids": [
+        "BDTNS:192941"
+      ],
+      "museum_ids": [],
+      "cdli_museum_raw": "CDLI P453801 / BDTNS 192941 (Nisaba 15/2, 371); probable duplicate/same-text witness CDLI P516366 (CUSAS 40/2, 1582)",
+      "linguistic_classification": "Likely Meluhhan (Foreign) — distinctly non-Mesopotamian; explicitly flagged by Laursen & Steinkeller as 1 of only 2 secure Meluhhan personal names",
+      "is_likely_non_sumerian_meluhhan": true,
+      "is_semantic_calque": false,
+      "is_damaged": false,
+      "cuneiform_sign_count": 3,
+      "syllable_count_min": 3,
+      "syllable_count_max": 3,
+      "has_syllable_reduplication": true,
+      "primary_source": "[Owen, 2013; Laursen & Steinkeller, 2017, pp. 83–84; CDLI/BDTNS audit, 2026]",
+      "audit_status": "verified"
+    },
+    {
+      "name_transliteration": "Sa₆-ma-ar / Sab-ma-ar",
+      "canonical_forms": [
+        "Sa₆-ma-ar",
+        "Sab-ma-ar"
+      ],
+      "role_epithet": "*\"Meluhhan, royal donated slave, bezoar shepherd\"* (lú me-luḫ-ḫa{ki}-me a-ru-a lugal sipad a-dara₄-me); husband of A-li-a-hi",
+      "period_site": "Ur III (Šu-Suen year 6, month 12; c. 2031 BCE); Irisagrig / Urusagrig",
+      "cdli_ids": [
+        "CDLI:P453801",
+        "CDLI:P516366"
+      ],
+      "bdtns_ids": [
+        "BDTNS:192941"
+      ],
+      "museum_ids": [],
+      "cdli_museum_raw": "CDLI P453801 / BDTNS 192941 (Nisaba 15/2, 371); cf. CDLI P516366 (CUSAS 40/2, 1582)",
+      "linguistic_classification": "Likely Meluhhan (Foreign) — distinctly foreign name (note debate over SA₆ vs. Sab sign reading in cuneiform)",
+      "is_likely_non_sumerian_meluhhan": true,
+      "is_semantic_calque": false,
+      "is_damaged": false,
+      "cuneiform_sign_count": 3,
+      "syllable_count_min": 3,
+      "syllable_count_max": 3,
+      "has_syllable_reduplication": false,
+      "primary_source": "[Owen, 2013; Laursen & Steinkeller, 2017, pp. 83–84; CDLI/BDTNS]",
+      "audit_status": "verified"
+    },
+    {
+      "name_transliteration": "A-li-a-hi (*Alī-aḫī*)",
+      "canonical_forms": [
+        "A-li-a-hi"
+      ],
+      "role_epithet": "Wife (dam-a-ni) of Sa₆-ma-ar, receiving ½ sila sesame oil alongside the Meluhhan bezoar shepherds",
+      "period_site": "Ur III (Šu-Suen year 6); Irisagrig / Urusagrig",
+      "cdli_ids": [
+        "CDLI:P453801"
+      ],
+      "bdtns_ids": [
+        "BDTNS:192941"
+      ],
+      "museum_ids": [],
+      "cdli_museum_raw": "CDLI P453801 / BDTNS 192941 (Nisaba 15/2, 371)",
+      "linguistic_classification": "Sumerian-Akkadian (Akkadian: *\"Where is my brother?\"* — indicates native Babylonian wife of a Meluhhan slave)",
+      "is_likely_non_sumerian_meluhhan": false,
+      "is_semantic_calque": false,
+      "is_damaged": false,
+      "cuneiform_sign_count": 4,
+      "syllable_count_min": 4,
+      "syllable_count_max": 4,
+      "has_syllable_reduplication": false,
+      "primary_source": "[Laursen & Steinkeller, 2017, pp. 83–84; Stamm, *Akk. Namengebung*]",
+      "audit_status": "verified"
+    },
+    {
+      "name_transliteration": "Šu-ì-lí-šu (*Šū-ilīšu*)",
+      "canonical_forms": [
+        "Šu-ì-lí-šu"
+      ],
+      "role_epithet": "*\"Interpreter of the Meluhhan language\"* (eme-bal me-luḫ-ḫa{ki})",
+      "period_site": "Old Akkadian (c. 2340–2200 BCE; dealer purchase, unprovenanced Mesopotamia)",
+      "cdli_ids": [
+        "CDLI:P525331"
+      ],
+      "bdtns_ids": [],
+      "museum_ids": [
+        "Louvre AO 22310"
+      ],
+      "cdli_museum_raw": "CDLI P525331 (CDLI Seals 014339) / Louvre AO 22310 (de Clercq coll.; serpentine cylinder seal, 2.9 × 1.8 cm)",
+      "linguistic_classification": "Sumerian-Akkadian (standard Old Akkadian name *\"He-of-his-god\"*; proves bilingualism existed, not a Meluhhan ethnonym)",
+      "is_likely_non_sumerian_meluhhan": false,
+      "is_semantic_calque": false,
+      "is_damaged": false,
+      "cuneiform_sign_count": 4,
+      "syllable_count_min": 4,
+      "syllable_count_max": 4,
+      "has_syllable_reduplication": false,
+      "primary_source": "[Possehl, 2006; Parpola & Parpola, 1975; Laursen & Steinkeller, 2017; CDLI P525331]",
+      "audit_status": "verified"
+    },
+    {
+      "name_transliteration": "Lú-sún-zi-da (*Lu-sunzida*)",
+      "canonical_forms": [
+        "Lú-sún-zi-da"
+      ],
+      "role_epithet": "*\"Man of Meluhha\"* (lú me-luḫ-ḫa-ke₄); paid 10 shekels of silver to Ur-ur (son of Amar-lu-KU) as compensation for a broken tooth",
+      "period_site": "Old Akkadian; Southern Mesopotamia (unknown provenance)",
+      "cdli_ids": [
+        "CDLI:P212982"
+      ],
+      "bdtns_ids": [],
+      "museum_ids": [
+        "BM 86314"
+      ],
+      "cdli_museum_raw": "CDLI P212982 / BM 86314 (CT 50, pl. 33 no. 76; Acc. 1899,0610.44)",
+      "linguistic_classification": "Disputed / Semantic Calque — formally Sumerian (*\"Man of the just wild cow/buffalo cow\"*), but anomalous in Mesopotamia; Vidale (2004) & Parpola et al. (1977) argue it is a Sumerian translation of a Meluhhan bovid-theophoric name",
+      "is_likely_non_sumerian_meluhhan": false,
+      "is_semantic_calque": true,
+      "is_damaged": false,
+      "cuneiform_sign_count": 4,
+      "syllable_count_min": 4,
+      "syllable_count_max": 4,
+      "has_syllable_reduplication": false,
+      "primary_source": "[Parpola, Parpola & Brunswig, 1977; Potts, 1990; Vidale, 2004; Laursen, 2010; CDLI P212982 / eBL BM.86314]",
+      "audit_status": "verified"
+    },
+    {
+      "name_transliteration": "Ur-dLamma (*Ur-Lama*)",
+      "canonical_forms": [
+        "Ur-dLamma"
+      ],
+      "role_epithet": "*\"Son of Meluhha\"* (dumu me-luḫ-ḫa); high-volume grain & wool administrator/merchant sealing receipts in Lagash/Girsu",
+      "period_site": "Ur III (Šulgi 40 / c. 2058 BCE and adjacent years); Girsu / Lagash province",
+      "cdli_ids": [
+        "CDLI:P123177",
+        "CDLI:P202783"
+      ],
+      "bdtns_ids": [
+        "BDTNS:001512",
+        "BDTNS:054707"
+      ],
+      "museum_ids": [
+        "BM 026968",
+        "BM 14594"
+      ],
+      "cdli_museum_raw": "CDLI P123177 / BDTNS 001512 (OBTR 242); CDLI P202783 / BDTNS 054707 / BM 026968 (PPAC 5, 612); also UDT 64, CT 3 17 BM 14594, MVN 22 181",
+      "linguistic_classification": "Sumerian-Akkadian (ubiquitous Sumerian personal name *\"Servant of Lamma\"*; shows acculturated Meluhhan diaspora family)",
+      "is_likely_non_sumerian_meluhhan": false,
+      "is_semantic_calque": false,
+      "is_damaged": false,
+      "cuneiform_sign_count": 2,
+      "syllable_count_min": 2,
+      "syllable_count_max": 2,
+      "has_syllable_reduplication": false,
+      "primary_source": "[Parpola, Parpola & Brunswig, 1977; Laursen & Steinkeller, 2017; BDTNS]",
+      "audit_status": "verified"
+    },
+    {
+      "name_transliteration": "Me-luḫ-ḫa (personal name)",
+      "canonical_forms": [
+        "Me-luḫ-ḫa"
+      ],
+      "role_epithet": "*\"Meluhha, son of Ur-Nadu'a\"* (Me-luḫ-ḫa dumu Ur-dNa-du₃-a)",
+      "period_site": "Old Akkadian / Ur III; Girsu / Lagash",
+      "cdli_ids": [],
+      "bdtns_ids": [],
+      "museum_ids": [],
+      "cdli_museum_raw": "ITT 1, 1426:7–8 (CDLI P-num NOT_CONFIRMED_IN_SEARCH)",
+      "linguistic_classification": "Ethnonym-as-PN (toponym/ethnonym adopted as personal name in a Sumerian-named family)",
+      "is_likely_non_sumerian_meluhhan": false,
+      "is_semantic_calque": false,
+      "is_damaged": false,
+      "cuneiform_sign_count": 3,
+      "syllable_count_min": 3,
+      "syllable_count_max": 3,
+      "has_syllable_reduplication": false,
+      "primary_source": "[Thureau-Dangin, 1910 (ITT 1); Laursen & Steinkeller, 2017]",
+      "audit_status": "not_confirmed"
+    },
+    {
+      "name_transliteration": "Nin-an-na (*Nin-ana*)",
+      "canonical_forms": [
+        "Nin-an-na"
+      ],
+      "role_epithet": "Barley supplier/official *\"from the Meluhhan village\"* (é-duru₅ me-luḫ-ḫa) disbursing 42.2 gur barley to builders",
+      "period_site": "Ur III; Girsu / Lagash province",
+      "cdli_ids": [],
+      "bdtns_ids": [],
+      "museum_ids": [],
+      "cdli_museum_raw": "NOT_CONFIRMED_IN_SEARCH (studied in Parpola, Parpola & Brunswig, 1977)",
+      "linguistic_classification": "Sumerian-Akkadian (standard Sumerian personal name in the acculturated Meluhha village)",
+      "is_likely_non_sumerian_meluhhan": false,
+      "is_semantic_calque": false,
+      "is_damaged": false,
+      "cuneiform_sign_count": 3,
+      "syllable_count_min": 3,
+      "syllable_count_max": 3,
+      "has_syllable_reduplication": false,
+      "primary_source": "[Parpola, Parpola & Brunswig, 1977]",
+      "audit_status": "not_confirmed"
+    },
+    {
+      "name_transliteration": "Lú-dDumu-zi (son of Ur-kisal, gudu₄ of Inanna) & Ur-gišgigir",
+      "canonical_forms": [
+        "Lú-dDumu-zi",
+        "Ur-kisal",
+        "gudu₄",
+        "Ur-gišgigir"
+      ],
+      "role_epithet": "Officials disbursing barley rations *\"from the Meluhha village\"* (é-duru₅ me-luḫ-ḫa-ta) to temple troops (erin₂ eš₃ didli)",
+      "period_site": "Ur III (Šulgi year 42, month 9); Girsu",
+      "cdli_ids": [
+        "CDLI:P374962"
+      ],
+      "bdtns_ids": [
+        "BDTNS:167601"
+      ],
+      "museum_ids": [
+        "BM 094466A"
+      ],
+      "cdli_museum_raw": "CDLI P374962 / BDTNS 167601 / BM 094466A (Nisaba 18, 41)",
+      "linguistic_classification": "Sumerian-Akkadian (provincial Sumerian officials operating the Meluhha village granary)",
+      "is_likely_non_sumerian_meluhhan": false,
+      "is_semantic_calque": false,
+      "is_damaged": false,
+      "cuneiform_sign_count": 3,
+      "syllable_count_min": 1,
+      "syllable_count_max": 3,
+      "has_syllable_reduplication": false,
+      "primary_source": "[Anastasi, Pomponio & Altavilla, 2009; CDLI P374962]",
+      "audit_status": "verified"
+    },
+    {
+      "name_transliteration": "dUtu-illat (*Utu-illat*)",
+      "canonical_forms": [
+        "dUtu-illat"
+      ],
+      "role_epithet": "Royal messenger (sukkal) receiving garments *\"when he went to Meluhha\"* (u₄ me-luḫ-ḫa!?{ki}-šè ì-gen-na)",
+      "period_site": "Ur III (Šulgi year 41, month 4, day 28); Umma",
+      "cdli_ids": [
+        "CDLI:P320486"
+      ],
+      "bdtns_ids": [
+        "BDTNS:071710"
+      ],
+      "museum_ids": [
+        "BM 085060"
+      ],
+      "cdli_museum_raw": "CDLI P320486 / BDTNS 071710 / BM 085060 (CM 26, 136)",
+      "linguistic_classification": "Sumerian-Akkadian (Mesopotamian royal courier traveling on mission to Meluhha)",
+      "is_likely_non_sumerian_meluhhan": false,
+      "is_semantic_calque": false,
+      "is_damaged": false,
+      "cuneiform_sign_count": 2,
+      "syllable_count_min": 2,
+      "syllable_count_max": 2,
+      "has_syllable_reduplication": false,
+      "primary_source": "[CDLI P320486; BDTNS 071710]",
+      "audit_status": "verified"
+    }
+  ],
+  "commodities_and_terms": [
+    {
+      "term_sumerian_akkadian": "me-luḫ-ḫa{ki} (early var. me-laḫ-ḫa)",
+      "gloss_commodity": "Toponym: Meluhha (Greater Indus Valley / Makran-Sindh-Gujarat maritime sphere; shifted to Nubia/Meroe in 1st mill. BCE)",
+      "period": "Old Akkadian, Lagash II, Ur III, OB literary",
+      "candidate_etymology_status": "Contested — High Interest: Parpola (1994) derives from Proto-Dravidian *mēl-akam (*\"high abode/country\"*) and links to Vedic/Skt. *mleccha* (Pali *milakkha*). Alternative links to Sumerian má-laḫ₄ (*\"sailor\"*) or unidentifiable substrate remain debated.",
+      "primary_source": "[Parpola & Parpola, 1975; Parpola, 1994; Possehl, 1996; Laursen & Steinkeller, 2017]",
+      "audit_status": "verified"
+    },
+    {
+      "term_sumerian_akkadian": "pīru / pīri / pīruš (Akkadian; Ur III / OB / Hurrian-Elamite sphere)",
+      "gloss_commodity": "Elephant / ivory (elephant tooth)",
+      "period": "Old Babylonian / 2nd mill. BCE (trade rooted in 3rd mill.)",
+      "candidate_etymology_status": "Strongest Peer-Reviewed Loanword Candidate (Still Debated): Mukhopadhyay (2021, *HSSC*) derives from Proto-Dravidian *pīlu (*\"tooth/tusk/elephant\"* > Skt. *pīlu*, Old Persian *pīru*). Indo-Aryan/substrate counter-etymologies also proposed.",
+      "primary_source": "[Mukhopadhyay, 2021 (*Nature HSSC*); Southworth, 2005]",
+      "audit_status": "verified"
+    },
+    {
+      "term_sumerian_akkadian": "ì-giš / Sum. ì-lu, Akk. ellu (or šamaššammū)",
+      "gloss_commodity": "Sesame / clear pure sesame oil",
+      "period": "Ur III / Old Babylonian",
+      "candidate_etymology_status": "Disputed: Parpola & Southworth link Akk. *ellu* to Proto-Dravidian *eḷ / *eḷḷu (*\"sesame\"*); Assyriologists note Akk. *ellu* is natively Semitic (*\"pure, bright\"*). Witzel proposes Para-Munda *jar-tila (*\"wild sesame\"*).",
+      "primary_source": "[Parpola, 1994; Witzel, 1999; Southworth, 2005]",
+      "audit_status": "verified"
+    },
+    {
+      "term_sumerian_akkadian": "na₄gug (me-luḫ-ḫa)",
+      "gloss_commodity": "Carnelian (including long perforated beads, na₄gug-gíd-da)",
+      "period": "Sargonic, Lagash II (Gudea), Ur III, OB lexical (Ur₅-ra)",
+      "candidate_etymology_status": "Disputed: Generally treated as native Sumerian (gug), though Levitt compares Dravidian *kempu / Brahui xīsun (*\"red\"*). Archaeologically, etched & long-barrel carnelian beads at Ur/Kish are securely Harappan exports.",
+      "primary_source": "[Veldhuis, 1997; Levitt, *Studia Orientalia*; Possehl, 1996]",
+      "audit_status": "verified"
+    },
+    {
+      "term_sumerian_akkadian": "gišesi (me-luḫ-ḫa) / Akk. *ušû*",
+      "gloss_commodity": "Ebony / black hardwood (likely *Dalbergia sissoo* or *Diospyros*)",
+      "period": "Lagash II (Gudea Statue B), Ur III, OB lexical",
+      "candidate_etymology_status": "No Secure Substrate Etymology: Standard Sumerian/Akkadian trade term for black Meluhhan hardwood.",
+      "primary_source": "[Edzard, 1997 (Q001541); Veldhuis, 1997; Possehl, 1996]",
+      "audit_status": "verified"
+    },
+    {
+      "term_sumerian_akkadian": "gišmes (me-luḫ-ḫa) / gišab-ba (me-luḫ-ḫa)",
+      "gloss_commodity": "Exotic Meluhhan woods (rosewood/sissoo mes, mangrove/coastal timber ab-ba)",
+      "period": "Ur III (CDLI P137823 = BM 130460, attesting mes wood), Early OB (CDLI P390701, attesting gišab-ba me-luḫ-ḫa), *Enki and Ninhursag*",
+      "candidate_etymology_status": "Uncertain / Local Sumerian Taxa Extended to Imports: Mentioned explicitly as loaded on má gal-gal (*\"great ships\"*) of Meluhha.",
+      "primary_source": "[CDLI P137823 (mes), P390701 (gišab-ba me-luḫ-ḫa); Michalowski, *CKU*]",
+      "audit_status": "verified"
+    },
+    {
+      "term_sumerian_akkadian": "dar-me-luḫ-ḫa{mušen} (*ḫāja* bird in *Enki and the World Order*)",
+      "gloss_commodity": "Exotic Meluhhan bird (francolin / peacock / junglefowl)",
+      "period": "Ur III / Old Babylonian literary & lexical",
+      "candidate_etymology_status": "Disputed: dar (*\"francolin/multicolored bird\"*) is Sumerian; literary epithet *ḫāja* (*\"its cry is 'haja'\"*) is onomatopoeic (often linked to peacock).",
+      "primary_source": "[Leemans, 1968; Possehl, 1996; ePSD2/ORACC]",
+      "audit_status": "verified"
+    },
+    {
+      "term_sumerian_akkadian": "ur-gi₇ gùn-a / su₄ me-luḫ-ḫa",
+      "gloss_commodity": "Speckled or red \"dog\" of Meluhha (dhole / Asiatic wild dog or hound)",
+      "period": "Ur III (Ibbi-Suen, tribute via Marhaši)",
+      "candidate_etymology_status": "Native Sumerian Descriptive Term (no Meluhhan loanword embedded).",
+      "primary_source": "[Laursen & Steinkeller, 2017; Frayne, RIME 3/2]",
+      "audit_status": "verified"
+    },
+    {
+      "term_sumerian_akkadian": "guškin (sahar-ba)",
+      "gloss_commodity": "Gold dust (from Meluhha)",
+      "period": "Lagash II (Gudea), Ur III",
+      "candidate_etymology_status": "Standard Sumerian (guškin); speculative Brahui xīsun link (Levitt) is not mainstream-accepted.",
+      "primary_source": "[Edzard, 1997; Possehl, 1996; Levitt]",
+      "audit_status": "verified"
+    },
+    {
+      "term_sumerian_akkadian": "a-dara₄",
+      "gloss_commodity": "Bezoar goat / wild goat hybrid (*Capra aegagrus* / *Capra falconeri* markhor)",
+      "period": "Ur III (CDLI P453801, Irisagrig royal park)",
+      "candidate_etymology_status": "Native Sumerian (dara₄), but herded exclusively by Meluhhan specialists (Na-na-za & Sa₆-ma-ar), reflecting Baluchistan/Indus ecological familiarity.",
+      "primary_source": "[Steinkeller, 1995; Laursen & Steinkeller, 2017]",
+      "audit_status": "verified"
+    },
+    {
+      "term_sumerian_akkadian": "ma-gi₄-lum / má-gí-lum",
+      "gloss_commodity": "Magilum-boat (large seagoing Meluhhan vessel)",
+      "period": "Ur III / OB literary (*Enki and the World Order*)",
+      "candidate_etymology_status": "Possible Foreign/Maritime Loanword: Explicitly associated with Meluhhan maritime transport; etymology unresolved.",
+      "primary_source": "[Possehl, 1996; Kramer]",
+      "audit_status": "verified"
+    },
+    {
+      "term_sumerian_akkadian": "maṇi (cf. Amarna/Near Eastern *mani* / *maninnu* necklace/bead)",
+      "gloss_commodity": "Gemstone / eye-bead / amulet",
+      "period": "2nd mill. BCE Near East & Vedic Sanskrit",
+      "candidate_etymology_status": "Proposed Indus/Dravidian Loanword (Contested): Mukhopadhyay (2025 preprint) links Near Eastern necklace/bead terminology to Proto-Dravidian / Indus *maṇi*.",
+      "primary_source": "[Mukhopadhyay, 2025 (Preprint)]",
+      "audit_status": "verified"
+    }
+  ],
+  "context_texts": [
+    {
+      "label": "Sargon of Akkad (CDLI P461937 / RIME 2.01.01.11)",
+      "cdli_ids": [
+        "CDLI:P461937"
+      ],
+      "oracc_ids": [],
+      "museum_ids": [],
+      "summary": "Boasts of mooring the ships of Meluhha, Magan, and Dilmun at the quay of Agade.",
+      "audit_status": "verified"
+    },
+    {
+      "label": "Gudea of Lagash, Statue B (CDLI P232275 / ORACC Q001541 / Louvre AO 00002)",
+      "cdli_ids": [
+        "CDLI:P232275"
+      ],
+      "oracc_ids": [
+        "ORACC:Q001541"
+      ],
+      "museum_ids": [
+        "Louvre AO 00002"
+      ],
+      "summary": "Records importing carnelian, gold dust, and ebony/exotic timber from Meluhha.",
+      "audit_status": "verified"
+    },
+    {
+      "label": "Gu'abba & the Meluhha Village (CDLI P108484 / CT 5, pl. 36–37 / BM 017751; CDLI P116633 / MVN 12, 371; CDLI P130369 / STA 19)",
+      "cdli_ids": [
+        "CDLI:P108484",
+        "CDLI:P116633",
+        "CDLI:P130369"
+      ],
+      "oracc_ids": [],
+      "museum_ids": [
+        "BM 017751"
+      ],
+      "summary": "P108484 explicitly lists i3-dub e2-duru5-me-luh-ha{ki} (*\"granary of the Meluhha village\"*) within the summary sza3 gu2-ab-ba{ki} (*\"in Gu'abba\"*), confirming the settlement sat in the Gu'abba coastal/port district of Lagash. *(Note: Laursen & Steinkeller 2017 critique Vermaak 2008's over-reading of MVN 7, 420 = ITT 4, 8024 as equating the two names directly, while P108484 shows administrative subordination of the village granary under Gu'abba.)*",
+      "audit_status": "verified"
+    },
+    {
+      "label": "***Curse of Agade* (`CDLI P469679` / `Q000375`):** Literary ",
+      "cdli_ids": [
+        "CDLI:P469679"
+      ],
+      "oracc_ids": [
+        "ORACC:Q000375"
+      ],
+      "museum_ids": [],
+      "summary": "***Curse of Agade* (CDLI P469679 / Q000375):** Literary text calling Meluhhans *\"the people of the black land\"* (me-luḫ-ḫa{ki} lú kur ge₆-ga-ke₄) bringing exotic wares.",
+      "audit_status": "verified"
+    },
+    {
+      "label": "Ibbi-Suen (RIME 3/2, CDLI P-num NOT_CONFIRMED_IN_SEARCH)",
+      "cdli_ids": [],
+      "oracc_ids": [],
+      "museum_ids": [],
+      "summary": "Dedicated a replica of a speckled/red Meluhha dog (ur-gi₇ — possibly dhole or exotic hound) brought as tribute via Marhaši.",
+      "audit_status": "not_confirmed"
+    },
+    {
+      "label": "Ur III / Early Old Babylonian Timber & Craft Archives (CDLI P137823 = UET 3, 1498 / BM 130460; CDLI P390701)",
+      "cdli_ids": [
+        "CDLI:P137823",
+        "CDLI:P390701"
+      ],
+      "oracc_ids": [],
+      "museum_ids": [
+        "BM 130460"
+      ],
+      "summary": "CDLI P137823 (Ur III craft archive) records gišmes timber alongside Meluhha luxury items and ivory/bird figurines entering royal workshops (not ab-ba wood), whereas CDLI P390701 (Early Old Babylonian) specifically attests gišab-ba me-luḫ-ḫa wood.",
+      "audit_status": "verified"
+    }
+  ]
+}

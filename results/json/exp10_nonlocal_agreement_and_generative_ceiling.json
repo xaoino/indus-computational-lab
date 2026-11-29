@@ -1,0 +1,4099 @@
+{
+  "metadata": {
+    "experiment": "exp10_nonlocal_agreement_and_generative_ceiling",
+    "timestamp_utc": "2026-11-28T11:44:28.262759+00:00",
+    "seed": 20261310,
+    "n_perm": 2000,
+    "q_fdr": 0.01,
+    "runtime_seconds": 858.6386041000078
+  },
+  "corpus_counts": {
+    "Raw_ICIT": {
+      "total_dedup": 1132,
+      "n_L_ge_3": 940,
+      "n_L_eq_3": 177
+    },
+    "HYB": {
+      "total_dedup": 1128,
+      "n_L_ge_3": 937,
+      "n_L_eq_3": 175
+    },
+    "HYB2": {
+      "total_dedup": 1118,
+      "n_L_ge_3": 927,
+      "n_L_eq_3": 175
+    },
+    "Raw_M77": {
+      "total_dedup": 1318,
+      "n_L_ge_3": 1144,
+      "n_L_eq_3": 216
+    },
+    "M77_projected_SEAL_S": {
+      "total_dedup": 351,
+      "n_L_ge_3": 253,
+      "n_L_eq_3": 76
+    },
+    "Raw_ICIT_preNL": {
+      "total_dedup": 1137,
+      "n_L_ge_3": 943,
+      "n_L_eq_3": 177
+    }
+  },
+  "exp10a": {
+    "Raw_ICIT": {
+      "note_unique_3grams": "Every L=3 sequence in globally deduplicated SEAL:S is already a unique 3-gram.",
+      "primary": {
+        "n_L3_total": 177,
+        "n_L3_retained": 52,
+        "n_pivot_cells": 9,
+        "status": "OK",
+        "obs_cmi_bits": 1.623010631511679,
+        "null_mean_bits": 1.6492606315116787,
+        "null_sd_bits": 0.025005731591497844,
+        "excess_cmi_bits": -0.026249999999999662,
+        "z_score": -1.049759328334344,
+        "p_perm": 0.5797101449275363,
+        "top_pivot_cells": [
+          {
+            "pivot_token": "ICIT:740",
+            "count": 7,
+            "cell_mi_bits": 2.807354922057604,
+            "weighted_contribution_bits": 0.37791316258467744,
+            "cell_null_mean_bits": 2.807354922057605,
+            "cell_excess_bits": -8.881784197001252e-16,
+            "cell_z_score": 0.0,
+            "cell_p_perm": 1.0
+          },
+          {
+            "pivot_token": "ICIT:140",
+            "count": 5,
+            "cell_mi_bits": 2.321928094887362,
+            "weighted_contribution_bits": 0.22326231681609254,
+            "cell_null_mean_bits": 2.3219280948873626,
+            "cell_excess_bits": -4.440892098500626e-16,
+            "cell_z_score": 0.0,
+            "cell_p_perm": 1.0
+          },
+          {
+            "pivot_token": "ICIT:390",
+            "count": 7,
+            "cell_mi_bits": 1.5566567074628228,
+            "weighted_contribution_bits": 0.20954994138922614,
+            "cell_null_mean_bits": 1.6396567074628225,
+            "cell_excess_bits": -0.08299999999999974,
+            "cell_z_score": -0.6398775429005017,
+            "cell_p_perm": 1.0
+          },
+          {
+            "pivot_token": "ICIT:002",
+            "count": 6,
+            "cell_mi_bits": 1.792481250360578,
+            "weighted_contribution_bits": 0.2068247596569898,
+            "cell_null_mean_bits": 1.7924812503605774,
+            "cell_excess_bits": 6.661338147750939e-16,
+            "cell_z_score": 0.0,
+            "cell_p_perm": 1.0
+          },
+          {
+            "pivot_token": "ICIT:032",
+            "count": 5,
+            "cell_mi_bits": 1.921928094887362,
+            "weighted_contribution_bits": 0.18480077835455405,
+            "cell_null_mean_bits": 1.9219280948873625,
+            "cell_excess_bits": -4.440892098500626e-16,
+            "cell_z_score": 0.0,
+            "cell_p_perm": 1.0
+          },
+          {
+            "pivot_token": "ICIT:003",
+            "count": 6,
+            "cell_mi_bits": 1.4591479170272448,
+            "weighted_contribution_bits": 0.16836322119545133,
+            "cell_null_mean_bits": 1.4591479170272448,
+            "cell_excess_bits": 0.0,
+            "cell_z_score": 0.0,
+            "cell_p_perm": 1.0
+          },
+          {
+            "pivot_token": "ICIT:861",
+            "count": 5,
+            "cell_mi_bits": 1.5219280948873621,
+            "weighted_contribution_bits": 0.1463392398930156,
+            "cell_null_mean_bits": 1.521928094887362,
+            "cell_excess_bits": 2.220446049250313e-16,
+            "cell_z_score": 0.0,
+            "cell_p_perm": 1.0
+          },
+          {
+            "pivot_token": "ICIT:220",
+            "count": 6,
+            "cell_mi_bits": 0.9182958340544894,
+            "weighted_contribution_bits": 0.10595721162167186,
+            "cell_null_mean_bits": 1.0489625007211563,
+            "cell_excess_bits": -0.13066666666666682,
+            "cell_z_score": -0.8029550685469672,
+            "cell_p_perm": 1.0
+          },
+          {
+            "pivot_token": "ICIT:760",
+            "count": 5,
+            "cell_mi_bits": 0.0,
+            "weighted_contribution_bits": 0.0,
+            "cell_null_mean_bits": 0.0,
+            "cell_excess_bits": 0.0,
+            "cell_z_score": 0.0,
+            "cell_p_perm": 1.0
+          }
+        ],
+        "q_BH": 0.9501499250374812,
+        "verdict": "FALSIFIED / NULL"
+      },
+      "bigram_template_collapse_sensitivity": {
+        "n_L3_total": 147,
+        "n_L3_retained": 15,
+        "n_pivot_cells": 3,
+        "status": "OK",
+        "obs_cmi_bits": 2.004935594743131,
+        "null_mean_bits": 2.004935594743131,
+        "null_sd_bits": 0.0,
+        "excess_cmi_bits": 0.0,
+        "z_score": 0.0,
+        "p_perm": 1.0,
+        "top_pivot_cells": [
+          {
+            "pivot_token": "ICIT:140",
+            "count": 5,
+            "cell_mi_bits": 2.321928094887362,
+            "weighted_contribution_bits": 0.7739760316291207,
+            "cell_null_mean_bits": 2.3219280948873626,
+            "cell_excess_bits": -4.440892098500626e-16,
+            "cell_z_score": 0.0,
+            "cell_p_perm": 1.0
+          },
+          {
+            "pivot_token": "ICIT:740",
+            "count": 5,
+            "cell_mi_bits": 2.321928094887362,
+            "weighted_contribution_bits": 0.7739760316291207,
+            "cell_null_mean_bits": 2.3219280948873626,
+            "cell_excess_bits": -4.440892098500626e-16,
+            "cell_z_score": 0.0,
+            "cell_p_perm": 1.0
+          },
+          {
+            "pivot_token": "ICIT:003",
+            "count": 5,
+            "cell_mi_bits": 1.3709505944546685,
+            "weighted_contribution_bits": 0.45698353148488946,
+            "cell_null_mean_bits": 1.370950594454669,
+            "cell_excess_bits": -4.440892098500626e-16,
+            "cell_z_score": 0.0,
+            "cell_p_perm": 1.0
+          }
+        ],
+        "n_recurring_ge3grams_freq3": 160,
+        "n_bigrams_in_recurring_ge3grams": 154,
+        "n_L3_collapsed_out": 30,
+        "verdict": "FALSIFIED / NULL"
+      }
+    },
+    "HYB": {
+      "note_unique_3grams": "Every L=3 sequence in globally deduplicated SEAL:S is already a unique 3-gram.",
+      "primary": {
+        "n_L3_total": 175,
+        "n_L3_retained": 57,
+        "n_pivot_cells": 10,
+        "status": "OK",
+        "obs_cmi_bits": 1.6492314616323531,
+        "null_mean_bits": 1.6736525142639316,
+        "null_sd_bits": 0.023077585361932298,
+        "excess_cmi_bits": -0.024421052631578455,
+        "z_score": -1.0582152442977106,
+        "p_perm": 0.5857071464267866,
+        "top_pivot_cells": [
+          {
+            "pivot_token": "HYB:740",
+            "count": 7,
+            "cell_mi_bits": 2.807354922057604,
+            "weighted_contribution_bits": 0.3447628851649689,
+            "cell_null_mean_bits": 2.807354922057605,
+            "cell_excess_bits": -8.881784197001252e-16,
+            "cell_z_score": 0.0,
+            "cell_p_perm": 1.0
+          },
+          {
+            "pivot_token": "HYB:140",
+            "count": 5,
+            "cell_mi_bits": 2.321928094887362,
+            "weighted_contribution_bits": 0.20367790306029493,
+            "cell_null_mean_bits": 2.3219280948873626,
+            "cell_excess_bits": -4.440892098500626e-16,
+            "cell_z_score": 0.0,
+            "cell_p_perm": 1.0
+          },
+          {
+            "pivot_token": "HYB:390",
+            "count": 7,
+            "cell_mi_bits": 1.5566567074628228,
+            "weighted_contribution_bits": 0.19116836758315367,
+            "cell_null_mean_bits": 1.6415138503199656,
+            "cell_excess_bits": -0.08485714285714274,
+            "cell_z_score": -0.6499808510145753,
+            "cell_p_perm": 1.0
+          },
+          {
+            "pivot_token": "HYB:002",
+            "count": 6,
+            "cell_mi_bits": 1.792481250360578,
+            "weighted_contribution_bits": 0.18868223688006083,
+            "cell_null_mean_bits": 1.7924812503605774,
+            "cell_excess_bits": 6.661338147750939e-16,
+            "cell_z_score": 0.0,
+            "cell_p_perm": 1.0
+          },
+          {
+            "pivot_token": "HYB:032",
+            "count": 5,
+            "cell_mi_bits": 1.921928094887362,
+            "weighted_contribution_bits": 0.1685901837620493,
+            "cell_null_mean_bits": 1.9219280948873625,
+            "cell_excess_bits": -4.440892098500626e-16,
+            "cell_z_score": 0.0,
+            "cell_p_perm": 1.0
+          },
+          {
+            "pivot_token": "HYB:803",
+            "count": 5,
+            "cell_mi_bits": 1.921928094887362,
+            "weighted_contribution_bits": 0.1685901837620493,
+            "cell_null_mean_bits": 1.9219280948873625,
+            "cell_excess_bits": -4.440892098500626e-16,
+            "cell_z_score": 0.0,
+            "cell_p_perm": 1.0
+          },
+          {
+            "pivot_token": "HYB:003",
+            "count": 6,
+            "cell_mi_bits": 1.4591479170272448,
+            "weighted_contribution_bits": 0.15359451758181522,
+            "cell_null_mean_bits": 1.4591479170272448,
+            "cell_excess_bits": 0.0,
+            "cell_z_score": 0.0,
+            "cell_p_perm": 1.0
+          },
+          {
+            "pivot_token": "HYB:861",
+            "count": 5,
+            "cell_mi_bits": 1.5219280948873621,
+            "weighted_contribution_bits": 0.13350246446380368,
+            "cell_null_mean_bits": 1.521928094887362,
+            "cell_excess_bits": 2.220446049250313e-16,
+            "cell_z_score": 0.0,
+            "cell_p_perm": 1.0
+          },
+          {
+            "pivot_token": "HYB:220",
+            "count": 6,
+            "cell_mi_bits": 0.9182958340544894,
+            "weighted_contribution_bits": 0.09666271937415678,
+            "cell_null_mean_bits": 1.0512958340544896,
+            "cell_excess_bits": -0.13300000000000012,
+            "cell_z_score": -0.8147966070224575,
+            "cell_p_perm": 1.0
+          },
+          {
+            "pivot_token": "HYB:760",
+            "count": 5,
+            "cell_mi_bits": 0.0,
+            "weighted_contribution_bits": 0.0,
+            "cell_null_mean_bits": 0.0,
+            "cell_excess_bits": 0.0,
+            "cell_z_score": 0.0,
+            "cell_p_perm": 1.0
+          }
+        ],
+        "q_BH": 0.9501499250374812,
+        "verdict": "FALSIFIED / NULL"
+      },
+      "bigram_template_collapse_sensitivity": {
+        "n_L3_total": 146,
+        "n_L3_retained": 15,
+        "n_pivot_cells": 3,
+        "status": "OK",
+        "obs_cmi_bits": 2.004935594743131,
+        "null_mean_bits": 2.004935594743131,
+        "null_sd_bits": 0.0,
+        "excess_cmi_bits": 0.0,
+        "z_score": 0.0,
+        "p_perm": 1.0,
+        "top_pivot_cells": [
+          {
+            "pivot_token": "HYB:140",
+            "count": 5,
+            "cell_mi_bits": 2.321928094887362,
+            "weighted_contribution_bits": 0.7739760316291207,
+            "cell_null_mean_bits": 2.3219280948873626,
+            "cell_excess_bits": -4.440892098500626e-16,
+            "cell_z_score": 0.0,
+            "cell_p_perm": 1.0
+          },
+          {
+            "pivot_token": "HYB:740",
+            "count": 5,
+            "cell_mi_bits": 2.321928094887362,
+            "weighted_contribution_bits": 0.7739760316291207,
+            "cell_null_mean_bits": 2.3219280948873626,
+            "cell_excess_bits": -4.440892098500626e-16,
+            "cell_z_score": 0.0,
+            "cell_p_perm": 1.0
+          },
+          {
+            "pivot_token": "HYB:003",
+            "count": 5,
+            "cell_mi_bits": 1.3709505944546685,
+            "weighted_contribution_bits": 0.45698353148488946,
+            "cell_null_mean_bits": 1.370950594454669,
+            "cell_excess_bits": -4.440892098500626e-16,
+            "cell_z_score": 0.0,
+            "cell_p_perm": 1.0
+          }
+        ],
+        "n_recurring_ge3grams_freq3": 174,
+        "n_bigrams_in_recurring_ge3grams": 157,
+        "n_L3_collapsed_out": 29,
+        "verdict": "FALSIFIED / NULL"
+      }
+    },
+    "HYB2": {
+      "note_unique_3grams": "Every L=3 sequence in globally deduplicated SEAL:S is already a unique 3-gram.",
+      "primary": {
+        "n_L3_total": 175,
+        "n_L3_retained": 58,
+        "n_pivot_cells": 10,
+        "status": "OK",
+        "obs_cmi_bits": 1.5845918593609354,
+        "null_mean_bits": 1.6082297903954177,
+        "null_sd_bits": 0.02301810666073447,
+        "excess_cmi_bits": -0.023637931034482307,
+        "z_score": -1.0269276870979647,
+        "p_perm": 0.5707146426786607,
+        "top_pivot_cells": [
+          {
+            "pivot_token": "HYB2:740",
+            "count": 7,
+            "cell_mi_bits": 2.807354922057604,
+            "weighted_contribution_bits": 0.3388186974897109,
+            "cell_null_mean_bits": 2.807354922057605,
+            "cell_excess_bits": -8.881784197001252e-16,
+            "cell_z_score": 0.0,
+            "cell_p_perm": 1.0
+          },
+          {
+            "pivot_token": "HYB2:140",
+            "count": 5,
+            "cell_mi_bits": 2.321928094887362,
+            "weighted_contribution_bits": 0.20016621507649676,
+            "cell_null_mean_bits": 2.3219280948873626,
+            "cell_excess_bits": -4.440892098500626e-16,
+            "cell_z_score": 0.0,
+            "cell_p_perm": 1.0
+          },
+          {
+            "pivot_token": "HYB2:390",
+            "count": 7,
+            "cell_mi_bits": 1.5566567074628228,
+            "weighted_contribution_bits": 0.1878723612455131,
+            "cell_null_mean_bits": 1.6377995646056798,
+            "cell_excess_bits": -0.08114285714285696,
+            "cell_z_score": -0.6298000037255759,
+            "cell_p_perm": 1.0
+          },
+          {
+            "pivot_token": "HYB2:032",
+            "count": 5,
+            "cell_mi_bits": 1.921928094887362,
+            "weighted_contribution_bits": 0.1656834564558071,
+            "cell_null_mean_bits": 1.9219280948873625,
+            "cell_excess_bits": -4.440892098500626e-16,
+            "cell_z_score": 0.0,
+            "cell_p_perm": 1.0
+          },
+          {
+            "pivot_token": "HYB2:803",
+            "count": 5,
+            "cell_mi_bits": 1.921928094887362,
+            "weighted_contribution_bits": 0.1656834564558071,
+            "cell_null_mean_bits": 1.9219280948873625,
+            "cell_excess_bits": -4.440892098500626e-16,
+            "cell_z_score": 0.0,
+            "cell_p_perm": 1.0
+          },
+          {
+            "pivot_token": "HYB2:003",
+            "count": 6,
+            "cell_mi_bits": 1.4591479170272448,
+            "weighted_contribution_bits": 0.15094633624419773,
+            "cell_null_mean_bits": 1.4591479170272448,
+            "cell_excess_bits": 0.0,
+            "cell_z_score": 0.0,
+            "cell_p_perm": 1.0
+          },
+          {
+            "pivot_token": "HYB2:817",
+            "count": 6,
+            "cell_mi_bits": 1.4591479170272448,
+            "weighted_contribution_bits": 0.15094633624419773,
+            "cell_null_mean_bits": 1.4591479170272448,
+            "cell_excess_bits": 0.0,
+            "cell_z_score": 0.0,
+            "cell_p_perm": 1.0
+          },
+          {
+            "pivot_token": "HYB2:002",
+            "count": 6,
+            "cell_mi_bits": 1.2516291673878228,
+            "weighted_contribution_bits": 0.12947887938494718,
+            "cell_null_mean_bits": 1.2516291673878226,
+            "cell_excess_bits": 2.220446049250313e-16,
+            "cell_z_score": 0.0,
+            "cell_p_perm": 1.0
+          },
+          {
+            "pivot_token": "HYB2:220",
+            "count": 6,
+            "cell_mi_bits": 0.9182958340544894,
+            "weighted_contribution_bits": 0.09499612076425752,
+            "cell_null_mean_bits": 1.052129167387823,
+            "cell_excess_bits": -0.13383333333333358,
+            "cell_z_score": -0.8190505333048359,
+            "cell_p_perm": 1.0
+          },
+          {
+            "pivot_token": "HYB2:760",
+            "count": 5,
+            "cell_mi_bits": 0.0,
+            "weighted_contribution_bits": 0.0,
+            "cell_null_mean_bits": 0.0,
+            "cell_excess_bits": 0.0,
+            "cell_z_score": 0.0,
+            "cell_p_perm": 1.0
+          }
+        ],
+        "q_BH": 0.9501499250374812,
+        "verdict": "FALSIFIED / NULL"
+      },
+      "bigram_template_collapse_sensitivity": {
+        "n_L3_total": 143,
+        "n_L3_retained": 15,
+        "n_pivot_cells": 3,
+        "status": "OK",
+        "obs_cmi_bits": 2.004935594743131,
+        "null_mean_bits": 2.004935594743131,
+        "null_sd_bits": 0.0,
+        "excess_cmi_bits": 0.0,
+        "z_score": 0.0,
+        "p_perm": 1.0,
+        "top_pivot_cells": [
+          {
+            "pivot_token": "HYB2:140",
+            "count": 5,
+            "cell_mi_bits": 2.321928094887362,
+            "weighted_contribution_bits": 0.7739760316291207,
+            "cell_null_mean_bits": 2.3219280948873626,
+            "cell_excess_bits": -4.440892098500626e-16,
+            "cell_z_score": 0.0,
+            "cell_p_perm": 1.0
+          },
+          {
+            "pivot_token": "HYB2:740",
+            "count": 5,
+            "cell_mi_bits": 2.321928094887362,
+            "weighted_contribution_bits": 0.7739760316291207,
+            "cell_null_mean_bits": 2.3219280948873626,
+            "cell_excess_bits": -4.440892098500626e-16,
+            "cell_z_score": 0.0,
+            "cell_p_perm": 1.0
+          },
+          {
+            "pivot_token": "HYB2:003",
+            "count": 5,
+            "cell_mi_bits": 1.3709505944546685,
+            "weighted_contribution_bits": 0.45698353148488946,
+            "cell_null_mean_bits": 1.370950594454669,
+            "cell_excess_bits": -4.440892098500626e-16,
+            "cell_z_score": 0.0,
+            "cell_p_perm": 1.0
+          }
+        ],
+        "n_recurring_ge3grams_freq3": 165,
+        "n_bigrams_in_recurring_ge3grams": 157,
+        "n_L3_collapsed_out": 32,
+        "verdict": "FALSIFIED / NULL"
+      }
+    },
+    "Raw_M77": {
+      "note_unique_3grams": "Every L=3 sequence in globally deduplicated SEAL:S is already a unique 3-gram.",
+      "primary": {
+        "n_L3_total": 216,
+        "n_L3_retained": 67,
+        "n_pivot_cells": 9,
+        "status": "OK",
+        "obs_cmi_bits": 1.5439094686003594,
+        "null_mean_bits": 1.579372155167523,
+        "null_sd_bits": 0.02699233821143957,
+        "excess_cmi_bits": -0.03546268656716367,
+        "z_score": -1.3138056543813719,
+        "p_perm": 0.760119940029985,
+        "top_pivot_cells": [
+          {
+            "pivot_token": "M77:342",
+            "count": 12,
+            "cell_mi_bits": 2.8553885422075336,
+            "weighted_contribution_bits": 0.5114128732312,
+            "cell_null_mean_bits": 2.869555208874201,
+            "cell_excess_bits": -0.014166666666667549,
+            "cell_z_score": -0.3047887380849229,
+            "cell_p_perm": 1.0
+          },
+          {
+            "pivot_token": "M77:087",
+            "count": 6,
+            "cell_mi_bits": 2.2516291673878226,
+            "weighted_contribution_bits": 0.201638432900402,
+            "cell_null_mean_bits": 2.251629167387822,
+            "cell_excess_bits": 4.440892098500626e-16,
+            "cell_z_score": 0.0,
+            "cell_p_perm": 1.0
+          },
+          {
+            "pivot_token": "M77:099",
+            "count": 9,
+            "cell_mi_bits": 1.4466166676282082,
+            "weighted_contribution_bits": 0.19432164192020707,
+            "cell_null_mean_bits": 1.446616667628208,
+            "cell_excess_bits": 2.220446049250313e-16,
+            "cell_z_score": 0.0,
+            "cell_p_perm": 1.0
+          },
+          {
+            "pivot_token": "M77:059",
+            "count": 8,
+            "cell_mi_bits": 1.4056390622295665,
+            "weighted_contribution_bits": 0.1678374999677094,
+            "cell_null_mean_bits": 1.5165140622295672,
+            "cell_excess_bits": -0.11087500000000072,
+            "cell_z_score": -0.7530940687719135,
+            "cell_p_perm": 1.0
+          },
+          {
+            "pivot_token": "M77:267",
+            "count": 7,
+            "cell_mi_bits": 1.4488156357251845,
+            "weighted_contribution_bits": 0.1513687977623327,
+            "cell_null_mean_bits": 1.448815635725185,
+            "cell_excess_bits": -4.440892098500626e-16,
+            "cell_z_score": 0.0,
+            "cell_p_perm": 1.0
+          },
+          {
+            "pivot_token": "M77:245",
+            "count": 7,
+            "cell_mi_bits": 1.1631013500108989,
+            "weighted_contribution_bits": 0.12151805149367599,
+            "cell_null_mean_bits": 1.241101350010899,
+            "cell_excess_bits": -0.07800000000000007,
+            "cell_z_score": -0.6127934549519216,
+            "cell_p_perm": 1.0
+          },
+          {
+            "pivot_token": "M77:162",
+            "count": 5,
+            "cell_mi_bits": 1.5219280948873621,
+            "weighted_contribution_bits": 0.11357672349905687,
+            "cell_null_mean_bits": 1.521928094887362,
+            "cell_excess_bits": 2.220446049250313e-16,
+            "cell_z_score": 0.0,
+            "cell_p_perm": 1.0
+          },
+          {
+            "pivot_token": "M77:008",
+            "count": 6,
+            "cell_mi_bits": 0.9182958340544894,
+            "weighted_contribution_bits": 0.08223544782577517,
+            "cell_null_mean_bits": 1.0471291673878227,
+            "cell_excess_bits": -0.12883333333333324,
+            "cell_z_score": -0.7937202593110175,
+            "cell_p_perm": 1.0
+          },
+          {
+            "pivot_token": "M77:347",
+            "count": 7,
+            "cell_mi_bits": 0.0,
+            "weighted_contribution_bits": 0.0,
+            "cell_null_mean_bits": 0.0,
+            "cell_excess_bits": 0.0,
+            "cell_z_score": 0.0,
+            "cell_p_perm": 1.0
+          }
+        ],
+        "q_BH": 0.9501499250374812,
+        "verdict": "FALSIFIED / NULL"
+      },
+      "bigram_template_collapse_sensitivity": {
+        "n_L3_total": 170,
+        "n_L3_retained": 25,
+        "n_pivot_cells": 4,
+        "status": "OK",
+        "obs_cmi_bits": 2.0397487383876385,
+        "null_mean_bits": 2.0651487383876383,
+        "null_sd_bits": 0.0372403007506653,
+        "excess_cmi_bits": -0.025399999999999867,
+        "z_score": -0.6820567903052205,
+        "p_perm": 1.0,
+        "top_pivot_cells": [
+          {
+            "pivot_token": "M77:342",
+            "count": 9,
+            "cell_mi_bits": 3.169925001442312,
+            "weighted_contribution_bits": 1.1411730005192324,
+            "cell_null_mean_bits": 3.1699250014423113,
+            "cell_excess_bits": 8.881784197001252e-16,
+            "cell_z_score": 0.0,
+            "cell_p_perm": 1.0
+          },
+          {
+            "pivot_token": "M77:087",
+            "count": 5,
+            "cell_mi_bits": 2.321928094887362,
+            "weighted_contribution_bits": 0.46438561897747244,
+            "cell_null_mean_bits": 2.3219280948873626,
+            "cell_excess_bits": -4.440892098500626e-16,
+            "cell_z_score": 0.0,
+            "cell_p_perm": 1.0
+          },
+          {
+            "pivot_token": "M77:267",
+            "count": 6,
+            "cell_mi_bits": 1.0,
+            "weighted_contribution_bits": 0.24,
+            "cell_null_mean_bits": 1.0,
+            "cell_excess_bits": 0.0,
+            "cell_z_score": 0.0,
+            "cell_p_perm": 1.0
+          },
+          {
+            "pivot_token": "M77:245",
+            "count": 5,
+            "cell_mi_bits": 0.9709505944546685,
+            "weighted_contribution_bits": 0.1941901188909337,
+            "cell_null_mean_bits": 1.0979505944546686,
+            "cell_excess_bits": -0.1270000000000001,
+            "cell_z_score": -0.6820567903052251,
+            "cell_p_perm": 1.0
+          }
+        ],
+        "n_recurring_ge3grams_freq3": 242,
+        "n_bigrams_in_recurring_ge3grams": 213,
+        "n_L3_collapsed_out": 46,
+        "verdict": "FALSIFIED / NULL"
+      }
+    },
+    "M77_projected_SEAL_S": {
+      "note_unique_3grams": "Every L=3 sequence in globally deduplicated SEAL:S is already a unique 3-gram.",
+      "primary": {
+        "n_L3_total": 76,
+        "n_L3_retained": 16,
+        "n_pivot_cells": 3,
+        "status": "OK",
+        "obs_cmi_bits": 1.873385528189818,
+        "null_mean_bits": 1.8733855281898182,
+        "null_sd_bits": 2.220446049250313e-16,
+        "excess_cmi_bits": -2.220446049250313e-16,
+        "z_score": 0.0,
+        "p_perm": 1.0,
+        "top_pivot_cells": [
+          {
+            "pivot_token": "M77:342",
+            "count": 6,
+            "cell_mi_bits": 2.584962500721156,
+            "weighted_contribution_bits": 0.9693609377704335,
+            "cell_null_mean_bits": 2.584962500721155,
+            "cell_excess_bits": 8.881784197001252e-16,
+            "cell_z_score": 0.0,
+            "cell_p_perm": 1.0
+          },
+          {
+            "pivot_token": "M77:387",
+            "count": 5,
+            "cell_mi_bits": 1.921928094887362,
+            "weighted_contribution_bits": 0.6006025296523007,
+            "cell_null_mean_bits": 1.9219280948873625,
+            "cell_excess_bits": -4.440892098500626e-16,
+            "cell_z_score": 0.0,
+            "cell_p_perm": 1.0
+          },
+          {
+            "pivot_token": "M77:267",
+            "count": 5,
+            "cell_mi_bits": 0.9709505944546685,
+            "weighted_contribution_bits": 0.3034220607670839,
+            "cell_null_mean_bits": 0.9709505944546687,
+            "cell_excess_bits": -2.220446049250313e-16,
+            "cell_z_score": 0.0,
+            "cell_p_perm": 1.0
+          }
+        ],
+        "q_BH": 1.0,
+        "verdict": "FALSIFIED / NULL"
+      },
+      "bigram_template_collapse_sensitivity": {
+        "n_L3_total": 72,
+        "n_L3_retained": 16,
+        "n_pivot_cells": 3,
+        "status": "OK",
+        "obs_cmi_bits": 1.873385528189818,
+        "null_mean_bits": 1.8733855281898182,
+        "null_sd_bits": 2.220446049250313e-16,
+        "excess_cmi_bits": -2.220446049250313e-16,
+        "z_score": 0.0,
+        "p_perm": 1.0,
+        "top_pivot_cells": [
+          {
+            "pivot_token": "M77:342",
+            "count": 6,
+            "cell_mi_bits": 2.584962500721156,
+            "weighted_contribution_bits": 0.9693609377704335,
+            "cell_null_mean_bits": 2.584962500721155,
+            "cell_excess_bits": 8.881784197001252e-16,
+            "cell_z_score": 0.0,
+            "cell_p_perm": 1.0
+          },
+          {
+            "pivot_token": "M77:387",
+            "count": 5,
+            "cell_mi_bits": 1.921928094887362,
+            "weighted_contribution_bits": 0.6006025296523007,
+            "cell_null_mean_bits": 1.9219280948873625,
+            "cell_excess_bits": -4.440892098500626e-16,
+            "cell_z_score": 0.0,
+            "cell_p_perm": 1.0
+          },
+          {
+            "pivot_token": "M77:267",
+            "count": 5,
+            "cell_mi_bits": 0.9709505944546685,
+            "weighted_contribution_bits": 0.3034220607670839,
+            "cell_null_mean_bits": 0.9709505944546687,
+            "cell_excess_bits": -2.220446049250313e-16,
+            "cell_z_score": 0.0,
+            "cell_p_perm": 1.0
+          }
+        ],
+        "n_recurring_ge3grams_freq3": 20,
+        "n_bigrams_in_recurring_ge3grams": 33,
+        "n_L3_collapsed_out": 4,
+        "verdict": "FALSIFIED / NULL"
+      }
+    },
+    "Raw_ICIT_preNL": {
+      "note_unique_3grams": "Every L=3 sequence in globally deduplicated SEAL:S is already a unique 3-gram.",
+      "primary": {
+        "n_L3_total": 177,
+        "n_L3_retained": 52,
+        "n_pivot_cells": 9,
+        "status": "OK",
+        "obs_cmi_bits": 1.623010631511679,
+        "null_mean_bits": 1.6491644776655248,
+        "null_sd_bits": 0.025616655085148748,
+        "excess_cmi_bits": -0.02615384615384575,
+        "z_score": -1.020970383014933,
+        "p_perm": 0.567216391804098,
+        "top_pivot_cells": [
+          {
+            "pivot_token": "ICIT:740",
+            "count": 7,
+            "cell_mi_bits": 2.807354922057604,
+            "weighted_contribution_bits": 0.37791316258467744,
+            "cell_null_mean_bits": 2.807354922057605,
+            "cell_excess_bits": -8.881784197001252e-16,
+            "cell_z_score": 0.0,
+            "cell_p_perm": 1.0
+          },
+          {
+            "pivot_token": "ICIT:140",
+            "count": 5,
+            "cell_mi_bits": 2.321928094887362,
+            "weighted_contribution_bits": 0.22326231681609254,
+            "cell_null_mean_bits": 2.3219280948873626,
+            "cell_excess_bits": -4.440892098500626e-16,
+            "cell_z_score": 0.0,
+            "cell_p_perm": 1.0
+          },
+          {
+            "pivot_token": "ICIT:390",
+            "count": 7,
+            "cell_mi_bits": 1.5566567074628228,
+            "weighted_contribution_bits": 0.20954994138922614,
+            "cell_null_mean_bits": 1.6365138503199654,
+            "cell_excess_bits": -0.07985714285714263,
+            "cell_z_score": -0.622836296346951,
+            "cell_p_perm": 1.0
+          },
+          {
+            "pivot_token": "ICIT:002",
+            "count": 6,
+            "cell_mi_bits": 1.792481250360578,
+            "weighted_contribution_bits": 0.2068247596569898,
+            "cell_null_mean_bits": 1.7924812503605774,
+            "cell_excess_bits": 6.661338147750939e-16,
+            "cell_z_score": 0.0,
+            "cell_p_perm": 1.0
+          },
+          {
+            "pivot_token": "ICIT:032",
+            "count": 5,
+            "cell_mi_bits": 1.921928094887362,
+            "weighted_contribution_bits": 0.18480077835455405,
+            "cell_null_mean_bits": 1.9219280948873625,
+            "cell_excess_bits": -4.440892098500626e-16,
+            "cell_z_score": 0.0,
+            "cell_p_perm": 1.0
+          },
+          {
+            "pivot_token": "ICIT:003",
+            "count": 6,
+            "cell_mi_bits": 1.4591479170272448,
+            "weighted_contribution_bits": 0.16836322119545133,
+            "cell_null_mean_bits": 1.4591479170272448,
+            "cell_excess_bits": 0.0,
+            "cell_z_score": 0.0,
+            "cell_p_perm": 1.0
+          },
+          {
+            "pivot_token": "ICIT:861",
+            "count": 5,
+            "cell_mi_bits": 1.5219280948873621,
+            "weighted_contribution_bits": 0.1463392398930156,
+            "cell_null_mean_bits": 1.521928094887362,
+            "cell_excess_bits": 2.220446049250313e-16,
+            "cell_z_score": 0.0,
+            "cell_p_perm": 1.0
+          },
+          {
+            "pivot_token": "ICIT:220",
+            "count": 6,
+            "cell_mi_bits": 0.9182958340544894,
+            "weighted_contribution_bits": 0.10595721162167186,
+            "cell_null_mean_bits": 1.0517958340544895,
+            "cell_excess_bits": -0.13350000000000006,
+            "cell_z_score": -0.8173473643000716,
+            "cell_p_perm": 1.0
+          },
+          {
+            "pivot_token": "ICIT:760",
+            "count": 5,
+            "cell_mi_bits": 0.0,
+            "weighted_contribution_bits": 0.0,
+            "cell_null_mean_bits": 0.0,
+            "cell_excess_bits": 0.0,
+            "cell_z_score": 0.0,
+            "cell_p_perm": 1.0
+          }
+        ],
+        "q_BH": 0.567216391804098,
+        "verdict": "FALSIFIED / NULL"
+      },
+      "bigram_template_collapse_sensitivity": {
+        "n_L3_total": 147,
+        "n_L3_retained": 15,
+        "n_pivot_cells": 3,
+        "status": "OK",
+        "obs_cmi_bits": 2.004935594743131,
+        "null_mean_bits": 2.004935594743131,
+        "null_sd_bits": 0.0,
+        "excess_cmi_bits": 0.0,
+        "z_score": 0.0,
+        "p_perm": 1.0,
+        "top_pivot_cells": [
+          {
+            "pivot_token": "ICIT:140",
+            "count": 5,
+            "cell_mi_bits": 2.321928094887362,
+            "weighted_contribution_bits": 0.7739760316291207,
+            "cell_null_mean_bits": 2.3219280948873626,
+            "cell_excess_bits": -4.440892098500626e-16,
+            "cell_z_score": 0.0,
+            "cell_p_perm": 1.0
+          },
+          {
+            "pivot_token": "ICIT:740",
+            "count": 5,
+            "cell_mi_bits": 2.321928094887362,
+            "weighted_contribution_bits": 0.7739760316291207,
+            "cell_null_mean_bits": 2.3219280948873626,
+            "cell_excess_bits": -4.440892098500626e-16,
+            "cell_z_score": 0.0,
+            "cell_p_perm": 1.0
+          },
+          {
+            "pivot_token": "ICIT:003",
+            "count": 5,
+            "cell_mi_bits": 1.3709505944546685,
+            "weighted_contribution_bits": 0.45698353148488946,
+            "cell_null_mean_bits": 1.370950594454669,
+            "cell_excess_bits": -4.440892098500626e-16,
+            "cell_z_score": 0.0,
+            "cell_p_perm": 1.0
+          }
+        ],
+        "n_recurring_ge3grams_freq3": 160,
+        "n_bigrams_in_recurring_ge3grams": 154,
+        "n_L3_collapsed_out": 30,
+        "verdict": "FALSIFIED / NULL"
+      }
+    }
+  },
+  "exp10b": {
+    "Raw_ICIT": {
+      "full_dedup": {
+        "n_sequences": 940,
+        "vocab_size": 443,
+        "length_counts": {
+          "3": 177,
+          "4": 171,
+          "5": 239,
+          "6": 160,
+          "7": 102,
+          "8": 38,
+          "9": 33,
+          "10": 13,
+          "11": 4,
+          "12": 1,
+          "13": 2
+        },
+        "block_segmentation_meta": {
+          "n_blocks_3plus_freq3": 160,
+          "n_bigrams_freq3": 265,
+          "median_pmi_freq3": 2.4907597313354035,
+          "n_blocks_2_high_pmi": 132,
+          "n_total_multitoken_blocks": 292
+        },
+        "null2_diagnostics": {
+          "total_drawn": 2248715,
+          "total_accepted_unique": 1880000,
+          "rejection_rate": 0.16396697669557947,
+          "fallback_sequences_filled": 0,
+          "lengths_hitting_fallback": []
+        },
+        "null3_diagnostics": {
+          "total_block_steps": 9194370,
+          "fallback_block_steps": 0,
+          "fallback_step_rate": 0.0,
+          "total_drawn": 2347374,
+          "total_accepted_unique": 1880000,
+          "rejection_rate": 0.19910504248577343,
+          "unique_fallback_sequences_filled": 0
+        },
+        "exact_cell_perm_meta": {
+          "n_triplets": 3017,
+          "n_cells": 1419,
+          "n_cells_ge2": 491,
+          "n_triplets_ge2": 2089
+        },
+        "metrics": {
+          "I_bnd": {
+            "obs_bits": 2.4099209258160945,
+            "Null1_slot_emblem": {
+              "obs_bits": 2.4099209258160945,
+              "null_mean_bits": 2.3477593650835877,
+              "null_sd_bits": 0.024558346155115693,
+              "excess_bits": 0.06216156073250678,
+              "z_score": 2.5311786200862736,
+              "p_perm": 0.0074962518740629685,
+              "q_BH": 0.012181409295352323,
+              "verdict": "FALSIFIED / NULL"
+            },
+            "Null2_markov1_unique": {
+              "obs_bits": 2.4099209258160945,
+              "null_mean_bits": 2.054880533208989,
+              "null_sd_bits": 0.05588197541561894,
+              "excess_bits": 0.35504039260710574,
+              "z_score": 6.353397315798403,
+              "p_perm": 0.0004997501249375312,
+              "raw_nonunique_null2_mean_bits": 2.0873312900446472,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            },
+            "Null3_modular_block_unique": {
+              "obs_bits": 2.4099209258160945,
+              "null_mean_bits": 2.2721135477870584,
+              "null_sd_bits": 0.059525610324783526,
+              "excess_bits": 0.1378073780290361,
+              "z_score": 2.3150939112951843,
+              "p_perm": 0.009495252373813094,
+              "q_BH": 0.015053448885313443,
+              "verdict": "FALSIFIED / NULL"
+            }
+          },
+          "I_bnd_class": {
+            "obs_bits": 2.3730265757403326,
+            "Null1_slot_emblem": {
+              "obs_bits": 2.3730265757403326,
+              "null_mean_bits": 2.4009038893562047,
+              "null_sd_bits": 0.026398956865064185,
+              "excess_bits": -0.02787731361587209,
+              "z_score": -1.0560005745061969,
+              "p_perm": 0.8525737131434283,
+              "q_BH": 0.9637789800751798,
+              "verdict": "FALSIFIED / NULL"
+            },
+            "Null2_markov1_unique": {
+              "obs_bits": 2.3730265757403326,
+              "null_mean_bits": 2.0664096302721537,
+              "null_sd_bits": 0.05387838234568642,
+              "excess_bits": 0.30661694546817886,
+              "z_score": 5.6909085261860515,
+              "p_perm": 0.0004997501249375312,
+              "raw_nonunique_null2_mean_bits": 2.0784988727129377,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            },
+            "Null3_modular_block_unique": {
+              "obs_bits": 2.3730265757403326,
+              "null_mean_bits": 2.2838911193220666,
+              "null_sd_bits": 0.05653339497848733,
+              "excess_bits": 0.08913545641826603,
+              "z_score": 1.5766867787116763,
+              "p_perm": 0.057971014492753624,
+              "q_BH": 0.08191556395715185,
+              "verdict": "FALSIFIED / NULL"
+            }
+          },
+          "MI_skip2": {
+            "obs_bits": 3.037473973005946,
+            "Null1_slot_emblem": {
+              "obs_bits": 3.037473973005946,
+              "null_mean_bits": 2.9290041906221758,
+              "null_sd_bits": 0.010744420529357106,
+              "excess_bits": 0.10846978238377014,
+              "z_score": 10.095452061597634,
+              "p_perm": 0.0004997501249375312,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            },
+            "Null2_markov1_unique": {
+              "obs_bits": 3.037473973005946,
+              "null_mean_bits": 2.7268900231899114,
+              "null_sd_bits": 0.041741336244641776,
+              "excess_bits": 0.31058394981603454,
+              "z_score": 7.440680576101666,
+              "p_perm": 0.0004997501249375312,
+              "raw_nonunique_null2_mean_bits": 2.765675286860021,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            },
+            "Null3_modular_block_unique": {
+              "obs_bits": 3.037473973005946,
+              "null_mean_bits": 2.97872590696894,
+              "null_sd_bits": 0.041219316649196876,
+              "excess_bits": 0.05874806603700611,
+              "z_score": 1.4252557007917006,
+              "p_perm": 0.08045977011494253,
+              "q_BH": 0.10783268159734566,
+              "verdict": "FALSIFIED / NULL"
+            }
+          },
+          "CMI_markov1": {
+            "obs_bits": 0.8719313219221253,
+            "Null1_slot_emblem": {
+              "obs_bits": 0.8719313219221253,
+              "null_mean_bits": 1.3306099985635256,
+              "null_sd_bits": 0.017055079130024083,
+              "excess_bits": -0.4586786766414003,
+              "z_score": -26.89396356032929,
+              "p_perm": 1.0,
+              "q_BH": 1.0,
+              "verdict": "FALSIFIED / NULL"
+            },
+            "Null2_markov1_unique": {
+              "obs_bits": 0.8719313219221253,
+              "null_mean_bits": 0.4550579964181999,
+              "null_sd_bits": 0.01497171341795016,
+              "excess_bits": 0.4168733255039254,
+              "z_score": 27.84406259100044,
+              "p_perm": 0.0004997501249375312,
+              "raw_nonunique_null2_mean_bits": 0.4399546573815292,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            },
+            "Null3_modular_block_unique": {
+              "obs_bits": 0.8719313219221253,
+              "null_mean_bits": 0.727957907136295,
+              "null_sd_bits": 0.017116778053970133,
+              "excess_bits": 0.14397341478583026,
+              "z_score": 8.411245056276027,
+              "p_perm": 0.0004997501249375312,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            },
+            "ExactCellPerm_CMI_markov1": {
+              "obs_bits": 0.8719313219221253,
+              "null_mean_bits": 0.8420976712391346,
+              "null_sd_bits": 0.004728804820100829,
+              "excess_bits": 0.02983365068299071,
+              "z_score": 6.308919868330405,
+              "p_perm": 0.0004997501249375312,
+              "n_triplets": 3017,
+              "n_cells": 1419,
+              "n_cells_ge2": 491,
+              "n_triplets_ge2": 2089,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            }
+          }
+        }
+      },
+      "template_collapsed": {
+        "n_sequences": 561,
+        "vocab_size": 409,
+        "length_counts": {
+          "3": 152,
+          "4": 116,
+          "5": 137,
+          "6": 75,
+          "7": 46,
+          "8": 14,
+          "9": 13,
+          "10": 5,
+          "11": 1,
+          "12": 1,
+          "13": 1
+        },
+        "block_segmentation_meta": {
+          "n_blocks_3plus_freq3": 0,
+          "n_bigrams_freq3": 110,
+          "median_pmi_freq3": 2.5992662975018366,
+          "n_blocks_2_high_pmi": 55,
+          "n_total_multitoken_blocks": 55
+        },
+        "null2_diagnostics": {
+          "total_drawn": 1410068,
+          "total_accepted_unique": 1122000,
+          "rejection_rate": 0.20429369363746996,
+          "fallback_sequences_filled": 0,
+          "lengths_hitting_fallback": []
+        },
+        "null3_diagnostics": {
+          "total_block_steps": 7435130,
+          "fallback_block_steps": 0,
+          "fallback_step_rate": 0.0,
+          "total_drawn": 1285345,
+          "total_accepted_unique": 1122000,
+          "rejection_rate": 0.12708261206135318,
+          "unique_fallback_sequences_filled": 0
+        },
+        "exact_cell_perm_meta": {
+          "n_triplets": 1570,
+          "n_cells": 973,
+          "n_cells_ge2": 251,
+          "n_triplets_ge2": 848
+        },
+        "metrics": {
+          "I_bnd": {
+            "obs_bits": 3.0950247066962255,
+            "Null1_slot_emblem": {
+              "obs_bits": 3.0950247066962255,
+              "null_mean_bits": 3.060157777455301,
+              "null_sd_bits": 0.024287824964260598,
+              "excess_bits": 0.034866929240924716,
+              "z_score": 1.435572320379911,
+              "p_perm": 0.08295852073963018,
+              "q_BH": 0.1100470173076727,
+              "verdict": "FALSIFIED / NULL"
+            },
+            "Null2_markov1_unique": {
+              "obs_bits": 3.0950247066962255,
+              "null_mean_bits": 2.6219976275717856,
+              "null_sd_bits": 0.06847976937508456,
+              "excess_bits": 0.47302707912444,
+              "z_score": 6.907544862388869,
+              "p_perm": 0.0004997501249375312,
+              "raw_nonunique_null2_mean_bits": 2.676924743711278,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            },
+            "Null3_modular_block_unique": {
+              "obs_bits": 3.0950247066962255,
+              "null_mean_bits": 2.772228123225056,
+              "null_sd_bits": 0.08222539072818814,
+              "excess_bits": 0.32279658347116946,
+              "z_score": 3.925753111204247,
+              "p_perm": 0.0004997501249375312,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            }
+          },
+          "I_bnd_class": {
+            "obs_bits": 2.9135673861584626,
+            "Null1_slot_emblem": {
+              "obs_bits": 2.9135673861584626,
+              "null_mean_bits": 2.922746528391616,
+              "null_sd_bits": 0.032089376418390075,
+              "excess_bits": -0.009179142233153303,
+              "z_score": -0.28604925547549237,
+              "p_perm": 0.624687656171914,
+              "q_BH": 0.7450403238747598,
+              "verdict": "FALSIFIED / NULL"
+            },
+            "Null2_markov1_unique": {
+              "obs_bits": 2.9135673861584626,
+              "null_mean_bits": 2.4840845018890967,
+              "null_sd_bits": 0.06350219136704215,
+              "excess_bits": 0.42948288426936587,
+              "z_score": 6.7632765897314995,
+              "p_perm": 0.0004997501249375312,
+              "raw_nonunique_null2_mean_bits": 2.504635143729142,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            },
+            "Null3_modular_block_unique": {
+              "obs_bits": 2.9135673861584626,
+              "null_mean_bits": 2.6424790614114473,
+              "null_sd_bits": 0.07541312584667677,
+              "excess_bits": 0.2710883247470153,
+              "z_score": 3.5947100946083026,
+              "p_perm": 0.0004997501249375312,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            }
+          },
+          "MI_skip2": {
+            "obs_bits": 3.441406971639623,
+            "Null1_slot_emblem": {
+              "obs_bits": 3.441406971639623,
+              "null_mean_bits": 3.412541909578009,
+              "null_sd_bits": 0.011237619881099569,
+              "excess_bits": 0.02886506206161421,
+              "z_score": 2.5686099340450235,
+              "p_perm": 0.005997001499250375,
+              "q_BH": 0.009995002498750623,
+              "verdict": "BEATS_NULL"
+            },
+            "Null2_markov1_unique": {
+              "obs_bits": 3.441406971639623,
+              "null_mean_bits": 3.0344704779585654,
+              "null_sd_bits": 0.05032126111407183,
+              "excess_bits": 0.4069364936810578,
+              "z_score": 8.08677057513692,
+              "p_perm": 0.0004997501249375312,
+              "raw_nonunique_null2_mean_bits": 3.0683335202670525,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            },
+            "Null3_modular_block_unique": {
+              "obs_bits": 3.441406971639623,
+              "null_mean_bits": 3.2078513956537154,
+              "null_sd_bits": 0.05534432397084366,
+              "excess_bits": 0.23355557598590782,
+              "z_score": 4.22004569265222,
+              "p_perm": 0.0004997501249375312,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            }
+          },
+          "CMI_markov1": {
+            "obs_bits": 0.7892179826653574,
+            "Null1_slot_emblem": {
+              "obs_bits": 0.7892179826653574,
+              "null_mean_bits": 0.9614671545463243,
+              "null_sd_bits": 0.01589723825061757,
+              "excess_bits": -0.1722491718809669,
+              "z_score": -10.83516326329672,
+              "p_perm": 1.0,
+              "q_BH": 1.0,
+              "verdict": "FALSIFIED / NULL"
+            },
+            "Null2_markov1_unique": {
+              "obs_bits": 0.7892179826653574,
+              "null_mean_bits": 0.38643609018790287,
+              "null_sd_bits": 0.01753222287601573,
+              "excess_bits": 0.4027818924774545,
+              "z_score": 22.97380630658446,
+              "p_perm": 0.0004997501249375312,
+              "raw_nonunique_null2_mean_bits": 0.3637190873319906,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            },
+            "Null3_modular_block_unique": {
+              "obs_bits": 0.7892179826653574,
+              "null_mean_bits": 0.560659426551073,
+              "null_sd_bits": 0.022290381216049867,
+              "excess_bits": 0.22855855611428433,
+              "z_score": 10.253685385591972,
+              "p_perm": 0.0004997501249375312,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            },
+            "ExactCellPerm_CMI_markov1": {
+              "obs_bits": 0.7892179826653574,
+              "null_mean_bits": 0.7918574731112172,
+              "null_sd_bits": 0.0016257971452987507,
+              "excess_bits": -0.002639490445859871,
+              "z_score": -1.6235054007151968,
+              "p_perm": 1.0,
+              "n_triplets": 1570,
+              "n_cells": 973,
+              "n_cells_ge2": 251,
+              "n_triplets_ge2": 848,
+              "q_BH": 1.0,
+              "verdict": "FALSIFIED / NULL"
+            }
+          }
+        },
+        "n_full_ge3": 940,
+        "n_collapsed_out": 379,
+        "collapse_order_sensitivity": {
+          "reversed": {
+            "n_kept": 571,
+            "n_collapsed": 369,
+            "obs_bits": 0.8248356557204183,
+            "null_mean_bits": 0.8307947571437098,
+            "excess_bits": -0.00595910142329148,
+            "z_score": -2.5024536838511415,
+            "p_perm": 1.0,
+            "n_triplets": 1559,
+            "n_cells": 925,
+            "n_cells_ge2": 255,
+            "n_triplets_ge2": 889
+          },
+          "lex_sorted": {
+            "n_kept": 576,
+            "n_collapsed": 364,
+            "obs_bits": 0.8047574958648644,
+            "null_mean_bits": 0.8081958260356422,
+            "excess_bits": -0.0034383301707777703,
+            "z_score": -1.8709373435146273,
+            "p_perm": 0.9525237381309345,
+            "n_triplets": 1581,
+            "n_cells": 967,
+            "n_cells_ge2": 259,
+            "n_triplets_ge2": 873
+          }
+        }
+      }
+    },
+    "HYB": {
+      "full_dedup": {
+        "n_sequences": 937,
+        "vocab_size": 437,
+        "length_counts": {
+          "3": 175,
+          "4": 170,
+          "5": 239,
+          "6": 160,
+          "7": 102,
+          "8": 38,
+          "9": 33,
+          "10": 13,
+          "11": 4,
+          "12": 1,
+          "13": 2
+        },
+        "block_segmentation_meta": {
+          "n_blocks_3plus_freq3": 174,
+          "n_bigrams_freq3": 271,
+          "median_pmi_freq3": 2.48820531931453,
+          "n_blocks_2_high_pmi": 135,
+          "n_total_multitoken_blocks": 309
+        },
+        "null2_diagnostics": {
+          "total_drawn": 2233977,
+          "total_accepted_unique": 1874000,
+          "rejection_rate": 0.16113729013324662,
+          "fallback_sequences_filled": 0,
+          "lengths_hitting_fallback": []
+        },
+        "null3_diagnostics": {
+          "total_block_steps": 8975770,
+          "fallback_block_steps": 0,
+          "fallback_step_rate": 0.0,
+          "total_drawn": 2355874,
+          "total_accepted_unique": 1874000,
+          "rejection_rate": 0.20454149924826204,
+          "unique_fallback_sequences_filled": 0
+        },
+        "exact_cell_perm_meta": {
+          "n_triplets": 3013,
+          "n_cells": 1396,
+          "n_cells_ge2": 491,
+          "n_triplets_ge2": 2108
+        },
+        "metrics": {
+          "I_bnd": {
+            "obs_bits": 2.386134361676725,
+            "Null1_slot_emblem": {
+              "obs_bits": 2.386134361676725,
+              "null_mean_bits": 2.323703077588023,
+              "null_sd_bits": 0.024820870705328246,
+              "excess_bits": 0.06243128408870202,
+              "z_score": 2.5152737319283496,
+              "p_perm": 0.00849575212393803,
+              "q_BH": 0.013635157729777086,
+              "verdict": "FALSIFIED / NULL"
+            },
+            "Null2_markov1_unique": {
+              "obs_bits": 2.386134361676725,
+              "null_mean_bits": 2.036396112779849,
+              "null_sd_bits": 0.05562146189039331,
+              "excess_bits": 0.3497382488968763,
+              "z_score": 6.287829140234833,
+              "p_perm": 0.0004997501249375312,
+              "raw_nonunique_null2_mean_bits": 2.0728131285297895,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            },
+            "Null3_modular_block_unique": {
+              "obs_bits": 2.386134361676725,
+              "null_mean_bits": 2.2560930915039954,
+              "null_sd_bits": 0.061012789226041225,
+              "excess_bits": 0.13004127017272982,
+              "z_score": 2.1313772378271496,
+              "p_perm": 0.02148925537231384,
+              "q_BH": 0.031745490890918174,
+              "verdict": "FALSIFIED / NULL"
+            }
+          },
+          "I_bnd_class": {
+            "obs_bits": 2.3535099583684755,
+            "Null1_slot_emblem": {
+              "obs_bits": 2.3535099583684755,
+              "null_mean_bits": 2.3862582169763566,
+              "null_sd_bits": 0.02664685338017836,
+              "excess_bits": -0.03274825860788111,
+              "z_score": -1.2289728224436949,
+              "p_perm": 0.8895552223888056,
+              "q_BH": 0.9969153354357304,
+              "verdict": "FALSIFIED / NULL"
+            },
+            "Null2_markov1_unique": {
+              "obs_bits": 2.3535099583684755,
+              "null_mean_bits": 2.0546766993875853,
+              "null_sd_bits": 0.053363070685432036,
+              "excess_bits": 0.2988332589808902,
+              "z_score": 5.60000118326157,
+              "p_perm": 0.0004997501249375312,
+              "raw_nonunique_null2_mean_bits": 2.069574672298535,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            },
+            "Null3_modular_block_unique": {
+              "obs_bits": 2.3535099583684755,
+              "null_mean_bits": 2.265995623803101,
+              "null_sd_bits": 0.05895299244709771,
+              "excess_bits": 0.08751433456537461,
+              "z_score": 1.4844765453408801,
+              "p_perm": 0.062468765617191405,
+              "q_BH": 0.08639297372590302,
+              "verdict": "FALSIFIED / NULL"
+            }
+          },
+          "MI_skip2": {
+            "obs_bits": 3.000018538624928,
+            "Null1_slot_emblem": {
+              "obs_bits": 3.000018538624928,
+              "null_mean_bits": 2.8853889224801015,
+              "null_sd_bits": 0.010787723896154719,
+              "excess_bits": 0.11462961614482658,
+              "z_score": 10.62593159115671,
+              "p_perm": 0.0004997501249375312,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            },
+            "Null2_markov1_unique": {
+              "obs_bits": 3.000018538624928,
+              "null_mean_bits": 2.6975590797041304,
+              "null_sd_bits": 0.04194505258508408,
+              "excess_bits": 0.3024594589207976,
+              "z_score": 7.210849439448648,
+              "p_perm": 0.0004997501249375312,
+              "raw_nonunique_null2_mean_bits": 2.735176694136693,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            },
+            "Null3_modular_block_unique": {
+              "obs_bits": 3.000018538624928,
+              "null_mean_bits": 2.9505181323835448,
+              "null_sd_bits": 0.03998958335437047,
+              "excess_bits": 0.0495004062413833,
+              "z_score": 1.2378325075990917,
+              "p_perm": 0.10844577711144428,
+              "q_BH": 0.13958367350977977,
+              "verdict": "FALSIFIED / NULL"
+            }
+          },
+          "CMI_markov1": {
+            "obs_bits": 0.8697089544407022,
+            "Null1_slot_emblem": {
+              "obs_bits": 0.8697089544407022,
+              "null_mean_bits": 1.345041627180094,
+              "null_sd_bits": 0.016753724142604284,
+              "excess_bits": -0.47533267273939184,
+              "z_score": -28.371761925495314,
+              "p_perm": 1.0,
+              "q_BH": 1.0,
+              "verdict": "FALSIFIED / NULL"
+            },
+            "Null2_markov1_unique": {
+              "obs_bits": 0.8697089544407022,
+              "null_mean_bits": 0.45597937297596225,
+              "null_sd_bits": 0.014459979325558843,
+              "excess_bits": 0.4137295814647399,
+              "z_score": 28.612045159252002,
+              "p_perm": 0.0004997501249375312,
+              "raw_nonunique_null2_mean_bits": 0.440556339895674,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            },
+            "Null3_modular_block_unique": {
+              "obs_bits": 0.8697089544407022,
+              "null_mean_bits": 0.729540928767314,
+              "null_sd_bits": 0.017202290286198407,
+              "excess_bits": 0.14016802567338815,
+              "z_score": 8.148218832572924,
+              "p_perm": 0.0004997501249375312,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            },
+            "ExactCellPerm_CMI_markov1": {
+              "obs_bits": 0.8697089544407022,
+              "null_mean_bits": 0.8394677961600385,
+              "null_sd_bits": 0.004709395968371623,
+              "excess_bits": 0.03024115828066365,
+              "z_score": 6.4214516009619365,
+              "p_perm": 0.0004997501249375312,
+              "n_triplets": 3013,
+              "n_cells": 1396,
+              "n_cells_ge2": 491,
+              "n_triplets_ge2": 2108,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            }
+          }
+        }
+      },
+      "template_collapsed": {
+        "n_sequences": 554,
+        "vocab_size": 398,
+        "length_counts": {
+          "3": 151,
+          "4": 116,
+          "5": 136,
+          "6": 73,
+          "7": 46,
+          "8": 15,
+          "9": 11,
+          "10": 4,
+          "12": 1,
+          "13": 1
+        },
+        "block_segmentation_meta": {
+          "n_blocks_3plus_freq3": 0,
+          "n_bigrams_freq3": 109,
+          "median_pmi_freq3": 2.747991241226711,
+          "n_blocks_2_high_pmi": 54,
+          "n_total_multitoken_blocks": 54
+        },
+        "null2_diagnostics": {
+          "total_drawn": 1387736,
+          "total_accepted_unique": 1108000,
+          "rejection_rate": 0.20157724523972864,
+          "fallback_sequences_filled": 0,
+          "lengths_hitting_fallback": []
+        },
+        "null3_diagnostics": {
+          "total_block_steps": 7085979,
+          "fallback_block_steps": 0,
+          "fallback_step_rate": 0.0,
+          "total_drawn": 1270139,
+          "total_accepted_unique": 1108000,
+          "rejection_rate": 0.12765453229922075,
+          "unique_fallback_sequences_filled": 0
+        },
+        "exact_cell_perm_meta": {
+          "n_triplets": 1533,
+          "n_cells": 935,
+          "n_cells_ge2": 255,
+          "n_triplets_ge2": 853
+        },
+        "metrics": {
+          "I_bnd": {
+            "obs_bits": 3.1092568718274145,
+            "Null1_slot_emblem": {
+              "obs_bits": 3.1092568718274145,
+              "null_mean_bits": 3.0783625521025932,
+              "null_sd_bits": 0.024182537676657397,
+              "excess_bits": 0.030894319724821262,
+              "z_score": 1.277546638731903,
+              "p_perm": 0.10794602698650675,
+              "q_BH": 0.13958367350977977,
+              "verdict": "FALSIFIED / NULL"
+            },
+            "Null2_markov1_unique": {
+              "obs_bits": 3.1092568718274145,
+              "null_mean_bits": 2.6384410990354596,
+              "null_sd_bits": 0.07051309970945371,
+              "excess_bits": 0.47081577279195486,
+              "z_score": 6.676997249191024,
+              "p_perm": 0.0004997501249375312,
+              "raw_nonunique_null2_mean_bits": 2.698224863651574,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            },
+            "Null3_modular_block_unique": {
+              "obs_bits": 3.1092568718274145,
+              "null_mean_bits": 2.7803807045566544,
+              "null_sd_bits": 0.0833914010089722,
+              "excess_bits": 0.3288761672707601,
+              "z_score": 3.9437659433899643,
+              "p_perm": 0.0004997501249375312,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            }
+          },
+          "I_bnd_class": {
+            "obs_bits": 2.91845821319415,
+            "Null1_slot_emblem": {
+              "obs_bits": 2.91845821319415,
+              "null_mean_bits": 2.9364094671361216,
+              "null_sd_bits": 0.03204001788205331,
+              "excess_bits": -0.0179512539419715,
+              "z_score": -0.5602760275619759,
+              "p_perm": 0.7186406796601699,
+              "q_BH": 0.8341365031769828,
+              "verdict": "FALSIFIED / NULL"
+            },
+            "Null2_markov1_unique": {
+              "obs_bits": 2.91845821319415,
+              "null_mean_bits": 2.490622616755307,
+              "null_sd_bits": 0.06581305474974584,
+              "excess_bits": 0.42783559643884317,
+              "z_score": 6.5007709802513824,
+              "p_perm": 0.0004997501249375312,
+              "raw_nonunique_null2_mean_bits": 2.5144245154389675,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            },
+            "Null3_modular_block_unique": {
+              "obs_bits": 2.91845821319415,
+              "null_mean_bits": 2.643971369546367,
+              "null_sd_bits": 0.07802195866267904,
+              "excess_bits": 0.2744868436477832,
+              "z_score": 3.518071685876312,
+              "p_perm": 0.0009995002498750624,
+              "q_BH": 0.0017558788173480827,
+              "verdict": "BEATS_NULL"
+            }
+          },
+          "MI_skip2": {
+            "obs_bits": 3.4494885216061286,
+            "Null1_slot_emblem": {
+              "obs_bits": 3.4494885216061286,
+              "null_mean_bits": 3.417847376812047,
+              "null_sd_bits": 0.011495027023314246,
+              "excess_bits": 0.031641144794081644,
+              "z_score": 2.752594207034658,
+              "p_perm": 0.0034982508745627187,
+              "q_BH": 0.006063634849242046,
+              "verdict": "BEATS_NULL"
+            },
+            "Null2_markov1_unique": {
+              "obs_bits": 3.4494885216061286,
+              "null_mean_bits": 3.0421094950400756,
+              "null_sd_bits": 0.051827857876029386,
+              "excess_bits": 0.40737902656605307,
+              "z_score": 7.860232764018358,
+              "p_perm": 0.0004997501249375312,
+              "raw_nonunique_null2_mean_bits": 3.079415134295789,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            },
+            "Null3_modular_block_unique": {
+              "obs_bits": 3.4494885216061286,
+              "null_mean_bits": 3.217197066267946,
+              "null_sd_bits": 0.055239886202137885,
+              "excess_bits": 0.23229145533818274,
+              "z_score": 4.20514000496244,
+              "p_perm": 0.0004997501249375312,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            }
+          },
+          "CMI_markov1": {
+            "obs_bits": 0.8003271748395658,
+            "Null1_slot_emblem": {
+              "obs_bits": 0.8003271748395658,
+              "null_mean_bits": 0.9828419962159592,
+              "null_sd_bits": 0.016898439094690722,
+              "excess_bits": -0.1825148213763934,
+              "z_score": -10.8006911380198,
+              "p_perm": 1.0,
+              "q_BH": 1.0,
+              "verdict": "FALSIFIED / NULL"
+            },
+            "Null2_markov1_unique": {
+              "obs_bits": 0.8003271748395658,
+              "null_mean_bits": 0.3922904299241794,
+              "null_sd_bits": 0.01781531261309293,
+              "excess_bits": 0.40803674491538644,
+              "z_score": 22.903709509734327,
+              "p_perm": 0.0004997501249375312,
+              "raw_nonunique_null2_mean_bits": 0.36904188620443973,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            },
+            "Null3_modular_block_unique": {
+              "obs_bits": 0.8003271748395658,
+              "null_mean_bits": 0.572548409945121,
+              "null_sd_bits": 0.022854639948594376,
+              "excess_bits": 0.22777876489444482,
+              "z_score": 9.966412308694185,
+              "p_perm": 0.0004997501249375312,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            },
+            "ExactCellPerm_CMI_markov1": {
+              "obs_bits": 0.8003271748395658,
+              "null_mean_bits": 0.8030734240241714,
+              "null_sd_bits": 0.0016950044623588608,
+              "excess_bits": -0.0027462491846055315,
+              "z_score": -1.6202017431763578,
+              "p_perm": 1.0,
+              "n_triplets": 1533,
+              "n_cells": 935,
+              "n_cells_ge2": 255,
+              "n_triplets_ge2": 853,
+              "q_BH": 1.0,
+              "verdict": "FALSIFIED / NULL"
+            }
+          }
+        },
+        "n_full_ge3": 937,
+        "n_collapsed_out": 383,
+        "collapse_order_sensitivity": {
+          "reversed": {
+            "n_kept": 564,
+            "n_collapsed": 373,
+            "obs_bits": 0.8376916019124983,
+            "null_mean_bits": 0.8433326549484372,
+            "excess_bits": -0.005641053035938981,
+            "z_score": -2.415058933319766,
+            "p_perm": 1.0,
+            "n_triplets": 1542,
+            "n_cells": 911,
+            "n_cells_ge2": 250,
+            "n_triplets_ge2": 881
+          },
+          "lex_sorted": {
+            "n_kept": 568,
+            "n_collapsed": 369,
+            "obs_bits": 0.8100894280982418,
+            "null_mean_bits": 0.813059922004592,
+            "excess_bits": -0.00297049390635018,
+            "z_score": -1.6758934345706515,
+            "p_perm": 0.9215392303848076,
+            "n_triplets": 1559,
+            "n_cells": 951,
+            "n_cells_ge2": 255,
+            "n_triplets_ge2": 863
+          }
+        }
+      }
+    },
+    "HYB2": {
+      "full_dedup": {
+        "n_sequences": 927,
+        "vocab_size": 436,
+        "length_counts": {
+          "3": 175,
+          "4": 166,
+          "5": 236,
+          "6": 158,
+          "7": 101,
+          "8": 38,
+          "9": 33,
+          "10": 13,
+          "11": 4,
+          "12": 1,
+          "13": 2
+        },
+        "block_segmentation_meta": {
+          "n_blocks_3plus_freq3": 165,
+          "n_bigrams_freq3": 269,
+          "median_pmi_freq3": 2.4735212735574175,
+          "n_blocks_2_high_pmi": 134,
+          "n_total_multitoken_blocks": 299
+        },
+        "null2_diagnostics": {
+          "total_drawn": 2235503,
+          "total_accepted_unique": 1854000,
+          "rejection_rate": 0.170656447340934,
+          "fallback_sequences_filled": 0,
+          "lengths_hitting_fallback": []
+        },
+        "null3_diagnostics": {
+          "total_block_steps": 8878949,
+          "fallback_block_steps": 0,
+          "fallback_step_rate": 0.0,
+          "total_drawn": 2341835,
+          "total_accepted_unique": 1854000,
+          "rejection_rate": 0.20831313905548432,
+          "unique_fallback_sequences_filled": 0
+        },
+        "exact_cell_perm_meta": {
+          "n_triplets": 2983,
+          "n_cells": 1393,
+          "n_cells_ge2": 488,
+          "n_triplets_ge2": 2078
+        },
+        "metrics": {
+          "I_bnd": {
+            "obs_bits": 2.356695392630284,
+            "Null1_slot_emblem": {
+              "obs_bits": 2.356695392630284,
+              "null_mean_bits": 2.2935398196930206,
+              "null_sd_bits": 0.02671042580267706,
+              "excess_bits": 0.06315557293726348,
+              "z_score": 2.364453992752661,
+              "p_perm": 0.011494252873563218,
+              "q_BH": 0.01757944557133198,
+              "verdict": "FALSIFIED / NULL"
+            },
+            "Null2_markov1_unique": {
+              "obs_bits": 2.356695392630284,
+              "null_mean_bits": 2.024564730653218,
+              "null_sd_bits": 0.05467530204708396,
+              "excess_bits": 0.33213066197706587,
+              "z_score": 6.07460131982535,
+              "p_perm": 0.0004997501249375312,
+              "raw_nonunique_null2_mean_bits": 2.043492153853365,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            },
+            "Null3_modular_block_unique": {
+              "obs_bits": 2.356695392630284,
+              "null_mean_bits": 2.2336707666810276,
+              "null_sd_bits": 0.06072702622617735,
+              "excess_bits": 0.12302462594925645,
+              "z_score": 2.02586284220558,
+              "p_perm": 0.02448775612193903,
+              "q_BH": 0.035768632537663755,
+              "verdict": "FALSIFIED / NULL"
+            }
+          },
+          "I_bnd_class": {
+            "obs_bits": 2.317959272694904,
+            "Null1_slot_emblem": {
+              "obs_bits": 2.317959272694904,
+              "null_mean_bits": 2.3426464807598397,
+              "null_sd_bits": 0.02806430632698817,
+              "excess_bits": -0.02468720806493563,
+              "z_score": -0.879665714067376,
+              "p_perm": 0.8085957021489255,
+              "q_BH": 0.9243623802134021,
+              "verdict": "FALSIFIED / NULL"
+            },
+            "Null2_markov1_unique": {
+              "obs_bits": 2.317959272694904,
+              "null_mean_bits": 2.0348031930583965,
+              "null_sd_bits": 0.052876620729019275,
+              "excess_bits": 0.2831560796365076,
+              "z_score": 5.355033580674879,
+              "p_perm": 0.0004997501249375312,
+              "raw_nonunique_null2_mean_bits": 2.032042530008227,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            },
+            "Null3_modular_block_unique": {
+              "obs_bits": 2.317959272694904,
+              "null_mean_bits": 2.2332572999547584,
+              "null_sd_bits": 0.0575524237161097,
+              "excess_bits": 0.08470197274014568,
+              "z_score": 1.4717359803638723,
+              "p_perm": 0.06746626686656672,
+              "q_BH": 0.09232225992267025,
+              "verdict": "FALSIFIED / NULL"
+            }
+          },
+          "MI_skip2": {
+            "obs_bits": 2.983103202533696,
+            "Null1_slot_emblem": {
+              "obs_bits": 2.983103202533696,
+              "null_mean_bits": 2.876899718996351,
+              "null_sd_bits": 0.011076424200922034,
+              "excess_bits": 0.10620348353734466,
+              "z_score": 9.588246315855613,
+              "p_perm": 0.0004997501249375312,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            },
+            "Null2_markov1_unique": {
+              "obs_bits": 2.983103202533696,
+              "null_mean_bits": 2.6965816542033108,
+              "null_sd_bits": 0.040134469479910576,
+              "excess_bits": 0.2865215483303851,
+              "z_score": 7.139039136266752,
+              "p_perm": 0.0004997501249375312,
+              "raw_nonunique_null2_mean_bits": 2.721953186003626,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            },
+            "Null3_modular_block_unique": {
+              "obs_bits": 2.983103202533696,
+              "null_mean_bits": 2.940269603916999,
+              "null_sd_bits": 0.04116894126976319,
+              "excess_bits": 0.042833598616697,
+              "z_score": 1.0404347864091523,
+              "p_perm": 0.14442778610694654,
+              "q_BH": 0.1835490021979302,
+              "verdict": "FALSIFIED / NULL"
+            }
+          },
+          "CMI_markov1": {
+            "obs_bits": 0.8461540826843866,
+            "Null1_slot_emblem": {
+              "obs_bits": 0.8461540826843866,
+              "null_mean_bits": 1.3215032622689449,
+              "null_sd_bits": 0.016626401652774164,
+              "excess_bits": -0.47534917958455825,
+              "z_score": -28.59002143168151,
+              "p_perm": 1.0,
+              "q_BH": 1.0,
+              "verdict": "FALSIFIED / NULL"
+            },
+            "Null2_markov1_unique": {
+              "obs_bits": 0.8461540826843866,
+              "null_mean_bits": 0.44155630925875483,
+              "null_sd_bits": 0.014446380826825499,
+              "excess_bits": 0.4045977734256318,
+              "z_score": 28.00686056083568,
+              "p_perm": 0.0004997501249375312,
+              "raw_nonunique_null2_mean_bits": 0.42133405682331354,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            },
+            "Null3_modular_block_unique": {
+              "obs_bits": 0.8461540826843866,
+              "null_mean_bits": 0.710965977835379,
+              "null_sd_bits": 0.01743967395899051,
+              "excess_bits": 0.13518810484900767,
+              "z_score": 7.751756435751221,
+              "p_perm": 0.0004997501249375312,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            },
+            "ExactCellPerm_CMI_markov1": {
+              "obs_bits": 0.8461540826843866,
+              "null_mean_bits": 0.8178252343255872,
+              "null_sd_bits": 0.004758990021802424,
+              "excess_bits": 0.028328848358799452,
+              "z_score": 5.952701776850997,
+              "p_perm": 0.0004997501249375312,
+              "n_triplets": 2983,
+              "n_cells": 1393,
+              "n_cells_ge2": 488,
+              "n_triplets_ge2": 2078,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            }
+          }
+        }
+      },
+      "template_collapsed": {
+        "n_sequences": 546,
+        "vocab_size": 397,
+        "length_counts": {
+          "3": 151,
+          "4": 115,
+          "5": 130,
+          "6": 74,
+          "7": 44,
+          "8": 16,
+          "9": 10,
+          "10": 4,
+          "12": 1,
+          "13": 1
+        },
+        "block_segmentation_meta": {
+          "n_blocks_3plus_freq3": 0,
+          "n_bigrams_freq3": 106,
+          "median_pmi_freq3": 2.742287465383835,
+          "n_blocks_2_high_pmi": 52,
+          "n_total_multitoken_blocks": 52
+        },
+        "null2_diagnostics": {
+          "total_drawn": 1386666,
+          "total_accepted_unique": 1092000,
+          "rejection_rate": 0.21249962139404877,
+          "fallback_sequences_filled": 0,
+          "lengths_hitting_fallback": []
+        },
+        "null3_diagnostics": {
+          "total_block_steps": 7009994,
+          "fallback_block_steps": 0,
+          "fallback_step_rate": 0.0,
+          "total_drawn": 1255032,
+          "total_accepted_unique": 1092000,
+          "rejection_rate": 0.12990266383646,
+          "unique_fallback_sequences_filled": 0
+        },
+        "exact_cell_perm_meta": {
+          "n_triplets": 1506,
+          "n_cells": 927,
+          "n_cells_ge2": 249,
+          "n_triplets_ge2": 828
+        },
+        "metrics": {
+          "I_bnd": {
+            "obs_bits": 3.078554232506307,
+            "Null1_slot_emblem": {
+              "obs_bits": 3.078554232506307,
+              "null_mean_bits": 3.0408594753798903,
+              "null_sd_bits": 0.025899321200244192,
+              "excess_bits": 0.03769475712641679,
+              "z_score": 1.455434172771346,
+              "p_perm": 0.07746126936531735,
+              "q_BH": 0.10489546893220057,
+              "verdict": "FALSIFIED / NULL"
+            },
+            "Null2_markov1_unique": {
+              "obs_bits": 3.078554232506307,
+              "null_mean_bits": 2.6207795962781084,
+              "null_sd_bits": 0.07127116445892956,
+              "excess_bits": 0.4577746362281987,
+              "z_score": 6.422999255077333,
+              "p_perm": 0.0004997501249375312,
+              "raw_nonunique_null2_mean_bits": 2.6738339127217996,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            },
+            "Null3_modular_block_unique": {
+              "obs_bits": 3.078554232506307,
+              "null_mean_bits": 2.7642659970172483,
+              "null_sd_bits": 0.08310829742514528,
+              "excess_bits": 0.3142882354890588,
+              "z_score": 3.7816709669950193,
+              "p_perm": 0.0004997501249375312,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            }
+          },
+          "I_bnd_class": {
+            "obs_bits": 2.8807176015534526,
+            "Null1_slot_emblem": {
+              "obs_bits": 2.8807176015534526,
+              "null_mean_bits": 2.8971323299521674,
+              "null_sd_bits": 0.03304436122270749,
+              "excess_bits": -0.01641472839871483,
+              "z_score": -0.4967482436136463,
+              "p_perm": 0.6946526736631684,
+              "q_BH": 0.8135571853712784,
+              "verdict": "FALSIFIED / NULL"
+            },
+            "Null2_markov1_unique": {
+              "obs_bits": 2.8807176015534526,
+              "null_mean_bits": 2.4605193442906095,
+              "null_sd_bits": 0.06542816866076547,
+              "excess_bits": 0.4201982572628431,
+              "z_score": 6.422283641186772,
+              "p_perm": 0.0004997501249375312,
+              "raw_nonunique_null2_mean_bits": 2.4780443819609888,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            },
+            "Null3_modular_block_unique": {
+              "obs_bits": 2.8807176015534526,
+              "null_mean_bits": 2.624163236490079,
+              "null_sd_bits": 0.07741066741612192,
+              "excess_bits": 0.2565543650633737,
+              "z_score": 3.3141991101079493,
+              "p_perm": 0.0009995002498750624,
+              "q_BH": 0.0017558788173480827,
+              "verdict": "BEATS_NULL"
+            }
+          },
+          "MI_skip2": {
+            "obs_bits": 3.440002583356822,
+            "Null1_slot_emblem": {
+              "obs_bits": 3.440002583356822,
+              "null_mean_bits": 3.409486866494226,
+              "null_sd_bits": 0.011478534677058493,
+              "excess_bits": 0.030515716862596243,
+              "z_score": 2.6585028247191085,
+              "p_perm": 0.005997001499250375,
+              "q_BH": 0.009995002498750623,
+              "verdict": "BEATS_NULL"
+            },
+            "Null2_markov1_unique": {
+              "obs_bits": 3.440002583356822,
+              "null_mean_bits": 3.0401769482939067,
+              "null_sd_bits": 0.05148548716155546,
+              "excess_bits": 0.39982563506291546,
+              "z_score": 7.76579298566816,
+              "p_perm": 0.0004997501249375312,
+              "raw_nonunique_null2_mean_bits": 3.0707914592411933,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            },
+            "Null3_modular_block_unique": {
+              "obs_bits": 3.440002583356822,
+              "null_mean_bits": 3.202625481063158,
+              "null_sd_bits": 0.05546520175454041,
+              "excess_bits": 0.23737710229366416,
+              "z_score": 4.27974828874092,
+              "p_perm": 0.0004997501249375312,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            }
+          },
+          "CMI_markov1": {
+            "obs_bits": 0.7715716616508868,
+            "Null1_slot_emblem": {
+              "obs_bits": 0.7715716616508868,
+              "null_mean_bits": 0.9587705158488539,
+              "null_sd_bits": 0.016385832371293336,
+              "excess_bits": -0.1871988541979671,
+              "z_score": -11.424433617783402,
+              "p_perm": 1.0,
+              "q_BH": 1.0,
+              "verdict": "FALSIFIED / NULL"
+            },
+            "Null2_markov1_unique": {
+              "obs_bits": 0.7715716616508868,
+              "null_mean_bits": 0.3719755293883114,
+              "null_sd_bits": 0.01716331691871165,
+              "excess_bits": 0.39959613226257534,
+              "z_score": 23.281987634157762,
+              "p_perm": 0.0004997501249375312,
+              "raw_nonunique_null2_mean_bits": 0.3468710450736305,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            },
+            "Null3_modular_block_unique": {
+              "obs_bits": 0.7715716616508868,
+              "null_mean_bits": 0.5522337510905048,
+              "null_sd_bits": 0.022248924238807696,
+              "excess_bits": 0.219337910560382,
+              "z_score": 9.85836026075372,
+              "p_perm": 0.0004997501249375312,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            },
+            "ExactCellPerm_CMI_markov1": {
+              "obs_bits": 0.7715716616508868,
+              "null_mean_bits": 0.7741015421289746,
+              "null_sd_bits": 0.0016221305248235872,
+              "excess_bits": -0.002529880478087887,
+              "z_score": -1.559603521031713,
+              "p_perm": 1.0,
+              "n_triplets": 1506,
+              "n_cells": 927,
+              "n_cells_ge2": 249,
+              "n_triplets_ge2": 828,
+              "q_BH": 1.0,
+              "verdict": "FALSIFIED / NULL"
+            }
+          }
+        },
+        "n_full_ge3": 927,
+        "n_collapsed_out": 381,
+        "collapse_order_sensitivity": {
+          "reversed": {
+            "n_kept": 557,
+            "n_collapsed": 370,
+            "obs_bits": 0.8040036132211864,
+            "null_mean_bits": 0.8096881949828154,
+            "excess_bits": -0.005684581761629004,
+            "z_score": -2.4883584336262596,
+            "p_perm": 1.0,
+            "n_triplets": 1515,
+            "n_cells": 902,
+            "n_cells_ge2": 245,
+            "n_triplets_ge2": 858
+          },
+          "lex_sorted": {
+            "n_kept": 560,
+            "n_collapsed": 367,
+            "obs_bits": 0.7831308232698647,
+            "null_mean_bits": 0.7852291305615314,
+            "excess_bits": -0.0020983072916667123,
+            "z_score": -1.4049915120504026,
+            "p_perm": 1.0,
+            "n_triplets": 1536,
+            "n_cells": 944,
+            "n_cells_ge2": 254,
+            "n_triplets_ge2": 846
+          }
+        }
+      }
+    },
+    "Raw_M77": {
+      "full_dedup": {
+        "n_sequences": 1144,
+        "vocab_size": 328,
+        "length_counts": {
+          "3": 216,
+          "4": 216,
+          "5": 266,
+          "6": 194,
+          "7": 125,
+          "8": 63,
+          "9": 32,
+          "10": 21,
+          "11": 7,
+          "12": 1,
+          "13": 1,
+          "14": 2
+        },
+        "block_segmentation_meta": {
+          "n_blocks_3plus_freq3": 242,
+          "n_bigrams_freq3": 378,
+          "median_pmi_freq3": 2.553720854111555,
+          "n_blocks_2_high_pmi": 189,
+          "n_total_multitoken_blocks": 431
+        },
+        "null2_diagnostics": {
+          "total_drawn": 2748935,
+          "total_accepted_unique": 2288000,
+          "rejection_rate": 0.1676776642590676,
+          "fallback_sequences_filled": 0,
+          "lengths_hitting_fallback": []
+        },
+        "null3_diagnostics": {
+          "total_block_steps": 9803574,
+          "fallback_block_steps": 0,
+          "fallback_step_rate": 0.0,
+          "total_drawn": 3009492,
+          "total_accepted_unique": 2288000,
+          "rejection_rate": 0.23973879977085832,
+          "unique_fallback_sequences_filled": 0
+        },
+        "exact_cell_perm_meta": {
+          "n_triplets": 3725,
+          "n_cells": 1643,
+          "n_cells_ge2": 635,
+          "n_triplets_ge2": 2717
+        },
+        "metrics": {
+          "I_bnd": {
+            "obs_bits": 2.3063283856364447,
+            "Null1_slot_emblem": {
+              "obs_bits": 2.3063283856364447,
+              "null_mean_bits": 2.2076460128944664,
+              "null_sd_bits": 0.024398158217471416,
+              "excess_bits": 0.09868237274197833,
+              "z_score": 4.04466484159908,
+              "p_perm": 0.0004997501249375312,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            },
+            "Null2_markov1_unique": {
+              "obs_bits": 2.3063283856364447,
+              "null_mean_bits": 1.9803016468671915,
+              "null_sd_bits": 0.049083594151320804,
+              "excess_bits": 0.32602673876925325,
+              "z_score": 6.6422751717027655,
+              "p_perm": 0.0004997501249375312,
+              "raw_nonunique_null2_mean_bits": 2.005272460007352,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            },
+            "Null3_modular_block_unique": {
+              "obs_bits": 2.3063283856364447,
+              "null_mean_bits": 2.193075153135921,
+              "null_sd_bits": 0.05152622823673545,
+              "excess_bits": 0.11325323250052355,
+              "z_score": 2.1979724962631755,
+              "p_perm": 0.010994502748625687,
+              "q_BH": 0.017220305509895655,
+              "verdict": "FALSIFIED / NULL"
+            }
+          },
+          "I_bnd_class": {
+            "obs_bits": 2.2873357625626474,
+            "Null1_slot_emblem": {
+              "obs_bits": 2.2873357625626474,
+              "null_mean_bits": 2.2843734642305233,
+              "null_sd_bits": 0.025364883264823147,
+              "excess_bits": 0.002962298332124025,
+              "z_score": 0.11678738282356842,
+              "p_perm": 0.44627686156921537,
+              "q_BH": 0.5422055327476448,
+              "verdict": "FALSIFIED / NULL"
+            },
+            "Null2_markov1_unique": {
+              "obs_bits": 2.2873357625626474,
+              "null_mean_bits": 2.007811901812919,
+              "null_sd_bits": 0.048495315963974474,
+              "excess_bits": 0.27952386074972857,
+              "z_score": 5.763935241856705,
+              "p_perm": 0.0004997501249375312,
+              "raw_nonunique_null2_mean_bits": 2.023135620263792,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            },
+            "Null3_modular_block_unique": {
+              "obs_bits": 2.2873357625626474,
+              "null_mean_bits": 2.200328642190563,
+              "null_sd_bits": 0.04992713030023023,
+              "excess_bits": 0.08700712037208458,
+              "z_score": 1.742682181989606,
+              "p_perm": 0.04247876061969016,
+              "q_BH": 0.0613582097839969,
+              "verdict": "FALSIFIED / NULL"
+            }
+          },
+          "MI_skip2": {
+            "obs_bits": 3.0607869906788205,
+            "Null1_slot_emblem": {
+              "obs_bits": 3.0607869906788205,
+              "null_mean_bits": 2.9337036108740513,
+              "null_sd_bits": 0.00953947659119182,
+              "excess_bits": 0.12708337980476925,
+              "z_score": 13.321839892359547,
+              "p_perm": 0.0004997501249375312,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            },
+            "Null2_markov1_unique": {
+              "obs_bits": 3.0607869906788205,
+              "null_mean_bits": 2.8047960707143553,
+              "null_sd_bits": 0.038922611530133926,
+              "excess_bits": 0.2559909199644652,
+              "z_score": 6.576920455768411,
+              "p_perm": 0.0004997501249375312,
+              "raw_nonunique_null2_mean_bits": 2.8359637707668637,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            },
+            "Null3_modular_block_unique": {
+              "obs_bits": 3.0607869906788205,
+              "null_mean_bits": 3.0450508617555543,
+              "null_sd_bits": 0.03697663021727975,
+              "excess_bits": 0.015736128923266257,
+              "z_score": 0.42556957815784197,
+              "p_perm": 0.33933033483258374,
+              "q_BH": 0.416159844605999,
+              "verdict": "FALSIFIED / NULL"
+            }
+          },
+          "CMI_markov1": {
+            "obs_bits": 0.8205600636192889,
+            "Null1_slot_emblem": {
+              "obs_bits": 0.8205600636192889,
+              "null_mean_bits": 1.4009270465712478,
+              "null_sd_bits": 0.015431096125893374,
+              "excess_bits": -0.5803669829519589,
+              "z_score": -37.61022407073878,
+              "p_perm": 1.0,
+              "q_BH": 1.0,
+              "verdict": "FALSIFIED / NULL"
+            },
+            "Null2_markov1_unique": {
+              "obs_bits": 0.8205600636192889,
+              "null_mean_bits": 0.42525493259419284,
+              "null_sd_bits": 0.012948718499917787,
+              "excess_bits": 0.39530513102509607,
+              "z_score": 30.52851376972987,
+              "p_perm": 0.0004997501249375312,
+              "raw_nonunique_null2_mean_bits": 0.40733609246278957,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            },
+            "Null3_modular_block_unique": {
+              "obs_bits": 0.8205600636192889,
+              "null_mean_bits": 0.7243506311880371,
+              "null_sd_bits": 0.015378331050738893,
+              "excess_bits": 0.0962094324312518,
+              "z_score": 6.256168638444622,
+              "p_perm": 0.0004997501249375312,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            },
+            "ExactCellPerm_CMI_markov1": {
+              "obs_bits": 0.8205600636192889,
+              "null_mean_bits": 0.8010674401429072,
+              "null_sd_bits": 0.004222220785175181,
+              "excess_bits": 0.0194926234763817,
+              "z_score": 4.61667555254881,
+              "p_perm": 0.0004997501249375312,
+              "n_triplets": 3725,
+              "n_cells": 1643,
+              "n_cells_ge2": 635,
+              "n_triplets_ge2": 2717,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            }
+          }
+        }
+      },
+      "template_collapsed": {
+        "n_sequences": 619,
+        "vocab_size": 303,
+        "length_counts": {
+          "3": 178,
+          "4": 141,
+          "5": 135,
+          "6": 84,
+          "7": 37,
+          "8": 28,
+          "9": 7,
+          "10": 6,
+          "11": 3
+        },
+        "block_segmentation_meta": {
+          "n_blocks_3plus_freq3": 0,
+          "n_bigrams_freq3": 149,
+          "median_pmi_freq3": 2.7003769117136693,
+          "n_blocks_2_high_pmi": 74,
+          "n_total_multitoken_blocks": 74
+        },
+        "null2_diagnostics": {
+          "total_drawn": 1578322,
+          "total_accepted_unique": 1238000,
+          "rejection_rate": 0.21562266761788784,
+          "fallback_sequences_filled": 0,
+          "lengths_hitting_fallback": []
+        },
+        "null3_diagnostics": {
+          "total_block_steps": 6981520,
+          "fallback_block_steps": 0,
+          "fallback_step_rate": 0.0,
+          "total_drawn": 1450883,
+          "total_accepted_unique": 1238000,
+          "rejection_rate": 0.14672651068349407,
+          "unique_fallback_sequences_filled": 0
+        },
+        "exact_cell_perm_meta": {
+          "n_triplets": 1678,
+          "n_cells": 1017,
+          "n_cells_ge2": 298,
+          "n_triplets_ge2": 959
+        },
+        "metrics": {
+          "I_bnd": {
+            "obs_bits": 3.0082292907070376,
+            "Null1_slot_emblem": {
+              "obs_bits": 3.0082292907070376,
+              "null_mean_bits": 2.9046049908478655,
+              "null_sd_bits": 0.024319976244294515,
+              "excess_bits": 0.1036242998591721,
+              "z_score": 4.260871754900766,
+              "p_perm": 0.0004997501249375312,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            },
+            "Null2_markov1_unique": {
+              "obs_bits": 3.0082292907070376,
+              "null_mean_bits": 2.572578065769259,
+              "null_sd_bits": 0.06349098071883787,
+              "excess_bits": 0.43565122493777864,
+              "z_score": 6.861623808695088,
+              "p_perm": 0.0004997501249375312,
+              "raw_nonunique_null2_mean_bits": 2.6237351222180743,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            },
+            "Null3_modular_block_unique": {
+              "obs_bits": 3.0082292907070376,
+              "null_mean_bits": 2.6486159985638,
+              "null_sd_bits": 0.07582004843160475,
+              "excess_bits": 0.35961329214323756,
+              "z_score": 4.742984205129269,
+              "p_perm": 0.0004997501249375312,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            }
+          },
+          "I_bnd_class": {
+            "obs_bits": 2.916711206914601,
+            "Null1_slot_emblem": {
+              "obs_bits": 2.916711206914601,
+              "null_mean_bits": 2.876416537589963,
+              "null_sd_bits": 0.0297687155754477,
+              "excess_bits": 0.040294669324637766,
+              "z_score": 1.3535911289995843,
+              "p_perm": 0.09295352323838081,
+              "q_BH": 0.12206018203019703,
+              "verdict": "FALSIFIED / NULL"
+            },
+            "Null2_markov1_unique": {
+              "obs_bits": 2.916711206914601,
+              "null_mean_bits": 2.506497274958767,
+              "null_sd_bits": 0.06207276678499477,
+              "excess_bits": 0.410213931955834,
+              "z_score": 6.60859750906089,
+              "p_perm": 0.0004997501249375312,
+              "raw_nonunique_null2_mean_bits": 2.540441522890609,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            },
+            "Null3_modular_block_unique": {
+              "obs_bits": 2.916711206914601,
+              "null_mean_bits": 2.605648844040187,
+              "null_sd_bits": 0.07340427831822258,
+              "excess_bits": 0.3110623628744138,
+              "z_score": 4.237659847643958,
+              "p_perm": 0.0004997501249375312,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            }
+          },
+          "MI_skip2": {
+            "obs_bits": 3.510414674566837,
+            "Null1_slot_emblem": {
+              "obs_bits": 3.510414674566837,
+              "null_mean_bits": 3.4873423869678697,
+              "null_sd_bits": 0.010642397145741661,
+              "excess_bits": 0.02307228759896729,
+              "z_score": 2.1679596507257948,
+              "p_perm": 0.018490754622688656,
+              "q_BH": 0.02762986322930489,
+              "verdict": "FALSIFIED / NULL"
+            },
+            "Null2_markov1_unique": {
+              "obs_bits": 3.510414674566837,
+              "null_mean_bits": 3.1423399854171707,
+              "null_sd_bits": 0.048489349263857014,
+              "excess_bits": 0.36807468914966623,
+              "z_score": 7.590835817300228,
+              "p_perm": 0.0004997501249375312,
+              "raw_nonunique_null2_mean_bits": 3.168331836420779,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            },
+            "Null3_modular_block_unique": {
+              "obs_bits": 3.510414674566837,
+              "null_mean_bits": 3.263951752329648,
+              "null_sd_bits": 0.05374111174074134,
+              "excess_bits": 0.24646292223718902,
+              "z_score": 4.5861150663607235,
+              "p_perm": 0.0004997501249375312,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            }
+          },
+          "CMI_markov1": {
+            "obs_bits": 0.7270620578627928,
+            "Null1_slot_emblem": {
+              "obs_bits": 0.7270620578627928,
+              "null_mean_bits": 0.9716474110931078,
+              "null_sd_bits": 0.015094526095362349,
+              "excess_bits": -0.24458535323031505,
+              "z_score": -16.203579475440545,
+              "p_perm": 1.0,
+              "q_BH": 1.0,
+              "verdict": "FALSIFIED / NULL"
+            },
+            "Null2_markov1_unique": {
+              "obs_bits": 0.7270620578627928,
+              "null_mean_bits": 0.3456005131570698,
+              "null_sd_bits": 0.016569089387737244,
+              "excess_bits": 0.38146154470572297,
+              "z_score": 23.022480945032623,
+              "p_perm": 0.0004997501249375312,
+              "raw_nonunique_null2_mean_bits": 0.32145279238885155,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            },
+            "Null3_modular_block_unique": {
+              "obs_bits": 0.7270620578627928,
+              "null_mean_bits": 0.5433006837372265,
+              "null_sd_bits": 0.021579953614992292,
+              "excess_bits": 0.18376137412556626,
+              "z_score": 8.515373916184013,
+              "p_perm": 0.0004997501249375312,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            },
+            "ExactCellPerm_CMI_markov1": {
+              "obs_bits": 0.7270620578627928,
+              "null_mean_bits": 0.7356603892096343,
+              "null_sd_bits": 0.0025284486606386536,
+              "excess_bits": -0.008598331346841515,
+              "z_score": -3.400635132797075,
+              "p_perm": 1.0,
+              "n_triplets": 1678,
+              "n_cells": 1017,
+              "n_cells_ge2": 298,
+              "n_triplets_ge2": 959,
+              "q_BH": 1.0,
+              "verdict": "FALSIFIED / NULL"
+            }
+          }
+        },
+        "n_full_ge3": 1144,
+        "n_collapsed_out": 525,
+        "collapse_order_sensitivity": {
+          "reversed": {
+            "n_kept": 626,
+            "n_collapsed": 518,
+            "obs_bits": 0.7652683489607461,
+            "null_mean_bits": 0.7709000514376618,
+            "excess_bits": -0.00563170247691569,
+            "z_score": -2.5475101638901685,
+            "p_perm": 0.9950024987506247,
+            "n_triplets": 1668,
+            "n_cells": 1002,
+            "n_cells_ge2": 296,
+            "n_triplets_ge2": 962
+          },
+          "lex_sorted": {
+            "n_kept": 632,
+            "n_collapsed": 512,
+            "obs_bits": 0.739780410258676,
+            "null_mean_bits": 0.7464575429600977,
+            "excess_bits": -0.006677132701421673,
+            "z_score": -2.8700154166811154,
+            "p_perm": 0.999000499750125,
+            "n_triplets": 1688,
+            "n_cells": 1016,
+            "n_cells_ge2": 300,
+            "n_triplets_ge2": 972
+          }
+        }
+      }
+    },
+    "M77_projected_SEAL_S": {
+      "full_dedup": {
+        "n_sequences": 253,
+        "vocab_size": 140,
+        "length_counts": {
+          "3": 76,
+          "4": 63,
+          "5": 63,
+          "6": 32,
+          "7": 9,
+          "8": 7,
+          "9": 2,
+          "10": 1
+        },
+        "block_segmentation_meta": {
+          "n_blocks_3plus_freq3": 20,
+          "n_bigrams_freq3": 69,
+          "median_pmi_freq3": 2.653715191975447,
+          "n_blocks_2_high_pmi": 34,
+          "n_total_multitoken_blocks": 54
+        },
+        "null2_diagnostics": {
+          "total_drawn": 682554,
+          "total_accepted_unique": 506000,
+          "rejection_rate": 0.2586667135494042,
+          "fallback_sequences_filled": 0,
+          "lengths_hitting_fallback": []
+        },
+        "null3_diagnostics": {
+          "total_block_steps": 2669612,
+          "fallback_block_steps": 0,
+          "fallback_step_rate": 0.0,
+          "total_drawn": 666544,
+          "total_accepted_unique": 506000,
+          "rejection_rate": 0.2408603182985669,
+          "unique_fallback_sequences_filled": 0
+        },
+        "exact_cell_perm_meta": {
+          "n_triplets": 628,
+          "n_cells": 345,
+          "n_cells_ge2": 120,
+          "n_triplets_ge2": 403
+        },
+        "metrics": {
+          "I_bnd": {
+            "obs_bits": 2.120823135419725,
+            "Null1_slot_emblem": {
+              "obs_bits": 2.120823135419725,
+              "null_mean_bits": 2.0823007297486194,
+              "null_sd_bits": 0.03604289748204469,
+              "excess_bits": 0.03852240567110554,
+              "z_score": 1.068793253658257,
+              "p_perm": 0.1454272863568216,
+              "q_BH": 0.1835490021979302,
+              "verdict": "FALSIFIED / NULL"
+            },
+            "Null2_markov1_unique": {
+              "obs_bits": 2.120823135419725,
+              "null_mean_bits": 1.7546015328670406,
+              "null_sd_bits": 0.08120323356880661,
+              "excess_bits": 0.3662216025526843,
+              "z_score": 4.509938662016097,
+              "p_perm": 0.0004997501249375312,
+              "raw_nonunique_null2_mean_bits": 1.8343820526688692,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            },
+            "Null3_modular_block_unique": {
+              "obs_bits": 2.120823135419725,
+              "null_mean_bits": 1.9676393158970773,
+              "null_sd_bits": 0.08993717806979196,
+              "excess_bits": 0.1531838195226476,
+              "z_score": 1.7032313311384502,
+              "p_perm": 0.044977511244377814,
+              "q_BH": 0.0642535874919683,
+              "verdict": "FALSIFIED / NULL"
+            }
+          },
+          "I_bnd_class": {
+            "obs_bits": 2.0761987716822614,
+            "Null1_slot_emblem": {
+              "obs_bits": 2.0761987716822614,
+              "null_mean_bits": 2.093320182409702,
+              "null_sd_bits": 0.043369543957797504,
+              "excess_bits": -0.017121410727440445,
+              "z_score": -0.3947795887386118,
+              "p_perm": 0.6421789105447276,
+              "q_BH": 0.7589387124619509,
+              "verdict": "FALSIFIED / NULL"
+            },
+            "Null2_markov1_unique": {
+              "obs_bits": 2.0761987716822614,
+              "null_mean_bits": 1.6925985502389869,
+              "null_sd_bits": 0.07713029330689605,
+              "excess_bits": 0.38360022144327455,
+              "z_score": 4.973405454546323,
+              "p_perm": 0.0004997501249375312,
+              "raw_nonunique_null2_mean_bits": 1.7445155628884677,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            },
+            "Null3_modular_block_unique": {
+              "obs_bits": 2.0761987716822614,
+              "null_mean_bits": 1.9393596129809618,
+              "null_sd_bits": 0.08730491767701537,
+              "excess_bits": 0.1368391587012996,
+              "z_score": 1.5673705713524202,
+              "p_perm": 0.06046976511744128,
+              "q_BH": 0.08452762865878889,
+              "verdict": "FALSIFIED / NULL"
+            }
+          },
+          "MI_skip2": {
+            "obs_bits": 2.42815094493073,
+            "Null1_slot_emblem": {
+              "obs_bits": 2.42815094493073,
+              "null_mean_bits": 2.3310524848357974,
+              "null_sd_bits": 0.0202865698436135,
+              "excess_bits": 0.09709846009493273,
+              "z_score": 4.786341941661503,
+              "p_perm": 0.0004997501249375312,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            },
+            "Null2_markov1_unique": {
+              "obs_bits": 2.42815094493073,
+              "null_mean_bits": 2.0820719849059706,
+              "null_sd_bits": 0.07047585918410239,
+              "excess_bits": 0.3460789600247596,
+              "z_score": 4.910602921784974,
+              "p_perm": 0.0004997501249375312,
+              "raw_nonunique_null2_mean_bits": 2.1514015625627816,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            },
+            "Null3_modular_block_unique": {
+              "obs_bits": 2.42815094493073,
+              "null_mean_bits": 2.280169109576981,
+              "null_sd_bits": 0.06997613068882884,
+              "excess_bits": 0.14798183535374898,
+              "z_score": 2.1147473273679185,
+              "p_perm": 0.014992503748125937,
+              "q_BH": 0.0226630870611206,
+              "verdict": "FALSIFIED / NULL"
+            }
+          },
+          "CMI_markov1": {
+            "obs_bits": 0.5951631723666583,
+            "Null1_slot_emblem": {
+              "obs_bits": 0.5951631723666583,
+              "null_mean_bits": 0.9655960717599966,
+              "null_sd_bits": 0.03008839820626999,
+              "excess_bits": -0.37043289939333834,
+              "z_score": -12.311486203215214,
+              "p_perm": 1.0,
+              "q_BH": 1.0,
+              "verdict": "FALSIFIED / NULL"
+            },
+            "Null2_markov1_unique": {
+              "obs_bits": 0.5951631723666583,
+              "null_mean_bits": 0.29122720326819074,
+              "null_sd_bits": 0.023441272223672985,
+              "excess_bits": 0.30393596909846754,
+              "z_score": 12.965847851531164,
+              "p_perm": 0.0004997501249375312,
+              "raw_nonunique_null2_mean_bits": 0.26538836152556977,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            },
+            "Null3_modular_block_unique": {
+              "obs_bits": 0.5951631723666583,
+              "null_mean_bits": 0.4601225816789959,
+              "null_sd_bits": 0.030181313290834687,
+              "excess_bits": 0.1350405906876624,
+              "z_score": 4.4743112861384615,
+              "p_perm": 0.0004997501249375312,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            },
+            "ExactCellPerm_CMI_markov1": {
+              "obs_bits": 0.5951631723666583,
+              "null_mean_bits": 0.5729792183394865,
+              "null_sd_bits": 0.007803240384825214,
+              "excess_bits": 0.02218395402717177,
+              "z_score": 2.842915626476458,
+              "p_perm": 0.004997501249375313,
+              "n_triplets": 628,
+              "n_cells": 345,
+              "n_cells_ge2": 120,
+              "n_triplets_ge2": 403,
+              "q_BH": 0.008548357400247245,
+              "verdict": "BEATS_NULL"
+            }
+          }
+        }
+      },
+      "template_collapsed": {
+        "n_sequences": 174,
+        "vocab_size": 135,
+        "length_counts": {
+          "3": 69,
+          "4": 47,
+          "5": 36,
+          "6": 14,
+          "7": 3,
+          "8": 3,
+          "9": 1,
+          "10": 1
+        },
+        "block_segmentation_meta": {
+          "n_blocks_3plus_freq3": 0,
+          "n_bigrams_freq3": 30,
+          "median_pmi_freq3": 2.691271402867497,
+          "n_blocks_2_high_pmi": 14,
+          "n_total_multitoken_blocks": 14
+        },
+        "null2_diagnostics": {
+          "total_drawn": 498339,
+          "total_accepted_unique": 348000,
+          "rejection_rate": 0.3016801815631528,
+          "fallback_sequences_filled": 0,
+          "lengths_hitting_fallback": []
+        },
+        "null3_diagnostics": {
+          "total_block_steps": 2559985,
+          "fallback_block_steps": 0,
+          "fallback_step_rate": 0.0,
+          "total_drawn": 442046,
+          "total_accepted_unique": 348000,
+          "rejection_rate": 0.21275161408541188,
+          "unique_fallback_sequences_filled": 0
+        },
+        "exact_cell_perm_meta": {
+          "n_triplets": 375,
+          "n_cells": 249,
+          "n_cells_ge2": 66,
+          "n_triplets_ge2": 192
+        },
+        "metrics": {
+          "I_bnd": {
+            "obs_bits": 2.45492859944452,
+            "Null1_slot_emblem": {
+              "obs_bits": 2.45492859944452,
+              "null_mean_bits": 2.4197205499533334,
+              "null_sd_bits": 0.03720213624179423,
+              "excess_bits": 0.03520804949118661,
+              "z_score": 0.9463985955632465,
+              "p_perm": 0.17391304347826086,
+              "q_BH": 0.2173913043478261,
+              "verdict": "FALSIFIED / NULL"
+            },
+            "Null2_markov1_unique": {
+              "obs_bits": 2.45492859944452,
+              "null_mean_bits": 2.0508474107706043,
+              "null_sd_bits": 0.08718655822610423,
+              "excess_bits": 0.40408118867391574,
+              "z_score": 4.634673014915861,
+              "p_perm": 0.0004997501249375312,
+              "raw_nonunique_null2_mean_bits": 2.144028401645948,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            },
+            "Null3_modular_block_unique": {
+              "obs_bits": 2.45492859944452,
+              "null_mean_bits": 2.194075169920563,
+              "null_sd_bits": 0.10862112206557918,
+              "excess_bits": 0.26085342952395685,
+              "z_score": 2.4014982036962254,
+              "p_perm": 0.006496751624187906,
+              "q_BH": 0.010690857103094021,
+              "verdict": "FALSIFIED / NULL"
+            }
+          },
+          "I_bnd_class": {
+            "obs_bits": 2.283034581279268,
+            "Null1_slot_emblem": {
+              "obs_bits": 2.283034581279268,
+              "null_mean_bits": 2.327267638439471,
+              "null_sd_bits": 0.048489892882007266,
+              "excess_bits": -0.04423305716020298,
+              "z_score": -0.9122118967727431,
+              "p_perm": 0.8105947026486756,
+              "q_BH": 0.9243623802134021,
+              "verdict": "FALSIFIED / NULL"
+            },
+            "Null2_markov1_unique": {
+              "obs_bits": 2.283034581279268,
+              "null_mean_bits": 1.8977990683391777,
+              "null_sd_bits": 0.08235040386810531,
+              "excess_bits": 0.3852355129400904,
+              "z_score": 4.678003930097225,
+              "p_perm": 0.0004997501249375312,
+              "raw_nonunique_null2_mean_bits": 1.9592481438271223,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            },
+            "Null3_modular_block_unique": {
+              "obs_bits": 2.283034581279268,
+              "null_mean_bits": 2.0528093379026595,
+              "null_sd_bits": 0.10203720558873379,
+              "excess_bits": 0.23022524337660855,
+              "z_score": 2.2562872243340655,
+              "p_perm": 0.011494252873563218,
+              "q_BH": 0.01757944557133198,
+              "verdict": "FALSIFIED / NULL"
+            }
+          },
+          "MI_skip2": {
+            "obs_bits": 2.5972455984554355,
+            "Null1_slot_emblem": {
+              "obs_bits": 2.5972455984554355,
+              "null_mean_bits": 2.5793313345389643,
+              "null_sd_bits": 0.0199041894065154,
+              "excess_bits": 0.017914263916471107,
+              "z_score": 0.9000247912937909,
+              "p_perm": 0.1809095452273863,
+              "q_BH": 0.2239832464720021,
+              "verdict": "FALSIFIED / NULL"
+            },
+            "Null2_markov1_unique": {
+              "obs_bits": 2.5972455984554355,
+              "null_mean_bits": 2.233105028171288,
+              "null_sd_bits": 0.07755236750888402,
+              "excess_bits": 0.36414057028414737,
+              "z_score": 4.695415265593707,
+              "p_perm": 0.0004997501249375312,
+              "raw_nonunique_null2_mean_bits": 2.270287935912175,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            },
+            "Null3_modular_block_unique": {
+              "obs_bits": 2.5972455984554355,
+              "null_mean_bits": 2.322106028479983,
+              "null_sd_bits": 0.08414856718215108,
+              "excess_bits": 0.2751395699754524,
+              "z_score": 3.269688114592316,
+              "p_perm": 0.0004997501249375312,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            }
+          },
+          "CMI_markov1": {
+            "obs_bits": 0.5543562751920985,
+            "Null1_slot_emblem": {
+              "obs_bits": 0.5543562751920985,
+              "null_mean_bits": 0.7357749122617911,
+              "null_sd_bits": 0.027696117633800213,
+              "excess_bits": -0.18141863706969263,
+              "z_score": -6.550327358816897,
+              "p_perm": 1.0,
+              "q_BH": 1.0,
+              "verdict": "FALSIFIED / NULL"
+            },
+            "Null2_markov1_unique": {
+              "obs_bits": 0.5543562751920985,
+              "null_mean_bits": 0.27443958505774185,
+              "null_sd_bits": 0.028593640462220595,
+              "excess_bits": 0.27991669013435666,
+              "z_score": 9.789473659508209,
+              "p_perm": 0.0004997501249375312,
+              "raw_nonunique_null2_mean_bits": 0.23600309686114002,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            },
+            "Null3_modular_block_unique": {
+              "obs_bits": 0.5543562751920985,
+              "null_mean_bits": 0.36816195710749294,
+              "null_sd_bits": 0.03641356524552338,
+              "excess_bits": 0.18619431808460557,
+              "z_score": 5.113322928671368,
+              "p_perm": 0.0004997501249375312,
+              "q_BH": 0.0009023266144705425,
+              "verdict": "BEATS_NULL"
+            },
+            "ExactCellPerm_CMI_markov1": {
+              "obs_bits": 0.5543562751920985,
+              "null_mean_bits": 0.5586042751920983,
+              "null_sd_bits": 0.004216666192358322,
+              "excess_bits": -0.0042479999999998075,
+              "z_score": -1.007430943359536,
+              "p_perm": 0.5957021489255372,
+              "n_triplets": 375,
+              "n_cells": 249,
+              "n_cells_ge2": 66,
+              "n_triplets_ge2": 192,
+              "q_BH": 0.7170488829659244,
+              "verdict": "FALSIFIED / NULL"
+            }
+          }
+        },
+        "n_full_ge3": 253,
+        "n_collapsed_out": 79,
+        "collapse_order_sensitivity": {
+          "reversed": {
+            "n_kept": 172,
+            "n_collapsed": 81,
+            "obs_bits": 0.5467320368214251,
+            "null_mean_bits": 0.5487772495873822,
+            "excess_bits": -0.0020452127659570385,
+            "z_score": -0.6843633444690428,
+            "p_perm": 0.3453273363318341,
+            "n_triplets": 376,
+            "n_cells": 254,
+            "n_cells_ge2": 63,
+            "n_triplets_ge2": 185
+          },
+          "lex_sorted": {
+            "n_kept": 173,
+            "n_collapsed": 80,
+            "obs_bits": 0.5670791249418555,
+            "null_mean_bits": 0.5690654637396696,
+            "excess_bits": -0.001986338797814069,
+            "z_score": -0.6745749743589387,
+            "p_perm": 0.3343328335832084,
+            "n_triplets": 366,
+            "n_cells": 242,
+            "n_cells_ge2": 64,
+            "n_triplets_ge2": 188
+          }
+        }
+      }
+    }
+  },
+  "exp10c": {
+    "staging_audit": {
+      "positive_control_data_open_files": [
+        "dcs_SHA256SUMS",
+        "m77_line_length_distribution.json",
+        "oracc_SHA256SUMS"
+      ],
+      "oracc_akkadian_raw_staged": false,
+      "dcs_sanskrit_raw_staged": false,
+      "documentation": "Raw ORACC Akkadian and DCS Sanskrit sequence files are NOT staged under positive_control/data_open/ (only SHA256SUMS and m77_line_length_distribution.json exist). Calibration uses the 3 locally staged short-text linguistic comparanda under external_corpora/indus-valley-script/data_open/comparanda_short/: wiki_titles_sa.txt, wiki_titles_ta.txt, and wiki_titles_fi.txt (6,000 titles each), tokenized deterministically into orthographic aksharas/syllables and N(L)-matched exactly to Raw_ICIT SEAL:S across L=2..8 with zero fabrication.",
+      "tokenization_and_sampling": {
+        "SA_Sanskrit_Akshara": {
+          "source_file": "external_corpora/indus-valley-script/data_open/comparanda_short/wiki_titles_sa.txt",
+          "n_lines_raw": 6000,
+          "n_unique_tokenized": 4522,
+          "available_pool_L2_8": {
+            "2": 208,
+            "3": 410,
+            "4": 604,
+            "5": 597,
+            "6": 624,
+            "7": 554,
+            "8": 582
+          },
+          "matched_N_L2_8": {
+            "2": 149,
+            "3": 177,
+            "4": 171,
+            "5": 239,
+            "6": 160,
+            "7": 102,
+            "8": 38
+          },
+          "matched_vocab_L3_8": 772
+        },
+        "TA_Tamil_Syllable": {
+          "source_file": "external_corpora/indus-valley-script/data_open/comparanda_short/wiki_titles_ta.txt",
+          "n_lines_raw": 6000,
+          "n_unique_tokenized": 5934,
+          "available_pool_L2_8": {
+            "2": 185,
+            "3": 439,
+            "4": 769,
+            "5": 757,
+            "6": 728,
+            "7": 637,
+            "8": 537
+          },
+          "matched_N_L2_8": {
+            "2": 149,
+            "3": 177,
+            "4": 171,
+            "5": 239,
+            "6": 160,
+            "7": 102,
+            "8": 38
+          },
+          "matched_vocab_L3_8": 1013
+        },
+        "FI_Finnish_Syllable": {
+          "source_file": "external_corpora/indus-valley-script/data_open/comparanda_short/wiki_titles_fi.txt",
+          "n_lines_raw": 6000,
+          "n_unique_tokenized": 5924,
+          "available_pool_L2_8": {
+            "2": 390,
+            "3": 738,
+            "4": 1134,
+            "5": 1033,
+            "6": 844,
+            "7": 541,
+            "8": 378
+          },
+          "matched_N_L2_8": {
+            "2": 149,
+            "3": 177,
+            "4": 171,
+            "5": 239,
+            "6": 160,
+            "7": 102,
+            "8": 38
+          },
+          "matched_vocab_L3_8": 1529
+        }
+      }
+    },
+    "cmi_calibration_L3_8": {
+      "SEAL_S_Raw_ICIT_L3_8": {
+        "n_sequences": 887,
+        "vocab_size": 429,
+        "length_counts": {
+          "3": 177,
+          "4": 171,
+          "5": 239,
+          "6": 160,
+          "7": 102,
+          "8": 38
+        },
+        "block_segmentation_meta": {
+          "n_blocks_3plus_freq3": 125,
+          "n_bigrams_freq3": 233,
+          "median_pmi_freq3": 2.5145545072675985,
+          "n_blocks_2_high_pmi": 116,
+          "n_total_multitoken_blocks": 241
+        },
+        "null2_diagnostics": {
+          "total_drawn": 2130285,
+          "total_accepted_unique": 1774000,
+          "rejection_rate": 0.16724757485500763,
+          "fallback_sequences_filled": 0,
+          "lengths_hitting_fallback": []
+        },
+        "null3_diagnostics": {
+          "total_block_steps": 7629506,
+          "fallback_block_steps": 0,
+          "fallback_step_rate": 0.0,
+          "total_drawn": 2210034,
+          "total_accepted_unique": 1774000,
+          "rejection_rate": 0.19729741714380866,
+          "unique_fallback_sequences_filled": 0
+        },
+        "exact_cell_perm_meta": {
+          "n_triplets": 2614,
+          "n_cells": 1112,
+          "n_cells_ge2": 428,
+          "n_triplets_ge2": 1930
+        },
+        "metrics": {
+          "I_bnd": {
+            "obs_bits": 2.4524502514348994,
+            "Null1_slot_emblem": {
+              "obs_bits": 2.4524502514348994,
+              "null_mean_bits": 2.386286087858467,
+              "null_sd_bits": 0.026508673727214622,
+              "excess_bits": 0.06616416357643251,
+              "z_score": 2.495943941114879,
+              "p_perm": 0.005497251374312844,
+              "q_BH": 0.007386931534232884,
+              "verdict": "BEATS_NULL"
+            },
+            "Null2_markov1_unique": {
+              "obs_bits": 2.4524502514348994,
+              "null_mean_bits": 2.1095991205176783,
+              "null_sd_bits": 0.0565315523980886,
+              "excess_bits": 0.3428511309172211,
+              "z_score": 6.06477473859029,
+              "p_perm": 0.0004997501249375312,
+              "raw_nonunique_null2_mean_bits": 2.139546642309856,
+              "q_BH": 0.0006932017862036723,
+              "verdict": "BEATS_NULL"
+            },
+            "Null3_modular_block_unique": {
+              "obs_bits": 2.4524502514348994,
+              "null_mean_bits": 2.3265443944849986,
+              "null_sd_bits": 0.06424866870259689,
+              "excess_bits": 0.12590585694990075,
+              "z_score": 1.9596648380795432,
+              "p_perm": 0.025487256371814093,
+              "q_BH": 0.03321066739357594,
+              "verdict": "FALSIFIED / NULL"
+            }
+          },
+          "I_bnd_class": {
+            "obs_bits": 2.4353168286187152,
+            "Null1_slot_emblem": {
+              "obs_bits": 2.4353168286187152,
+              "null_mean_bits": 2.4542510273025044,
+              "null_sd_bits": 0.027836817539932137,
+              "excess_bits": -0.018934198683789205,
+              "z_score": -0.6801854650456342,
+              "p_perm": 0.7521239380309845,
+              "q_BH": 0.8292648547521111,
+              "verdict": "FALSIFIED / NULL"
+            },
+            "Null2_markov1_unique": {
+              "obs_bits": 2.4353168286187152,
+              "null_mean_bits": 2.1337345855978427,
+              "null_sd_bits": 0.054943397611623576,
+              "excess_bits": 0.30158224302087255,
+              "z_score": 5.488962389123733,
+              "p_perm": 0.0004997501249375312,
+              "raw_nonunique_null2_mean_bits": 2.144029744124598,
+              "q_BH": 0.0006932017862036723,
+              "verdict": "BEATS_NULL"
+            },
+            "Null3_modular_block_unique": {
+              "obs_bits": 2.4353168286187152,
+              "null_mean_bits": 2.3504611816318866,
+              "null_sd_bits": 0.061126168877001355,
+              "excess_bits": 0.08485564698682868,
+              "z_score": 1.3882048972769094,
+              "p_perm": 0.08195902048975512,
+              "q_BH": 0.10069251088741343,
+              "verdict": "FALSIFIED / NULL"
+            }
+          },
+          "MI_skip2": {
+            "obs_bits": 3.0715363023254265,
+            "Null1_slot_emblem": {
+              "obs_bits": 3.0715363023254265,
+              "null_mean_bits": 2.953910268199058,
+              "null_sd_bits": 0.012128151960726558,
+              "excess_bits": 0.1176260341263684,
+              "z_score": 9.69859501326052,
+              "p_perm": 0.0004997501249375312,
+              "q_BH": 0.0006932017862036723,
+              "verdict": "BEATS_NULL"
+            },
+            "Null2_markov1_unique": {
+              "obs_bits": 3.0715363023254265,
+              "null_mean_bits": 2.781380417099736,
+              "null_sd_bits": 0.04429469145004148,
+              "excess_bits": 0.29015588522569047,
+              "z_score": 6.550579216765686,
+              "p_perm": 0.0004997501249375312,
+              "raw_nonunique_null2_mean_bits": 2.826312513536416,
+              "q_BH": 0.0006932017862036723,
+              "verdict": "BEATS_NULL"
+            },
+            "Null3_modular_block_unique": {
+              "obs_bits": 3.0715363023254265,
+              "null_mean_bits": 3.0455270417828944,
+              "null_sd_bits": 0.04599158137650207,
+              "excess_bits": 0.026009260542532164,
+              "z_score": 0.5655222056752492,
+              "p_perm": 0.280359820089955,
+              "q_BH": 0.3172492701017912,
+              "verdict": "FALSIFIED / NULL"
+            }
+          },
+          "CMI_markov1": {
+            "obs_bits": 0.9536934924556095,
+            "Null1_slot_emblem": {
+              "obs_bits": 0.9536934924556095,
+              "null_mean_bits": 1.459150418477092,
+              "null_sd_bits": 0.019281360894007255,
+              "excess_bits": -0.5054569260214825,
+              "z_score": -26.214795148540635,
+              "p_perm": 1.0,
+              "q_BH": 1.0,
+              "verdict": "FALSIFIED / NULL"
+            },
+            "Null2_markov1_unique": {
+              "obs_bits": 0.9536934924556095,
+              "null_mean_bits": 0.5065313044775617,
+              "null_sd_bits": 0.01630468841417341,
+              "excess_bits": 0.44716218797804785,
+              "z_score": 27.425374629627193,
+              "p_perm": 0.0004997501249375312,
+              "raw_nonunique_null2_mean_bits": 0.4890101297712378,
+              "q_BH": 0.0006932017862036723,
+              "verdict": "BEATS_NULL"
+            },
+            "Null3_modular_block_unique": {
+              "obs_bits": 0.9536934924556095,
+              "null_mean_bits": 0.7943407662840717,
+              "null_sd_bits": 0.018859075954278944,
+              "excess_bits": 0.15935272617153784,
+              "z_score": 8.449657160184575,
+              "p_perm": 0.0004997501249375312,
+              "q_BH": 0.0006932017862036723,
+              "verdict": "BEATS_NULL"
+            },
+            "ExactCellPerm_CMI_markov1": {
+              "obs_bits": 0.9536934924556095,
+              "null_mean_bits": 0.9206249469407661,
+              "null_sd_bits": 0.005232623807813246,
+              "excess_bits": 0.033068545514843395,
+              "z_score": 6.319687164490237,
+              "p_perm": 0.0004997501249375312,
+              "n_triplets": 2614,
+              "n_cells": 1112,
+              "n_cells_ge2": 428,
+              "n_triplets_ge2": 1930,
+              "q_BH": 0.0006932017862036723,
+              "verdict": "BEATS_NULL"
+            }
+          }
+        }
+      },
+      "SA_Sanskrit_Akshara": {
+        "n_sequences": 887,
+        "vocab_size": 772,
+        "length_counts": {
+          "3": 177,
+          "4": 171,
+          "5": 239,
+          "6": 160,
+          "7": 102,
+          "8": 38
+        },
+        "block_segmentation_meta": {
+          "n_blocks_3plus_freq3": 29,
+          "n_bigrams_freq3": 137,
+          "median_pmi_freq3": 3.9168145903093947,
+          "n_blocks_2_high_pmi": 68,
+          "n_total_multitoken_blocks": 97
+        },
+        "null2_diagnostics": {
+          "total_drawn": 2303518,
+          "total_accepted_unique": 1774000,
+          "rejection_rate": 0.22987361071196322,
+          "fallback_sequences_filled": 0,
+          "lengths_hitting_fallback": []
+        },
+        "null3_diagnostics": {
+          "total_block_steps": 10207624,
+          "fallback_block_steps": 0,
+          "fallback_step_rate": 0.0,
+          "total_drawn": 1974500,
+          "total_accepted_unique": 1774000,
+          "rejection_rate": 0.10154469485945805,
+          "unique_fallback_sequences_filled": 0
+        },
+        "exact_cell_perm_meta": {
+          "n_triplets": 2614,
+          "n_cells": 1610,
+          "n_cells_ge2": 451,
+          "n_triplets_ge2": 1455
+        },
+        "metrics": {
+          "I_bnd": {
+            "obs_bits": 4.6600328878060315,
+            "Null1_slot_emblem": {
+              "obs_bits": 4.6600328878060315,
+              "null_mean_bits": 4.639975422487424,
+              "null_sd_bits": 0.011558179663778487,
+              "excess_bits": 0.020057465318607193,
+              "z_score": 1.7353481172700687,
+              "p_perm": 0.04997501249375312,
+              "q_BH": 0.06320369227151129,
+              "verdict": "FALSIFIED / NULL"
+            },
+            "Null2_markov1_unique": {
+              "obs_bits": 4.6600328878060315,
+              "null_mean_bits": 4.05864254319654,
+              "null_sd_bits": 0.054621984498240704,
+              "excess_bits": 0.6013903446094915,
+              "z_score": 11.010042021246251,
+              "p_perm": 0.0004997501249375312,
+              "raw_nonunique_null2_mean_bits": 4.123908731287644,
+              "q_BH": 0.0006932017862036723,
+              "verdict": "BEATS_NULL"
+            },
+            "Null3_modular_block_unique": {
+              "obs_bits": 4.6600328878060315,
+              "null_mean_bits": 4.316524055819352,
+              "null_sd_bits": 0.06358129509598574,
+              "excess_bits": 0.3435088319866795,
+              "z_score": 5.402671201775617,
+              "p_perm": 0.0004997501249375312,
+              "q_BH": 0.0006932017862036723,
+              "verdict": "BEATS_NULL"
+            }
+          },
+          "MI_skip2": {
+            "obs_bits": 4.8814622377281465,
+            "Null1_slot_emblem": {
+              "obs_bits": 4.8814622377281465,
+              "null_mean_bits": 4.771616897100524,
+              "null_sd_bits": 0.0060195249537034175,
+              "excess_bits": 0.10984534062762208,
+              "z_score": 18.248174311503014,
+              "p_perm": 0.0004997501249375312,
+              "q_BH": 0.0006932017862036723,
+              "verdict": "BEATS_NULL"
+            },
+            "Null2_markov1_unique": {
+              "obs_bits": 4.8814622377281465,
+              "null_mean_bits": 4.439460221087009,
+              "null_sd_bits": 0.0448419149557166,
+              "excess_bits": 0.4420020166411378,
+              "z_score": 9.85689431590142,
+              "p_perm": 0.0004997501249375312,
+              "raw_nonunique_null2_mean_bits": 4.496384057176403,
+              "q_BH": 0.0006932017862036723,
+              "verdict": "BEATS_NULL"
+            },
+            "Null3_modular_block_unique": {
+              "obs_bits": 4.8814622377281465,
+              "null_mean_bits": 4.691672988242039,
+              "null_sd_bits": 0.046647306637031774,
+              "excess_bits": 0.18978924948610754,
+              "z_score": 4.068600379500583,
+              "p_perm": 0.0004997501249375312,
+              "q_BH": 0.0006932017862036723,
+              "verdict": "BEATS_NULL"
+            }
+          },
+          "CMI_markov1": {
+            "obs_bits": 0.6993149199882905,
+            "Null1_slot_emblem": {
+              "obs_bits": 0.6993149199882905,
+              "null_mean_bits": 0.9976614944679925,
+              "null_sd_bits": 0.009544280619183802,
+              "excess_bits": -0.2983465744797019,
+              "z_score": -31.259199764100778,
+              "p_perm": 1.0,
+              "q_BH": 1.0,
+              "verdict": "FALSIFIED / NULL"
+            },
+            "Null2_markov1_unique": {
+              "obs_bits": 0.6993149199882905,
+              "null_mean_bits": 0.29733316658694375,
+              "null_sd_bits": 0.012483772248902405,
+              "excess_bits": 0.4019817534013468,
+              "z_score": 32.20034340475009,
+              "p_perm": 0.0004997501249375312,
+              "raw_nonunique_null2_mean_bits": 0.27078648310690495,
+              "q_BH": 0.0006932017862036723,
+              "verdict": "BEATS_NULL"
+            },
+            "Null3_modular_block_unique": {
+              "obs_bits": 0.6993149199882905,
+              "null_mean_bits": 0.5154570723654271,
+              "null_sd_bits": 0.01911901690330561,
+              "excess_bits": 0.1838578476228634,
+              "z_score": 9.61649066752355,
+              "p_perm": 0.0004997501249375312,
+              "q_BH": 0.0006932017862036723,
+              "verdict": "BEATS_NULL"
+            },
+            "ExactCellPerm_CMI_markov1": {
+              "obs_bits": 0.6993149199882905,
+              "null_mean_bits": 0.6842351595192055,
+              "null_sd_bits": 0.0021076160603531683,
+              "excess_bits": 0.01507976046908499,
+              "z_score": 7.154889712957544,
+              "p_perm": 0.0004997501249375312,
+              "n_triplets": 2614,
+              "n_cells": 1610,
+              "n_cells_ge2": 451,
+              "n_triplets_ge2": 1455,
+              "q_BH": 0.0006932017862036723,
+              "verdict": "BEATS_NULL"
+            }
+          }
+        }
+      },
+      "TA_Tamil_Syllable": {
+        "n_sequences": 887,
+        "vocab_size": 1013,
+        "length_counts": {
+          "3": 177,
+          "4": 171,
+          "5": 239,
+          "6": 160,
+          "7": 102,
+          "8": 38
+        },
+        "block_segmentation_meta": {
+          "n_blocks_3plus_freq3": 20,
+          "n_bigrams_freq3": 103,
+          "median_pmi_freq3": 4.644268329483538,
+          "n_blocks_2_high_pmi": 51,
+          "n_total_multitoken_blocks": 71
+        },
+        "null2_diagnostics": {
+          "total_drawn": 2352510,
+          "total_accepted_unique": 1774000,
+          "rejection_rate": 0.2459118133397945,
+          "fallback_sequences_filled": 0,
+          "lengths_hitting_fallback": []
+        },
+        "null3_diagnostics": {
+          "total_block_steps": 10753561,
+          "fallback_block_steps": 0,
+          "fallback_step_rate": 0.0,
+          "total_drawn": 1964921,
+          "total_accepted_unique": 1774000,
+          "rejection_rate": 0.09716472061726655,
+          "unique_fallback_sequences_filled": 0
+        },
+        "exact_cell_perm_meta": {
+          "n_triplets": 2614,
+          "n_cells": 1822,
+          "n_cells_ge2": 420,
+          "n_triplets_ge2": 1212
+        },
+        "metrics": {
+          "I_bnd": {
+            "obs_bits": 5.530388278573457,
+            "Null1_slot_emblem": {
+              "obs_bits": 5.530388278573457,
+              "null_mean_bits": 5.5243898722951315,
+              "null_sd_bits": 0.005765847123087324,
+              "excess_bits": 0.0059984062783255965,
+              "z_score": 1.0403339093586215,
+              "p_perm": 0.15542228885557222,
+              "q_BH": 0.18062590326458394,
+              "verdict": "FALSIFIED / NULL"
+            },
+            "Null2_markov1_unique": {
+              "obs_bits": 5.530388278573457,
+              "null_mean_bits": 4.826549107787491,
+              "null_sd_bits": 0.046674818327229424,
+              "excess_bits": 0.7038391707859661,
+              "z_score": 15.079633858485881,
+              "p_perm": 0.0004997501249375312,
+              "raw_nonunique_null2_mean_bits": 4.861227522978315,
+              "q_BH": 0.0006932017862036723,
+              "verdict": "BEATS_NULL"
+            },
+            "Null3_modular_block_unique": {
+              "obs_bits": 5.530388278573457,
+              "null_mean_bits": 4.99132614157713,
+              "null_sd_bits": 0.05384285301209403,
+              "excess_bits": 0.5390621369963267,
+              "z_score": 10.011767706203162,
+              "p_perm": 0.0004997501249375312,
+              "q_BH": 0.0006932017862036723,
+              "verdict": "BEATS_NULL"
+            }
+          },
+          "MI_skip2": {
+            "obs_bits": 5.630982618998847,
+            "Null1_slot_emblem": {
+              "obs_bits": 5.630982618998847,
+              "null_mean_bits": 5.558424799640201,
+              "null_sd_bits": 0.0031395341863203223,
+              "excess_bits": 0.07255781935864647,
+              "z_score": 23.111014262815704,
+              "p_perm": 0.0004997501249375312,
+              "q_BH": 0.0006932017862036723,
+              "verdict": "BEATS_NULL"
+            },
+            "Null2_markov1_unique": {
+              "obs_bits": 5.630982618998847,
+              "null_mean_bits": 5.1209893442973655,
+              "null_sd_bits": 0.03760104239351983,
+              "excess_bits": 0.5099932747014817,
+              "z_score": 13.56327490509609,
+              "p_perm": 0.0004997501249375312,
+              "raw_nonunique_null2_mean_bits": 5.125393837295105,
+              "q_BH": 0.0006932017862036723,
+              "verdict": "BEATS_NULL"
+            },
+            "Null3_modular_block_unique": {
+              "obs_bits": 5.630982618998847,
+              "null_mean_bits": 5.239993627551798,
+              "null_sd_bits": 0.040133539089259464,
+              "excess_bits": 0.390988991447049,
+              "z_score": 9.742200671051346,
+              "p_perm": 0.0004997501249375312,
+              "q_BH": 0.0006932017862036723,
+              "verdict": "BEATS_NULL"
+            }
+          },
+          "CMI_markov1": {
+            "obs_bits": 0.5854533148398474,
+            "Null1_slot_emblem": {
+              "obs_bits": 0.5854533148398474,
+              "null_mean_bits": 0.7528873687189561,
+              "null_sd_bits": 0.005619755481300658,
+              "excess_bits": -0.1674340538791087,
+              "z_score": -29.793832567312542,
+              "p_perm": 1.0,
+              "q_BH": 1.0,
+              "verdict": "FALSIFIED / NULL"
+            },
+            "Null2_markov1_unique": {
+              "obs_bits": 0.5854533148398474,
+              "null_mean_bits": 0.2301678417076094,
+              "null_sd_bits": 0.01064480273950635,
+              "excess_bits": 0.355285473132238,
+              "z_score": 33.376426207848574,
+              "p_perm": 0.0004997501249375312,
+              "raw_nonunique_null2_mean_bits": 0.20226359972548072,
+              "q_BH": 0.0006932017862036723,
+              "verdict": "BEATS_NULL"
+            },
+            "Null3_modular_block_unique": {
+              "obs_bits": 0.5854533148398474,
+              "null_mean_bits": 0.41321236851852255,
+              "null_sd_bits": 0.01688856915373555,
+              "excess_bits": 0.17224094632132486,
+              "z_score": 10.198670162843678,
+              "p_perm": 0.0004997501249375312,
+              "q_BH": 0.0006932017862036723,
+              "verdict": "BEATS_NULL"
+            },
+            "ExactCellPerm_CMI_markov1": {
+              "obs_bits": 0.5854533148398474,
+              "null_mean_bits": 0.5791731067838334,
+              "null_sd_bits": 0.0013270060711298756,
+              "excess_bits": 0.006280208056014036,
+              "z_score": 4.732614411226296,
+              "p_perm": 0.0004997501249375312,
+              "n_triplets": 2614,
+              "n_cells": 1822,
+              "n_cells_ge2": 420,
+              "n_triplets_ge2": 1212,
+              "q_BH": 0.0006932017862036723,
+              "verdict": "BEATS_NULL"
+            }
+          }
+        }
+      },
+      "FI_Finnish_Syllable": {
+        "n_sequences": 887,
+        "vocab_size": 1529,
+        "length_counts": {
+          "3": 177,
+          "4": 171,
+          "5": 239,
+          "6": 160,
+          "7": 102,
+          "8": 38
+        },
+        "block_segmentation_meta": {
+          "n_blocks_3plus_freq3": 2,
+          "n_bigrams_freq3": 40,
+          "median_pmi_freq3": 5.661550509329452,
+          "n_blocks_2_high_pmi": 20,
+          "n_total_multitoken_blocks": 22
+        },
+        "null2_diagnostics": {
+          "total_drawn": 2720969,
+          "total_accepted_unique": 1774000,
+          "rejection_rate": 0.3480263832480267,
+          "fallback_sequences_filled": 0,
+          "lengths_hitting_fallback": []
+        },
+        "null3_diagnostics": {
+          "total_block_steps": 11475581,
+          "fallback_block_steps": 0,
+          "fallback_step_rate": 0.0,
+          "total_drawn": 2032386,
+          "total_accepted_unique": 1774000,
+          "rejection_rate": 0.12713431405254716,
+          "unique_fallback_sequences_filled": 0
+        },
+        "exact_cell_perm_meta": {
+          "n_triplets": 2614,
+          "n_cells": 2125,
+          "n_cells_ge2": 322,
+          "n_triplets_ge2": 811
+        },
+        "metrics": {
+          "I_bnd": {
+            "obs_bits": 6.298875024027294,
+            "Null1_slot_emblem": {
+              "obs_bits": 6.298875024027294,
+              "null_mean_bits": 6.293748330539777,
+              "null_sd_bits": 0.0029986504269319644,
+              "excess_bits": 0.005126693487516931,
+              "z_score": 1.7096669359896846,
+              "p_perm": 0.08995502248875563,
+              "q_BH": 0.10744627686156921,
+              "verdict": "FALSIFIED / NULL"
+            },
+            "Null2_markov1_unique": {
+              "obs_bits": 6.298875024027294,
+              "null_mean_bits": 5.564565591077295,
+              "null_sd_bits": 0.04367307781689529,
+              "excess_bits": 0.7343094329499991,
+              "z_score": 16.813777953289232,
+              "p_perm": 0.0004997501249375312,
+              "raw_nonunique_null2_mean_bits": 5.509292992144384,
+              "q_BH": 0.0006932017862036723,
+              "verdict": "BEATS_NULL"
+            },
+            "Null3_modular_block_unique": {
+              "obs_bits": 6.298875024027294,
+              "null_mean_bits": 5.623430101290794,
+              "null_sd_bits": 0.05153614046964388,
+              "excess_bits": 0.6754449227364994,
+              "z_score": 13.106238002714889,
+              "p_perm": 0.0004997501249375312,
+              "q_BH": 0.0006932017862036723,
+              "verdict": "BEATS_NULL"
+            }
+          },
+          "MI_skip2": {
+            "obs_bits": 6.287623390800283,
+            "Null1_slot_emblem": {
+              "obs_bits": 6.287623390800283,
+              "null_mean_bits": 6.280868004717333,
+              "null_sd_bits": 0.0014118075761289054,
+              "excess_bits": 0.006755386082949677,
+              "z_score": 4.7849198411815825,
+              "p_perm": 0.0004997501249375312,
+              "q_BH": 0.0006932017862036723,
+              "verdict": "BEATS_NULL"
+            },
+            "Null2_markov1_unique": {
+              "obs_bits": 6.287623390800283,
+              "null_mean_bits": 5.728022419801475,
+              "null_sd_bits": 0.03602058204337905,
+              "excess_bits": 0.5596009709988081,
+              "z_score": 15.5355893562433,
+              "p_perm": 0.0004997501249375312,
+              "raw_nonunique_null2_mean_bits": 5.651840559657191,
+              "q_BH": 0.0006932017862036723,
+              "verdict": "BEATS_NULL"
+            },
+            "Null3_modular_block_unique": {
+              "obs_bits": 6.287623390800283,
+              "null_mean_bits": 5.78811271435438,
+              "null_sd_bits": 0.0381737830364424,
+              "excess_bits": 0.49951067644590275,
+              "z_score": 13.085176178872487,
+              "p_perm": 0.0004997501249375312,
+              "q_BH": 0.0006932017862036723,
+              "verdict": "BEATS_NULL"
+            }
+          },
+          "CMI_markov1": {
+            "obs_bits": 0.3892584335142667,
+            "Null1_slot_emblem": {
+              "obs_bits": 0.3892584335142667,
+              "null_mean_bits": 0.43595317165196107,
+              "null_sd_bits": 0.0023868010246613845,
+              "excess_bits": -0.04669473813769437,
+              "z_score": -19.563733070006936,
+              "p_perm": 1.0,
+              "q_BH": 1.0,
+              "verdict": "FALSIFIED / NULL"
+            },
+            "Null2_markov1_unique": {
+              "obs_bits": 0.3892584335142667,
+              "null_mean_bits": 0.14822561129089679,
+              "null_sd_bits": 0.008194067754289424,
+              "excess_bits": 0.2410328222233699,
+              "z_score": 29.4155271168211,
+              "p_perm": 0.0004997501249375312,
+              "raw_nonunique_null2_mean_bits": 0.12396164403520293,
+              "q_BH": 0.0006932017862036723,
+              "verdict": "BEATS_NULL"
+            },
+            "Null3_modular_block_unique": {
+              "obs_bits": 0.3892584335142667,
+              "null_mean_bits": 0.22908555416189227,
+              "null_sd_bits": 0.012719822716096249,
+              "excess_bits": 0.16017287935237443,
+              "z_score": 12.592383001508685,
+              "p_perm": 0.0004997501249375312,
+              "q_BH": 0.0006932017862036723,
+              "verdict": "BEATS_NULL"
+            },
+            "ExactCellPerm_CMI_markov1": {
+              "obs_bits": 0.3892584335142667,
+              "null_mean_bits": 0.3877178826343887,
+              "null_sd_bits": 0.0005987049335947213,
+              "excess_bits": 0.0015405508798779777,
+              "z_score": 2.573138775770998,
+              "p_perm": 0.0004997501249375312,
+              "n_triplets": 2614,
+              "n_cells": 2125,
+              "n_cells_ge2": 322,
+              "n_triplets_ge2": 811,
+              "q_BH": 0.0006932017862036723,
+              "verdict": "BEATS_NULL"
+            }
+          }
+        }
+      }
+    },
+    "cmi_collapsed_exact_cell_L3_8": {
+      "SEAL_S_Raw_ICIT_L3_8": {
+        "n_orig": 887,
+        "n_collapsed_kept": 549,
+        "n_dropped": 338,
+        "dropped_frac": 0.3810597519729425,
+        "obs_bits": 0.8697449188801475,
+        "null_mean_bits": 0.8728844053478784,
+        "excess_bits": -0.0031394864677308787,
+        "z_score": -1.6910023986630738,
+        "p_perm": 1.0,
+        "n_triplets": 1441,
+        "n_cells": 838,
+        "n_cells_ge2": 242,
+        "n_triplets_ge2": 845,
+        "q_BH": 1.0,
+        "verdict": "FALSIFIED / NULL"
+      },
+      "SA_Sanskrit_Akshara": {
+        "n_orig": 887,
+        "n_collapsed_kept": 742,
+        "n_dropped": 145,
+        "dropped_frac": 0.16347237880496054,
+        "obs_bits": 0.6636683764488208,
+        "null_mean_bits": 0.6647649730454173,
+        "excess_bits": -0.0010965965965964442,
+        "z_score": -1.3137156153111542,
+        "p_perm": 0.7456271864067966,
+        "n_triplets": 1998,
+        "n_cells": 1374,
+        "n_cells_ge2": 329,
+        "n_triplets_ge2": 953,
+        "q_BH": 0.9941695818757288,
+        "verdict": "FALSIFIED / NULL"
+      },
+      "TA_Tamil_Syllable": {
+        "n_orig": 887,
+        "n_collapsed_kept": 796,
+        "n_dropped": 91,
+        "dropped_frac": 0.10259301014656144,
+        "obs_bits": 0.5882714242337636,
+        "null_mean_bits": 0.5884253758098253,
+        "excess_bits": -0.00015395157606179488,
+        "z_score": -0.4501619939587511,
+        "p_perm": 0.16891554222888555,
+        "n_triplets": 2189,
+        "n_cells": 1605,
+        "n_cells_ge2": 332,
+        "n_triplets_ge2": 916,
+        "q_BH": 0.3378310844577711,
+        "verdict": "FALSIFIED / NULL"
+      },
+      "FI_Finnish_Syllable": {
+        "n_orig": 887,
+        "n_collapsed_kept": 856,
+        "n_dropped": 31,
+        "dropped_frac": 0.03494926719278467,
+        "obs_bits": 0.38009143519423716,
+        "null_mean_bits": 0.3800914351942367,
+        "excess_bits": 4.440892098500626e-16,
+        "z_score": 0.0,
+        "p_perm": 0.0004997501249375312,
+        "n_triplets": 2471,
+        "n_cells": 2033,
+        "n_cells_ge2": 292,
+        "n_triplets_ge2": 730,
+        "q_BH": 0.001999000499750125,
+        "verdict": "BEATS_NULL"
+      }
+    },
+    "menzerath_altmann_scaling_L3_7": {
+      "SEAL_S_Raw_ICIT_L3_8": {
+        "mean_block_len_by_L": {
+          "3": 1.2123287671232876,
+          "4": 1.3902439024390243,
+          "5": 1.4042303172737955,
+          "6": 1.4307004470938898,
+          "7": 1.460122699386503
+        },
+        "n_blocks_by_L": {
+          "3": 438,
+          "4": 492,
+          "5": 851,
+          "6": 671,
+          "7": 489
+        },
+        "rho_length_means_L3_7": 0.9999999999999999,
+        "rho_sequence_level_L3_7": 0.1891522664517953,
+        "block_meta": {
+          "n_blocks_3plus_freq3": 125,
+          "n_bigrams_freq3": 233,
+          "median_pmi_freq3": 2.5145545072675985,
+          "n_blocks_2_high_pmi": 116,
+          "n_total_multitoken_blocks": 241
+        },
+        "null_rho_length_means_mean": 0.8118999999999998,
+        "null_rho_length_means_sd": 0.1504273578841295,
+        "p_perm_length_means_two_sided": 0.3488255872063968,
+        "p_perm_length_means_le_menzerath": 1.0,
+        "null_rho_seq_level_mean": 0.22349061879369864,
+        "null_rho_seq_level_sd": 0.030234128325579722,
+        "z_seq_level": -1.1357480517422824,
+        "p_perm_seq_level_two_sided": 0.26436781609195403,
+        "p_perm_seq_level_le_menzerath": 0.136431784107946,
+        "q_BH_seq_level_two_sided": 0.26436781609195403,
+        "verdict": "NULL / NO_SCALING"
+      },
+      "SA_Sanskrit_Akshara": {
+        "mean_block_len_by_L": {
+          "3": 1.0152963671128108,
+          "4": 1.089171974522293,
+          "5": 1.1168224299065421,
+          "6": 1.1510791366906474,
+          "7": 1.202020202020202
+        },
+        "n_blocks_by_L": {
+          "3": 523,
+          "4": 628,
+          "5": 1070,
+          "6": 834,
+          "7": 594
+        },
+        "rho_length_means_L3_7": 0.9999999999999999,
+        "rho_sequence_level_L3_7": 0.3194179894830883,
+        "block_meta": {
+          "n_blocks_3plus_freq3": 29,
+          "n_bigrams_freq3": 137,
+          "median_pmi_freq3": 3.9168145903093947,
+          "n_blocks_2_high_pmi": 68,
+          "n_total_multitoken_blocks": 97
+        },
+        "null_rho_length_means_mean": 0.9283499999999999,
+        "null_rho_length_means_sd": 0.09160391640099236,
+        "p_perm_length_means_two_sided": 0.5967016491754122,
+        "p_perm_length_means_le_menzerath": 1.0,
+        "null_rho_seq_level_mean": 0.205632088438146,
+        "null_rho_seq_level_sd": 0.03208590730320344,
+        "z_seq_level": 3.54628902869086,
+        "p_perm_seq_level_two_sided": 0.0004997501249375312,
+        "p_perm_seq_level_le_menzerath": 1.0,
+        "q_BH_seq_level_two_sided": 0.001249375312343828,
+        "verdict": "POSITIVE_BLOCK_LENGTH_SCALING (anti-Menzerath; shared by comparanda)"
+      },
+      "TA_Tamil_Syllable": {
+        "mean_block_len_by_L": {
+          "3": 1.0152963671128108,
+          "4": 1.0458715596330275,
+          "5": 1.0622222222222222,
+          "6": 1.085972850678733,
+          "7": 1.129746835443038
+        },
+        "n_blocks_by_L": {
+          "3": 523,
+          "4": 654,
+          "5": 1125,
+          "6": 884,
+          "7": 632
+        },
+        "rho_length_means_L3_7": 0.9999999999999999,
+        "rho_sequence_level_L3_7": 0.27249596366265155,
+        "block_meta": {
+          "n_blocks_3plus_freq3": 20,
+          "n_bigrams_freq3": 103,
+          "median_pmi_freq3": 4.644268329483538,
+          "n_blocks_2_high_pmi": 51,
+          "n_total_multitoken_blocks": 71
+        },
+        "null_rho_length_means_mean": 0.8015617235694938,
+        "null_rho_length_means_sd": 0.22161693632526552,
+        "p_perm_length_means_two_sided": 0.4147926036981509,
+        "p_perm_length_means_le_menzerath": 1.0,
+        "null_rho_seq_level_mean": 0.13346918648807116,
+        "null_rho_seq_level_sd": 0.03284550706136617,
+        "z_seq_level": 4.2327486957297635,
+        "p_perm_seq_level_two_sided": 0.0004997501249375312,
+        "p_perm_seq_level_le_menzerath": 1.0,
+        "q_BH_seq_level_two_sided": 0.001249375312343828,
+        "verdict": "POSITIVE_BLOCK_LENGTH_SCALING (anti-Menzerath; shared by comparanda)"
+      },
+      "FI_Finnish_Syllable": {
+        "mean_block_len_by_L": {
+          "3": 1.0075901328273245,
+          "4": 1.0163447251114412,
+          "5": 1.0178875638841567,
+          "6": 1.0311493018259936,
+          "7": 1.0185449358059915
+        },
+        "n_blocks_by_L": {
+          "3": 527,
+          "4": 673,
+          "5": 1174,
+          "6": 931,
+          "7": 701
+        },
+        "rho_length_means_L3_7": 0.8999999999999998,
+        "rho_sequence_level_L3_7": 0.12895982149380122,
+        "block_meta": {
+          "n_blocks_3plus_freq3": 2,
+          "n_bigrams_freq3": 40,
+          "median_pmi_freq3": 5.661550509329452,
+          "n_blocks_2_high_pmi": 20,
+          "n_total_multitoken_blocks": 22
+        },
+        "null_rho_length_means_mean": 0.346846317885436,
+        "null_rho_length_means_sd": 0.44718873347643995,
+        "p_perm_length_means_two_sided": 0.20339830084957522,
+        "p_perm_length_means_le_menzerath": 0.9185407296351824,
+        "null_rho_seq_level_mean": 0.04143390563556928,
+        "null_rho_seq_level_sd": 0.03166309666451426,
+        "z_seq_level": 2.7642879275394674,
+        "p_perm_seq_level_two_sided": 0.005497251374312844,
+        "p_perm_seq_level_le_menzerath": 0.9985007496251874,
+        "q_BH_seq_level_two_sided": 0.009162085623854739,
+        "verdict": "POSITIVE_BLOCK_LENGTH_SCALING (anti-Menzerath; shared by comparanda)"
+      },
+      "SEAL_S_Raw_ICIT_Full_Lge3": {
+        "mean_block_len_by_L": {
+          "3": 1.2348837209302326,
+          "4": 1.4074074074074074,
+          "5": 1.4226190476190477,
+          "6": 1.443609022556391,
+          "7": 1.4844074844074844
+        },
+        "n_blocks_by_L": {
+          "3": 430,
+          "4": 486,
+          "5": 840,
+          "6": 665,
+          "7": 481
+        },
+        "rho_length_means_L3_7": 0.9999999999999999,
+        "rho_sequence_level_L3_7": 0.18122488453061855,
+        "block_meta": {
+          "n_blocks_3plus_freq3": 160,
+          "n_bigrams_freq3": 265,
+          "median_pmi_freq3": 2.4907597313354035,
+          "n_blocks_2_high_pmi": 132,
+          "n_total_multitoken_blocks": 292
+        },
+        "null_rho_length_means_mean": 0.8518,
+        "null_rho_length_means_sd": 0.14112675153917484,
+        "p_perm_length_means_two_sided": 0.6086956521739131,
+        "p_perm_length_means_le_menzerath": 1.0,
+        "null_rho_seq_level_mean": 0.22588876038942218,
+        "null_rho_seq_level_sd": 0.03013876627831563,
+        "z_seq_level": -1.481941080346696,
+        "p_perm_seq_level_two_sided": 0.1344327836081959,
+        "p_perm_seq_level_le_menzerath": 0.062468765617191405,
+        "q_BH_seq_level_two_sided": 0.16804097951024488,
+        "verdict": "NULL / NO_SCALING"
+      }
+    }
+  }
+}

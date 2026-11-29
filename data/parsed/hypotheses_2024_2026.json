@@ -1,0 +1,215 @@
+{
+  "source": "knowledge_base/01_neon_indus_dossier.md",
+  "section": "Part III: Falsifiable 2024-2026 Computational, Statistical & Non-Linguistic Hypotheses Matrix",
+  "record_count": 16,
+  "records": [
+    {
+      "study": "Raghavendra (Aug 2026), *On the Non-Specificity of Statistical Measures Used in Script Decipherment*, arXiv:2608.02999",
+      "peer_review_status_raw": "[Preprint — Not Peer-Reviewed] (arXiv cs.CL / OpenReview)",
+      "peer_review_tier": "preprint_or_contested_not_peer_reviewed",
+      "core_claim": "Builds SIGIL, a 3,000-text synthetic compositional non-linguistic emblem system (zero phonology). Matches the Indus corpus on all 6 exactly reproducible decision rules from a 54-method literature registry (repetition, directional asymmetry, entropy, lexical fit) and achieves high dictionary coverage for English, Sanskrit, and Tamil under sequential decoding.",
+      "corpus_used": "M77 / ICIT benchmarks vs. synthetic 3,000-text SIGIL corpus",
+      "null_model_result": "Constructive Counterexample Passed: SIGIL reproduces Indus-like entropy, Zipf, and classifier signatures; held-out grouped splits cause dictionary keys to collapse, proving coverage ≠ decipherment.",
+      "main_critique_or_withdrawal": "Independent audit (chinmaymk/indus-script) notes only 6 of 54 registry entries were exactly scored (and are correlated) and that SIGIL's generator code/corpus had not yet been publicly released alongside the arXiv PDF.",
+      "concrete_python_test": "Implement a 4-slot synthetic non-linguistic emblem generator (matching Indus length distribution $L \\sim 4.6$ and Zipf $\\alpha \\approx -1.42$) in Python; compute bigram conditional entropy $H(X_t \\mid X_{t-1})$, directional KL-divergence, and BiLSTM perplexity vs. M77 to verify complete distributional overlap.",
+      "sign_tokens": [],
+      "audit_status": "verified"
+    },
+    {
+      "study": "Tiwari (July 2026), *Statistical Structure in Indus Sign Sequences*, *Proc. 6th NLP4DH (ACL Anthology)*, 10.18653/v1/2026.nlp4dh-1.28",
+      "peer_review_status_raw": "Peer-Reviewed (ACL Workshop Proceedings — Tier 1)",
+      "peer_review_tier": "peer_reviewed",
+      "core_claim": "Combines unsupervised visual sign-morphology clustering, entropy analysis, KL-divergence, and BiLSTM neural sequence modeling; finds strong directional asymmetry and combinatorial structure incompatible with random generation, while staying agnostic between language and structured non-language.",
+      "corpus_used": "6,579 inscriptions (ICIT-derived + sign images)",
+      "null_model_result": "Outperforms random-generation null on entropy, KL-divergence, and BiLSTM next-sign prediction.",
+      "main_critique_or_withdrawal": "Does not include a structured non-linguistic synthetic control (such as SIGIL or heraldic/administrative templates); therefore cannot resolve the language vs. non-language debate.",
+      "concrete_python_test": "Train a lightweight PyTorch BiLSTM (character-level, 5-fold CV) on ICIT/M77 forward vs. reverse sequences; measure forward–backward cross-entropy asymmetry $\\Delta H_{\\text{dir}}$ and compare against length-matched synthetic slot-template strings.",
+      "sign_tokens": [],
+      "audit_status": "verified"
+    },
+    {
+      "study": "Nair (April 2026), *How Non-Linguistic Is the Indus Sign System? A Synthetic-Baseline Scorecard*, arXiv:2604.17828",
+      "peer_review_status_raw": "[Preprint — Not Peer-Reviewed] (arXiv cs.CL)",
+      "peer_review_tier": "preprint_or_contested_not_peer_reviewed",
+      "core_claim": "Operationalizes all four Farmer-Sproat-Witzel (2004) non-linguistic objections simultaneously against synthetic heraldic and administrative baselines; reports Zipf OLS slope −1.49 ($R^2 = 0.96$) and conditional entropy 3.23 bits.",
+      "corpus_used": "M77 / ICIT corpus vs. 2 synthetic non-linguistic baselines",
+      "null_model_result": "Independent replication (thewisecrab, Oct 2026) confirms Zipf slope (−1.40 to −1.44) and conditional entropy (3.43–3.60 bits).",
+      "main_critique_or_withdrawal": "At \\~4 signs/inscription, multi-metric scorecards remain sensitive to how the synthetic non-linguistic baseline is parameterized (as Raghavendra 2026 demonstrated with SIGIL).",
+      "concrete_python_test": "Recompute OLS Zipf slope ($\\log f$ vs. $\\log r$), Miller-Madow/NSB bias-corrected conditional entropy, and hapax legomena ratio on deduplicated M77 vs. ICIT across minimum-length filters ($L \\ge 3, 4, 5, 6$).",
+      "sign_tokens": [],
+      "audit_status": "verified"
+    },
+    {
+      "study": "Pierson / Glossa-Lab (May–Nov 2026), *161 Candidate Proto-Dravidian Anchors...* (Preprint v10, May 2026 / re-posted Nov 6, 2026 with supersession note) & *The Indus Script: A Hypothesis of 94 Sign Readings...* (Zenodo 10.5281/zenodo.20379070, v5.0.0, Oct 2026)",
+      "peer_review_status_raw": "[Preprint — Not Peer-Reviewed] (Zenodo / GitHub BitConcepts/glossa-lab)",
+      "peer_review_tier": "preprint_or_contested_not_peer_reviewed",
+      "core_claim": "Initially claimed 605, then 185, and in May 2026 (Preprint v10 title set) 161 \"validated\" Proto-Dravidian anchors via automated \"semantic anchoring.\" Following a rigorous self-audit in October 2026 (v5.0.0), withdrew the automated SA method and reduced the headline claim to a strict-core non-decipherment hypothesis of 94 sign readings + positional classes (explicitly retracting the 161-anchor headline in the Nov 6, 2026 v10 note).",
+      "corpus_used": "Holdat LLC Indus Corpus v3 (1,670 seals, 7,002 tokens, M77 IDs; non-public) + lipi/ICIT",
+      "null_model_result": "Major Falsifications: (1) Automated semantic anchoring scored 0.000 (0/115) on blind held-out inscriptions; (2) 91.8% grammar claim beaten by shuffled readings (94.2%); (3) Cross-check against attested Meluhhan personal names (6-name & 25-name tests) yielded no discriminative match; (4) Strict phonotactic violation rate 23.4% (270/1,154 seals) driven by headline signs M77:328, M77:211, M77:176, M77:342; (5) Only site-split positional classes held (85/87 = 97.7%).",
+      "main_critique_or_withdrawal": "Self-Audited Partial Withdrawal: Original corpora were not independent; earlier Dholavira toponym convergence withdrawn; independent GitHub audit (chinmaymk) confirms negative results on Meluhhan names and unverified M77 transcriptions.",
+      "concrete_python_test": "Run a site-held-out positional classifier (train dominant slot class {INIT, MED, TERM, MIX} on Mohenjo-daro + Harappa + Chanhu-daro; test on peripheral sites & Gulf seals) in Python; compare against random-slot permutations to isolate strictly positional vs. phonetic signal.",
+      "sign_tokens": [
+        "M77:328",
+        "M77:211",
+        "M77:176",
+        "M77:342"
+      ],
+      "audit_status": "verified"
+    },
+    {
+      "study": "thewisecrab (Oct–Nov 2026), *Null-Model-Calibrated Analysis of the Indus Script*, GitHub thewisecrab/indus-valley-script",
+      "peer_review_status_raw": "[Preprint + Open Code — Not Peer-Reviewed] (MIT code, CC BY 4.0 text; AI-assisted disclosure)",
+      "peer_review_tier": "preprint_or_contested_not_peer_reviewed",
+      "core_claim": "Audits 42 hand-sourced phonetic proposals (Parpola 1994, etc.), Yajnadevam's Sanskrit key, Field-Cady's Dravidian optimal-transport mapping, Yadav et al. (2010), and Kriger & Hunt / Diener (2026) against within-text, positional, and global shuffle nulls + positive controls (Sanskrit, Akkadian, US Constitution).",
+      "corpus_used": "Dual corpus: M77 (3,573 lines, 13,372 tokens) + ICIT-derived (yajnadevam/lipi, 5,679 texts)",
+      "null_model_result": "Zero phonetic keys beat null: (1) Yajnadevam real vs. shuffled Sanskrit parse 0.593 vs. 0.579 (positive controls drop 17–25 pts); (2) Arbitrary-text control parses 100% of US Constitution as Sanskrit; (3) Dravidian rebus fitting 0.073 real vs. 0.072 shuffled; (4) Field-Cady optimal transport mean leave-one-out $p = 0.56$; (5) Yadav et al. 74% restoration matched by frequency-only baseline (0.88); (6) 38 signs show $\\ge 85\\%$ positional role (28 replicate across both corpora; 7/8 pre-registered structural predictions pass).",
+      "main_critique_or_withdrawal": "Discloses heavy AI-agent involvement in code/visual sign judgments; relies on unlicensed secondary exports (lipi) for ICIT data (redistribution restricted).",
+      "concrete_python_test": "Clone or replicate evaluate_key.py: for any proposed sign→phoneme dictionary, score lexicon-segmentation coverage on real_texts vs. 1,000x within-text shuffles and positional-class-preserving shuffles, calibrated against Akkadian (CDLI) and Sanskrit positive controls.",
+      "sign_tokens": [],
+      "audit_status": "verified"
+    },
+    {
+      "study": "Bose (Sept 2026), *Sequential Structure Without a Linguistic Diagnosis: A Falsification-Oriented Analysis of the Indus Script*, ResearchGate & joyboseroy/indus_decipher",
+      "peer_review_status_raw": "[Preprint + Open Dataset — Not Peer-Reviewed] (Hugging Face / GitHub)",
+      "peer_review_tier": "preprint_or_contested_not_peer_reviewed",
+      "core_claim": "Evaluates cross-validated trigram-over-bigram predictive gain across two independent extractions of the M77/ICIT tradition (indusscript.in RMRL extraction + mayig CISI + indus_website); calibrates against synthetic continua and external languages.",
+      "corpus_used": "M77 (RMRL indusscript.in, Sept 2026), mayig (104 undamaged CISI unicorn seals), yajnadevam/indus-website",
+      "null_model_result": "Real Indus sequences exhibit reproducible trigram-over-bigram predictive gain (+0.143 and +0.158 bits across corpora), whereas mayig alone ($n=104$) is too small for reliable higher-order signal.",
+      "main_critique_or_withdrawal": "Explicitly concludes that reproducible trigram gain confirms sequential structure without diagnosing spoken language.",
+      "concrete_python_test": "Compute 10-fold cross-validated Kneser-Ney smoothed bigram vs. trigram cross-entropy gain ($\\Delta H_{3\\to 2}$) on deduplicated M77 and joyboseroy/indus_decipher (indus_website config), testing whether the gain disappears once exact/near-duplicate moulded tablets are removed.",
+      "sign_tokens": [],
+      "audit_status": "verified"
+    },
+    {
+      "study": "Sharman (July–Aug 2026), *The Indus Operating System: A Functional Decipherment of the Indus Valley Administrative Protocol* (v1.0 & v2.0), DOI: 10.17613/3ez9b-r6a76",
+      "peer_review_status_raw": "[Preprint — Not Peer-Reviewed] (Knowledge Commons / SoulDriver Research)",
+      "peer_review_tier": "preprint_or_contested_not_peer_reviewed",
+      "core_claim": "Proposes a non-linguistic two-channel administrative protocol: iconography = institutional identity (WHO); sign string = [HEADER][CONTENT][TERMINAL] transaction record (WHAT + HOW MUCH). Reports modal numeral G2 covaries with material/document class ($p \\le 0.019$) and duplicate formulas cluster in museum accession/Harappa trench space ($p < 0.0005$).",
+      "corpus_used": "2,543 objects (11,280 tokens, ICIT-derived) + 959 expansion texts",
+      "null_model_result": "v2.0 Self-Correction (Aug 9, 2026): v1.0's headline claim (78.8% held-out grammar parse vs. 27.1% order-shuffle null, $17.8\\sigma$) was killed when tested against an end-conditioned first-order Markov surrogate, which parsed 82.9% in-corpus and 88.0% out-of-corpus (beating real Indus texts); maintains a registry of 34 killed hypotheses.",
+      "main_critique_or_withdrawal": "Demonstrates why naive order-shuffle nulls produce massive false positives on short template-like texts; physical trench/accession clustering claims still require independent archaeological audit against excavation recording bias.",
+      "concrete_python_test": "Fit an end-conditioned 1st-order Markov chain (P(x_t | x_{t-1}, is_end)) on 80% of ICIT texts; generate 1,000 synthetic corpora and test whether any proposed slot grammar or transition rule exceeds the 1st-order Markov surrogate on held-out 20% texts.",
+      "sign_tokens": [],
+      "audit_status": "verified"
+    },
+    {
+      "study": "Kriger & Hunt (March 2026), *Positional Constraints, Sequence Uniqueness, and Stroke Numerals...* (Zenodo 19103880) & Kriger (May 2026, sole author), *The Credit Cards of the Bronze Age* (Zenodo 20040472)",
+      "peer_review_status_raw": "[Preprint — Not Peer-Reviewed] (Zenodo / IIIR; AI-assisted with Claude Opus 4.6)",
+      "peer_review_tier": "preprint_or_contested_not_peer_reviewed",
+      "core_claim": "Analyzes 179 Mohenjo-daro unicorn seals; argues inscriptions are non-linguistic institutional registration/credit codes (\"Bronze Age credit cards\"): 98.3% uniqueness ($p < 0.001$ vs. 91.2% permutation null), significant positional entropy variation (Friedman $\\chi^2(4) = 14.7, p = 0.005$), stroke numerals (15.4%) concentrated in penultimate slot, and numeral \"2\" = 66.9% of strokes.",
+      "corpus_used": "mayig/indus-valley-script-corpus (179 Mohenjo-daro unicorn seals, 1,003 tokens, 182 types)",
+      "null_model_result": "Passed internal 10,000x permutation test for uniqueness (98.3% vs. 91.2%) and binomial test for medial-only near-duplicate variation ($p = 0.008$).",
+      "main_critique_or_withdrawal": "Severe Sampling Bias & Over-Interpretation: Entire analysis rests on 179 seals of a *single motif* at a *single site* (mayig), ignoring mass-produced duplicate moulded tablets across Harappa/Mohenjo-daro where uniqueness drops sharply; high seal-legend uniqueness is also standard in linguistic Mesopotamian personal-name seals!",
+      "concrete_python_test": "Re-run Kriger & Hunt's uniqueness, Friedman positional-entropy, and penultimate-stroke tests across the *full* M77/ICIT corpus stratified by object_type (stamp_seal vs. moulded_tablet vs. incised_copper_tablet vs. pottery) and compare uniqueness against a length-matched corpus of Ur III Sumerian personal-name seals (CDLI).",
+      "sign_tokens": [],
+      "audit_status": "verified"
+    },
+    {
+      "study": "Diener (2026), *Excel in Clay II: The Meluhha Operating System*, Zenodo",
+      "peer_review_status_raw": "[Preprint — Not Peer-Reviewed] (Zenodo)",
+      "peer_review_tier": "preprint_or_contested_not_peer_reviewed",
+      "core_claim": "Extends Kriger & Hunt's statistics to 1,916 inscriptions (584 signs, 11,110 tokens), arguing the script is a rigid 5-field (P1–P5) non-linguistic cargo-tag database governing tariffs, commodities, and routing.",
+      "corpus_used": "1,916 verified inscriptions (584 signs)",
+      "null_model_result": "Relies on Kriger & Hunt's 98.31% uniqueness and Friedman $\\chi^2(4)=14.7$ figures; pre-registered audit by thewisecrab (Session 8, Oct 2026) tested its predictions against full-corpus baselines.",
+      "main_critique_or_withdrawal": "Conflates high sequence uniqueness (common to personal names/titles on seals) with SKU/VIN primary keys; lacks archaeological correlation with actual shipping bullae or commodity residues.",
+      "concrete_python_test": "Partition all 5-sign inscriptions in ICIT/M77 into positions P1–P5; compute per-position Shannon entropy $H(P_i)$ and mutual information $I(P_i; P_j)$ across all pairs to test whether rigid 5-field tariff-locking holds outside the mayig subset.",
+      "sign_tokens": [],
+      "audit_status": "verified"
+    },
+    {
+      "study": "Yajnadevam / Bharath Rao (2024–2026), *A Cryptanalytic Decipherment of the Indus Script*, Academia.edu / GitHub yajnadevam",
+      "peer_review_status_raw": "Tier 3 — Contested Claim [Not Peer-Reviewed]",
+      "peer_review_tier": "preprint_or_contested_not_peer_reviewed",
+      "core_claim": "Treats the corpus as a cryptogram of \"grammatically correct post-Vedic / Paninian Sanskrit\" using an abugida key linked to Brahmi; claims >500 (later 97% of corpus) inscriptions translated, plus Sumerian readings for Gulf seals.",
+      "corpus_used": "ICIT-derived (yajnadevam/lipi, \\~5,680 texts)",
+      "null_model_result": "Falsified by Independent Null-Model Audits (2026): thewisecrab (Oct 2026) showed real vs. shuffled Sanskrit parse scores are indistinguishable (0.593 vs. 0.579), while the same inventory/reading rules parse 100% of the US Constitution and 92–93% of random strings as Sanskrit; positional-preserving shuffle gain is only 4.6 pts vs. 21–34 pts for real Sanskrit/Akkadian keys.",
+      "main_critique_or_withdrawal": "Over-flexible consonant/vowel/allograph pooling and unconstrained word-splitting eliminate falsifiability; linguistic anachronism (post-Vedic/Classical Sanskrit in 2600 BCE + pseudo-Sanskrit glosses).",
+      "concrete_python_test": "Run thewisecrab's arbitrary-text control: apply Yajnadevam's exact sign→phoneme mapping and reading/splitting rules to 500 length-matched random Zipfian strings and English/Akkadian transliterations to reproduce the >90% false-positive Sanskrit parse rate.",
+      "sign_tokens": [],
+      "audit_status": "verified"
+    },
+    {
+      "study": "Field Cady (2025/2026), Optimal-Transport Proto-Dravidian Syllable Mapping (github.com/field-cady/indus_valley_script_corpus)",
+      "peer_review_status_raw": "[Preprint / Open Repo — Not Peer-Reviewed]",
+      "peer_review_tier": "preprint_or_contested_not_peer_reviewed",
+      "core_claim": "Mirrors lipi ICIT corpus (5,679 texts, 19,942 tokens) and applies optimal-transport distributional alignment to map 99 frequent Indus signs onto Proto-Dravidian syllables.",
+      "corpus_used": "ICIT-derived (5,679 inscriptions)",
+      "null_model_result": "Failed Null-Model Check (thewisecrab, Oct 2026): Per-sign leave-one-out shuffle test yields mean $p = 0.56$ across 99 signs—statistically indistinguishable from random phoneme assignment.",
+      "main_critique_or_withdrawal": "Distributional optimal transport aligns Zipfian marginal frequencies and coarse positional edges without recovering true phonological correspondences.",
+      "concrete_python_test": "Compute bigram transition matrices for top-100 Indus signs and top-100 Proto-Dravidian (DEDR) vs. Sumerian vs. random Markov syllables; run Gromov-Wasserstein optimal transport and verify whether alignment cost separates Dravidian from unrelated control languages.",
+      "sign_tokens": [],
+      "audit_status": "verified"
+    },
+    {
+      "study": "Neukart (2025), *Cracking the Code of the Indus Valley Civilization: A Computational Approach to Lost Knowledge*, SSRN 5141753",
+      "peer_review_status_raw": "Tier 3 — Contested Claim [Working Paper — Not Peer-Reviewed]",
+      "peer_review_tier": "preprint_or_contested_not_peer_reviewed",
+      "core_claim": "Proposes computational/cosmological sign readings via pattern-matching framework.",
+      "corpus_used": "Standard sign corpus (NOT_CONFIRMED_IN_SEARCH exact count)",
+      "null_model_result": "No peer-reviewed held-out or permutation-null validation located; flagged as falsification target in Glossa-Lab Phase-30.",
+      "main_critique_or_withdrawal": "Unverified cosmological/semantic assignments without independent epigraphic anchor or null-model calibration.",
+      "concrete_python_test": "Subject Neukart's sign-value table to the evaluate_key.py within-text shuffle benchmark to measure whether real sign order yields higher semantic coherence than permuted inscriptions.",
+      "sign_tokens": [],
+      "audit_status": "not_confirmed"
+    },
+    {
+      "study": "Mukhopadhyay (2023; 2025 preprint), *Semantic Scope of Indus Inscriptions* (*HSSC* 10, 2023) & *Gemstone/Fish-Signs and \"maṇi\"* (Aug 2025 preprint)",
+      "peer_review_status_raw": "Peer-Reviewed (2023, *Nature HSSC* — Tier 1); 2025 [Preprint — Not Peer-Reviewed]",
+      "peer_review_tier": "preprint_or_contested_not_peer_reviewed",
+      "core_claim": "Argues from archaeological context and sign-class distributions that Indus inscriptions are non-phonetic / semasiographic-logographic administrative records of taxation, craft/trade licensing, and commodity control; 2025 preprint links fish-signs to apotropaic \"fish-eye\" gemstones and Dravidian *maṇi*.",
+      "corpus_used": "M77 / CISI archaeological contexts & comparative lexical corpora",
+      "null_model_result": "Qualitative-statistical distribution of sign classes across object types (seals vs. tablets vs. weights); no formal blind held-out predictive score.",
+      "main_critique_or_withdrawal": "Scholars debate whether strict semasiography explains Gulf-seal syntax shifts (Parpola:16 twins anomaly), which look like phonetic/name adaptation across languages.",
+      "concrete_python_test": "Test Mukhopadhyay's functional segmentation quantitatively: compute normalized mutual information (NMI) between Indus sign clusters and {object_type, site, material, weight_context} in ICIT to check whether \"tax/licensing\" signs partition cleanly by artifact class.",
+      "sign_tokens": [
+        "Parpola:16"
+      ],
+      "audit_status": "verified"
+    },
+    {
+      "study": "Rajan & Sivanantham (Jan 2025), *Indus Signs and Graffiti Marks of Tamil Nadu: A Morphological Study* (TNSDA Monograph + tngraffiti.in)",
+      "peer_review_status_raw": "Institutional Monograph (Tamil Nadu State Dept. of Archaeology — Tier 1/2)",
+      "peer_review_tier": "institutional_monograph",
+      "core_claim": "Digitized 15,184 graffiti-bearing Iron Age potsherds from 140 Tamil Nadu sites (2,107 unique signs: 42 base signs, 544 variants, 1,521 composites); reports \\~60% morphological parallel with Indus seal signs and >90% parallel with Indus pottery graffiti.",
+      "corpus_used": "15,184 TN sherds (tngraffiti.in) vs. M77 / Harappan pottery graffiti",
+      "null_model_result": "Morphological shape comparison only; no statistical null-model test for simple geometric-stroke convergence (crosses, arrows, ladders, triangles) or positional syntax matching.",
+      "main_critique_or_withdrawal": "Simple geometric marks independently recur globally across unrelated prehistoric pottery; morphological overlap alone cannot prove linguistic or scriptural continuity across a >1,000-year gap.",
+      "concrete_python_test": "Scrape/ingest tngraffiti.in multi-sign graffiti sequences ($L \\ge 2$); test whether directed bigram transition probabilities and terminal-position biases (e.g., M77:342 jar-final bias) correlate with M77/ICIT beyond a random geometric-stroke null.",
+      "sign_tokens": [
+        "M77:342"
+      ],
+      "audit_status": "verified"
+    },
+    {
+      "study": "Ramani & Kishor (2024), *Deciphering the Indus Valley Script: Hierarchical Clustering and Dependency Tree Analysis*, *IJCA* 186(31):5–16",
+      "peer_review_status_raw": "Peer-Reviewed (Low-impact CS journal)",
+      "peer_review_tier": "peer_reviewed",
+      "core_claim": "Applies hierarchical clustering and dependency-tree induction to group Indus signs into syntactic/functional classes.",
+      "corpus_used": "M77 / standard sign sequences",
+      "null_model_result": "Unsupervised clustering without external phonetic ground truth or synthetic non-linguistic control.",
+      "main_critique_or_withdrawal": "Clustering detects positional co-occurrence regularities already established by Mahadevan (1977) and Yadav et al. (2010), not decipherment.",
+      "concrete_python_test": "Compare Ward/agglomerative clustering of sign-context TF-IDF vectors against known functional classes (INIT, MED, TERM, STROKE) using Adjusted Rand Index (ARI).",
+      "sign_tokens": [],
+      "audit_status": "verified"
+    },
+    {
+      "study": "Roif (2025a, 2025b); Muhammad (2023, 2024); Rjabchikov (April/July 2026)",
+      "peer_review_status_raw": "Tier 3 — Contested Claims [Preprints / SSRN / Eliva Press / Hermonassa]",
+      "peer_review_tier": "other",
+      "core_claim": "Roif (2025): Fish sign = /mi/ (*mīn*, \"coastal controller\" maritime guild marker) recurring at ports. Muhammad: Proposed a 40-sign \"Sindhu Prakrit\" alphabet in *The Alphabet of the Sindhu Prakrit* (2023), applied in 2024 preprints (*The Decoded Indus Seal M-282*, Preprints 202407.2105.v1; *The Indus Elephant Seals*, SSRN 5073283). Rjabchikov (2026): Proto-Indic / Indo-European hymn reading of Shinde & Willis copper plate (*Hermonassa* nr. 15).",
+      "corpus_used": "ICIT / CISI / Shinde-Willis copper plate",
+      "null_model_result": "Roif tested on Gulf seals by Glossa-Lab Phase-156 (3.19); Muhammad & Rjabchikov lack any null-model or held-out statistical validation.",
+      "main_critique_or_withdrawal": "Arbitrary phonetic/alphabetic reductions or unconstrained Indo-European/Dravidian etymologizing without shuffle controls.",
+      "concrete_python_test": "For Roif (2025): run a Fisher's exact / log-odds test in Python on ICIT/M77 checking whether core fish-family signs (e.g., M77:059, M77:060, M77:061, M77:065, M77:067; complete M77 fish subset [NEEDS_PRIMARY_CHECK] as non-fish signs intervene in 059–075) + jar (M77:342) are statistically enriched at coastal/port sites (Lothal, Dholavira, Gulf) vs. inland cities (Harappa, Kalibangan, Rakhigarhi) after controlling for sample size.",
+      "sign_tokens": [
+        "M77:059",
+        "M77:060",
+        "M77:061",
+        "M77:065",
+        "M77:067",
+        "M77:342"
+      ],
+      "audit_status": "needs_primary_check"
+    }
+  ]
+}

@@ -1,0 +1,3105 @@
+{
+  "experiment": "Experiment 3: Foreign-Syntax Gulf/Mesopotamian Seal Structural Audit",
+  "parameters": {
+    "seed": 20261128,
+    "n_permutations": 2000,
+    "lidstone_alpha": 0.1,
+    "trigram_interpolation_weights": {
+      "P3": 0.7,
+      "P2": 0.25,
+      "P1": 0.05
+    }
+  },
+  "tier_1a_dossier_verified": {
+    "verified_record_count": 6,
+    "verified_with_full_indus_sequence_count": 1,
+    "verified_records": [
+      {
+        "seal_id": "Gadd No. 1",
+        "m77_text_id": null,
+        "seal_morphology": "classic_square",
+        "syntax_status": "biscript",
+        "museum_ids": [
+          "BM 120573",
+          "U.7683"
+        ],
+        "sign_sequence": []
+      },
+      {
+        "seal_id": "Gadd No. 6",
+        "m77_text_id": null,
+        "seal_morphology": "cylinder",
+        "syntax_status": "iconographic_uninscribed",
+        "museum_ids": [
+          "BM 122947",
+          "U.16220",
+          "CDLI:P541065"
+        ],
+        "sign_sequence": []
+      },
+      {
+        "seal_id": "Susa Cylinder Seal",
+        "m77_text_id": "M77:9801",
+        "seal_morphology": "cylinder",
+        "syntax_status": "foreign",
+        "museum_ids": [
+          "Louvre Sb 2425"
+        ],
+        "sign_sequence": [
+          "M77:173",
+          "M77:010",
+          "M77:097",
+          "M77:121",
+          "M77:185",
+          "M77:097",
+          "M77:297",
+          "M77:057"
+        ]
+      },
+      {
+        "seal_id": "Tell Asmar Cylinder Seal",
+        "m77_text_id": null,
+        "seal_morphology": "cylinder",
+        "syntax_status": "iconographic_uninscribed",
+        "museum_ids": [
+          "IM 14674"
+        ],
+        "sign_sequence": []
+      },
+      {
+        "seal_id": "Tell es-Sulema Cylinder Seal",
+        "m77_text_id": null,
+        "seal_morphology": "cylinder",
+        "syntax_status": "diaspora",
+        "museum_ids": [
+          "IM 87798"
+        ],
+        "sign_sequence": []
+      },
+      {
+        "seal_id": "Jalalabad Cylinder Seal",
+        "m77_text_id": null,
+        "seal_morphology": "cylinder",
+        "syntax_status": "foreign",
+        "museum_ids": [
+          "NMI 2698"
+        ],
+        "sign_sequence": []
+      }
+    ],
+    "kish_seal_2_partial_audit_note": {
+      "seal_id": "Kish Seal 2",
+      "m77_text_id": "M77:9822",
+      "audit_status": "not_confirmed",
+      "sign_sequence_audit_status": "verified",
+      "museum_id_audit_status": "not_confirmed",
+      "sign_sequence": [
+        "M77:173",
+        "M77:403",
+        "M77:123",
+        "M77:102",
+        "M77:059",
+        "M77:249",
+        "M77:162",
+        "M77:342"
+      ]
+    }
+  },
+  "cross_verification": {
+    "m77_9801_matches_dossier_verbatim": true,
+    "m77_9822_matches_dossier_verbatim": true
+  },
+  "tier_1b_m77": {
+    "corpus": "M77",
+    "domestic_total_sequences": 2847,
+    "domestic_l_ge_2_sequences": 2658,
+    "domestic_vocab_size_incl_specials": 398,
+    "top5_domestic_finals": [
+      {
+        "sign": "M77:342",
+        "count": 831
+      },
+      {
+        "sign": "M77:176",
+        "count": 277
+      },
+      {
+        "sign": "M77:328",
+        "count": 268
+      },
+      {
+        "sign": "M77:211",
+        "count": 174
+      },
+      {
+        "sign": "M77:169",
+        "count": 115
+      }
+    ],
+    "loo_control_summary_by_length": {
+      "2": {
+        "n": 645,
+        "bg_int_mean": 3.7587,
+        "bg_int_sd": 2.7906,
+        "bg_bnd_mean": 3.9849,
+        "bg_bnd_sd": 1.9239,
+        "tg_mean": 4.1586,
+        "tg_sd": 1.9795
+      },
+      "3": {
+        "n": 523,
+        "bg_int_mean": 5.0127,
+        "bg_int_sd": 2.5877,
+        "bg_bnd_mean": 4.711,
+        "bg_bnd_sd": 1.7565,
+        "tg_mean": 4.8995,
+        "tg_sd": 1.6675
+      },
+      "4": {
+        "n": 473,
+        "bg_int_mean": 4.5971,
+        "bg_int_sd": 1.9727,
+        "bg_bnd_mean": 4.3335,
+        "bg_bnd_sd": 1.5894,
+        "tg_mean": 4.5429,
+        "tg_sd": 1.5074
+      },
+      "5": {
+        "n": 407,
+        "bg_int_mean": 5.0362,
+        "bg_int_sd": 1.768,
+        "bg_bnd_mean": 4.6716,
+        "bg_bnd_sd": 1.5129,
+        "tg_mean": 4.9088,
+        "tg_sd": 1.4458
+      },
+      "6": {
+        "n": 254,
+        "bg_int_mean": 5.2133,
+        "bg_int_sd": 1.6777,
+        "bg_bnd_mean": 4.8493,
+        "bg_bnd_sd": 1.4921,
+        "tg_mean": 5.1206,
+        "tg_sd": 1.4073
+      },
+      "7": {
+        "n": 186,
+        "bg_int_mean": 4.8516,
+        "bg_int_sd": 1.453,
+        "bg_bnd_mean": 4.6265,
+        "bg_bnd_sd": 1.3015,
+        "tg_mean": 4.809,
+        "tg_sd": 1.3839
+      },
+      "8": {
+        "n": 87,
+        "bg_int_mean": 5.1784,
+        "bg_int_sd": 1.4463,
+        "bg_bnd_mean": 5.0355,
+        "bg_bnd_sd": 1.2755,
+        "tg_mean": 5.1618,
+        "tg_sd": 1.3736
+      },
+      "9": {
+        "n": 36,
+        "bg_int_mean": 5.298,
+        "bg_int_sd": 0.907,
+        "bg_bnd_mean": 5.0053,
+        "bg_bnd_sd": 0.8885,
+        "tg_mean": 5.3107,
+        "tg_sd": 0.8929
+      },
+      "10": {
+        "n": 26,
+        "bg_int_mean": 5.4408,
+        "bg_int_sd": 1.0137,
+        "bg_bnd_mean": 5.2074,
+        "bg_bnd_sd": 0.9534,
+        "tg_mean": 5.4922,
+        "tg_sd": 0.9454
+      },
+      "11": {
+        "n": 17,
+        "bg_int_mean": 3.5882,
+        "bg_int_sd": 1.3328,
+        "bg_bnd_mean": 3.5749,
+        "bg_bnd_sd": 1.2131,
+        "tg_mean": 3.6939,
+        "tg_sd": 1.3771
+      },
+      "12": {
+        "n": 1,
+        "bg_int_mean": 5.946,
+        "bg_int_sd": 0.0,
+        "bg_bnd_mean": 5.7457,
+        "bg_bnd_sd": 0.0,
+        "tg_mean": 6.1362,
+        "tg_sd": 0.0
+      },
+      "13": {
+        "n": 1,
+        "bg_int_mean": 4.0495,
+        "bg_int_sd": 0.0,
+        "bg_bnd_mean": 3.8305,
+        "bg_bnd_sd": 0.0,
+        "tg_mean": 4.116,
+        "tg_sd": 0.0
+      },
+      "14": {
+        "n": 2,
+        "bg_int_mean": 5.2719,
+        "bg_int_sd": 0.1882,
+        "bg_bnd_mean": 5.1151,
+        "bg_bnd_sd": 0.2361,
+        "tg_mean": 5.4622,
+        "tg_sd": 0.2894
+      }
+    },
+    "external_objects_scored": [
+      {
+        "corpus_id": "M77:9801.0",
+        "m77_base_id": "M77:9801",
+        "dossier_seal_id": "Susa Cylinder Seal",
+        "dossier_audit_status": "verified",
+        "dossier_morphology": "cylinder",
+        "group_role": "gulf_round_susa",
+        "sign_sequence": [
+          "M77:173",
+          "M77:010",
+          "M77:097",
+          "M77:121",
+          "M77:185",
+          "M77:097",
+          "M77:297",
+          "M77:057"
+        ],
+        "length": 8,
+        "n_loo_controls": 87,
+        "bigram_surprisal_internal_bits": 8.4172,
+        "bigram_surprisal_boundary_bits": 8.3383,
+        "trigram_surprisal_bits": 7.8565,
+        "unseen_bigram_rate": 0.7143,
+        "unseen_bigram_boundary_rate": 0.6667,
+        "unseen_trigram_rate": 0.7778,
+        "p_bigram_internal": 0.022727,
+        "p_bigram": 0.022727,
+        "p_trigram": 0.034091,
+        "z_bigram_internal": 2.2394,
+        "z_bigram_boundary": 2.5895,
+        "z_trigram": 1.9618,
+        "q_bigram_internal": 0.063726,
+        "q_bigram": 0.049242,
+        "q_trigram": 0.088637,
+        "classification": "Statistically Foreign-Syntax",
+        "strict_p01_and_q05": false,
+        "q_bh_le_05": true
+      },
+      {
+        "corpus_id": "M77:9811.0",
+        "m77_base_id": "M77:9811",
+        "dossier_seal_id": "Umma Clay Sealing",
+        "dossier_audit_status": "not_confirmed",
+        "dossier_morphology": "sealing",
+        "group_role": "sealing",
+        "sign_sequence": [
+          "M77:029",
+          "M77:336",
+          "M77:099",
+          "M77:104",
+          "M77:162"
+        ],
+        "length": 5,
+        "n_loo_controls": 407,
+        "bigram_surprisal_internal_bits": 6.007,
+        "bigram_surprisal_boundary_bits": 6.1245,
+        "trigram_surprisal_bits": 6.4999,
+        "unseen_bigram_rate": 0.25,
+        "unseen_bigram_boundary_rate": 0.1667,
+        "unseen_trigram_rate": 0.5,
+        "p_bigram_internal": 0.276961,
+        "p_bigram": 0.17402,
+        "p_trigram": 0.156863,
+        "z_bigram_internal": 0.5491,
+        "z_bigram_boundary": 0.9604,
+        "z_trigram": 1.1005,
+        "q_bigram_internal": 0.300041,
+        "q_bigram": 0.226226,
+        "q_trigram": 0.203922,
+        "classification": "Indus-Internal Diaspora",
+        "strict_p01_and_q05": false,
+        "q_bh_le_05": false
+      },
+      {
+        "corpus_id": "M77:9822.0",
+        "m77_base_id": "M77:9822",
+        "dossier_seal_id": "Kish Seal 2",
+        "dossier_audit_status": "not_confirmed",
+        "dossier_morphology": "classic_square",
+        "group_role": "classic_square_exported",
+        "sign_sequence": [
+          "M77:173",
+          "M77:403",
+          "M77:123",
+          "M77:102",
+          "M77:059",
+          "M77:249",
+          "M77:162",
+          "M77:342"
+        ],
+        "length": 8,
+        "n_loo_controls": 87,
+        "bigram_surprisal_internal_bits": 4.92,
+        "bigram_surprisal_boundary_bits": 4.702,
+        "trigram_surprisal_bits": 4.9779,
+        "unseen_bigram_rate": 0.1429,
+        "unseen_bigram_boundary_rate": 0.1111,
+        "unseen_trigram_rate": 0.3333,
+        "p_bigram_internal": 0.511364,
+        "p_bigram": 0.534091,
+        "p_trigram": 0.556818,
+        "z_bigram_internal": -0.1786,
+        "z_bigram_boundary": -0.2615,
+        "z_trigram": -0.1339,
+        "q_bigram_internal": 0.511364,
+        "q_bigram": 0.534091,
+        "q_trigram": 0.556818,
+        "classification": "Indus-Internal Diaspora",
+        "strict_p01_and_q05": false,
+        "q_bh_le_05": false
+      },
+      {
+        "corpus_id": "M77:9832.0",
+        "m77_base_id": "M77:9832",
+        "dossier_seal_id": "Gadd No. 2",
+        "dossier_audit_status": "not_confirmed",
+        "dossier_morphology": "round_gulf",
+        "group_role": "gulf_round_susa",
+        "sign_sequence": [
+          "M77:254",
+          "M77:074",
+          "M77:297",
+          "M77:184",
+          "M77:003"
+        ],
+        "length": 5,
+        "n_loo_controls": 407,
+        "bigram_surprisal_internal_bits": 9.059,
+        "bigram_surprisal_boundary_bits": 9.2447,
+        "trigram_surprisal_bits": 8.6044,
+        "unseen_bigram_rate": 1.0,
+        "unseen_bigram_boundary_rate": 0.8333,
+        "unseen_trigram_rate": 0.8333,
+        "p_bigram_internal": 0.026961,
+        "p_bigram": 0.002451,
+        "p_trigram": 0.004902,
+        "z_bigram_internal": 2.2753,
+        "z_bigram_boundary": 3.0228,
+        "z_trigram": 2.556,
+        "q_bigram_internal": 0.063726,
+        "q_bigram": 0.015932,
+        "q_trigram": 0.031863,
+        "classification": "Statistically Foreign-Syntax",
+        "strict_p01_and_q05": true,
+        "q_bh_le_05": true
+      },
+      {
+        "corpus_id": "M77:9842.0",
+        "m77_base_id": "M77:9842",
+        "dossier_seal_id": null,
+        "dossier_audit_status": null,
+        "dossier_morphology": "unlinked_external",
+        "group_role": "gulf_other_unlinked_ext",
+        "sign_sequence": [
+          "M77:175",
+          "M77:012",
+          "M77:182"
+        ],
+        "length": 3,
+        "n_loo_controls": 523,
+        "bigram_surprisal_internal_bits": 8.1297,
+        "bigram_surprisal_boundary_bits": 7.2393,
+        "trigram_surprisal_bits": 7.4642,
+        "unseen_bigram_rate": 0.5,
+        "unseen_bigram_boundary_rate": 0.25,
+        "unseen_trigram_rate": 0.75,
+        "p_bigram_internal": 0.148855,
+        "p_bigram": 0.112595,
+        "p_trigram": 0.083969,
+        "z_bigram_internal": 1.2046,
+        "z_bigram_boundary": 1.4394,
+        "z_trigram": 1.5381,
+        "q_bigram_internal": 0.215013,
+        "q_bigram": 0.162637,
+        "q_trigram": 0.159313,
+        "classification": "Indus-Internal Diaspora",
+        "strict_p01_and_q05": false,
+        "q_bh_le_05": false
+      },
+      {
+        "corpus_id": "M77:9846.0",
+        "m77_base_id": "M77:9846",
+        "dossier_seal_id": "Gadd No. 16",
+        "dossier_audit_status": "not_confirmed",
+        "dossier_morphology": "round_gulf",
+        "group_role": "gulf_round_susa",
+        "sign_sequence": [
+          "M77:171",
+          "M77:387",
+          "M77:097",
+          "M77:341",
+          "M77:107"
+        ],
+        "length": 5,
+        "n_loo_controls": 407,
+        "bigram_surprisal_internal_bits": 10.1699,
+        "bigram_surprisal_boundary_bits": 8.5902,
+        "trigram_surprisal_bits": 7.9897,
+        "unseen_bigram_rate": 1.0,
+        "unseen_bigram_boundary_rate": 0.6667,
+        "unseen_trigram_rate": 0.8333,
+        "p_bigram_internal": 0.004902,
+        "p_bigram": 0.012255,
+        "p_trigram": 0.02451,
+        "z_bigram_internal": 2.9036,
+        "z_bigram_boundary": 2.5902,
+        "z_trigram": 2.1309,
+        "q_bigram_internal": 0.031863,
+        "q_bigram": 0.039829,
+        "q_trigram": 0.079658,
+        "classification": "Statistically Foreign-Syntax",
+        "strict_p01_and_q05": false,
+        "q_bh_le_05": true
+      },
+      {
+        "corpus_id": "M77:9851.0",
+        "m77_base_id": "M77:9851",
+        "dossier_seal_id": "Telloh / Girsu Seal 1",
+        "dossier_audit_status": "not_confirmed",
+        "dossier_morphology": "classic_square",
+        "group_role": "classic_square_exported",
+        "sign_sequence": [
+          "M77:327",
+          "M77:128",
+          "M77:162",
+          "M77:048",
+          "M77:015"
+        ],
+        "length": 5,
+        "n_loo_controls": 407,
+        "bigram_surprisal_internal_bits": 6.5547,
+        "bigram_surprisal_boundary_bits": 5.9542,
+        "trigram_surprisal_bits": 6.7723,
+        "unseen_bigram_rate": 0.25,
+        "unseen_bigram_boundary_rate": 0.1667,
+        "unseen_trigram_rate": 0.6667,
+        "p_bigram_internal": 0.213235,
+        "p_bigram": 0.203431,
+        "p_trigram": 0.125,
+        "z_bigram_internal": 0.8589,
+        "z_bigram_boundary": 0.8478,
+        "z_trigram": 1.2889,
+        "q_bigram_internal": 0.252005,
+        "q_bigram": 0.240418,
+        "q_trigram": 0.180556,
+        "classification": "Indus-Internal Diaspora",
+        "strict_p01_and_q05": false,
+        "q_bh_le_05": false
+      },
+      {
+        "corpus_id": "M77:9852.0",
+        "m77_base_id": "M77:9852",
+        "dossier_seal_id": "Telloh / Girsu Seal 2",
+        "dossier_audit_status": "needs_primary_check",
+        "dossier_morphology": "hybrid_round",
+        "group_role": "gulf_round_susa",
+        "sign_sequence": [
+          "M77:051",
+          "M77:103",
+          "M77:345",
+          "M77:307",
+          "M77:342"
+        ],
+        "length": 5,
+        "n_loo_controls": 407,
+        "bigram_surprisal_internal_bits": 8.3426,
+        "bigram_surprisal_boundary_bits": 6.8058,
+        "trigram_surprisal_bits": 6.9832,
+        "unseen_bigram_rate": 0.75,
+        "unseen_bigram_boundary_rate": 0.5,
+        "unseen_trigram_rate": 0.6667,
+        "p_bigram_internal": 0.058824,
+        "p_bigram": 0.110294,
+        "p_trigram": 0.102941,
+        "z_bigram_internal": 1.8701,
+        "z_bigram_boundary": 1.4107,
+        "z_trigram": 1.4347,
+        "q_bigram_internal": 0.109245,
+        "q_bigram": 0.162637,
+        "q_trigram": 0.167279,
+        "classification": "Indus-Internal Diaspora",
+        "strict_p01_and_q05": false,
+        "q_bh_le_05": false
+      },
+      {
+        "corpus_id": "M77:9901.0",
+        "m77_base_id": "M77:9901",
+        "dossier_seal_id": "Gadd No. 17",
+        "dossier_audit_status": "not_confirmed",
+        "dossier_morphology": "round_gulf",
+        "group_role": "gulf_round_susa",
+        "sign_sequence": [
+          "M77:178",
+          "M77:053",
+          "M77:097",
+          "M77:342",
+          "M77:342"
+        ],
+        "length": 5,
+        "n_loo_controls": 407,
+        "bigram_surprisal_internal_bits": 10.9195,
+        "bigram_surprisal_boundary_bits": 8.6063,
+        "trigram_surprisal_bits": 7.0793,
+        "unseen_bigram_rate": 1.0,
+        "unseen_bigram_boundary_rate": 0.6667,
+        "unseen_trigram_rate": 0.8333,
+        "p_bigram_internal": 0.002451,
+        "p_bigram": 0.012255,
+        "p_trigram": 0.085784,
+        "z_bigram_internal": 3.3276,
+        "z_bigram_boundary": 2.6008,
+        "z_trigram": 1.5012,
+        "q_bigram_internal": 0.031863,
+        "q_bigram": 0.039829,
+        "q_trigram": 0.159313,
+        "classification": "Statistically Foreign-Syntax",
+        "strict_p01_and_q05": false,
+        "q_bh_le_05": true
+      },
+      {
+        "corpus_id": "M77:9902.0",
+        "m77_base_id": "M77:9902",
+        "dossier_seal_id": "Gadd No. 18",
+        "dossier_audit_status": "not_confirmed",
+        "dossier_morphology": "round_gulf",
+        "group_role": "gulf_round_susa",
+        "sign_sequence": [
+          "M77:065",
+          "M77:001",
+          "M77:001",
+          "M77:245",
+          "M77:245"
+        ],
+        "length": 5,
+        "n_loo_controls": 407,
+        "bigram_surprisal_internal_bits": 6.7888,
+        "bigram_surprisal_boundary_bits": 5.8216,
+        "trigram_surprisal_bits": 5.8284,
+        "unseen_bigram_rate": 0.5,
+        "unseen_bigram_boundary_rate": 0.3333,
+        "unseen_trigram_rate": 0.6667,
+        "p_bigram_internal": 0.181373,
+        "p_bigram": 0.235294,
+        "p_trigram": 0.294118,
+        "z_bigram_internal": 0.9913,
+        "z_bigram_boundary": 0.7602,
+        "z_trigram": 0.6361,
+        "q_bigram_internal": 0.235785,
+        "q_bigram": 0.254902,
+        "q_trigram": 0.318628,
+        "classification": "Indus-Internal Diaspora",
+        "strict_p01_and_q05": false,
+        "q_bh_le_05": false
+      },
+      {
+        "corpus_id": "M77:9903.0",
+        "m77_base_id": "M77:9903",
+        "dossier_seal_id": null,
+        "dossier_audit_status": null,
+        "dossier_morphology": "unlinked_external",
+        "group_role": "gulf_other_unlinked_ext",
+        "sign_sequence": [
+          "M77:018",
+          "M77:102",
+          "M77:059",
+          "M77:098",
+          "M77:294",
+          "M77:134",
+          "M77:089"
+        ],
+        "length": 7,
+        "n_loo_controls": 186,
+        "bigram_surprisal_internal_bits": 8.2602,
+        "bigram_surprisal_boundary_bits": 7.8649,
+        "trigram_surprisal_bits": 7.8849,
+        "unseen_bigram_rate": 0.6667,
+        "unseen_bigram_boundary_rate": 0.5,
+        "unseen_trigram_rate": 0.875,
+        "p_bigram_internal": 0.02139,
+        "p_bigram": 0.016043,
+        "p_trigram": 0.016043,
+        "z_bigram_internal": 2.3459,
+        "z_bigram_boundary": 2.4882,
+        "z_trigram": 2.2226,
+        "q_bigram_internal": 0.063726,
+        "q_bigram": 0.041712,
+        "q_trigram": 0.06952,
+        "classification": "Statistically Foreign-Syntax",
+        "strict_p01_and_q05": false,
+        "q_bh_le_05": true
+      },
+      {
+        "corpus_id": "M77:9904.0",
+        "m77_base_id": "M77:9904",
+        "dossier_seal_id": null,
+        "dossier_audit_status": null,
+        "dossier_morphology": "unlinked_external",
+        "group_role": "gulf_other_unlinked_ext",
+        "sign_sequence": [
+          "M77:011",
+          "M77:326",
+          "M77:021",
+          "M77:021",
+          "M77:153"
+        ],
+        "length": 5,
+        "n_loo_controls": 407,
+        "bigram_surprisal_internal_bits": 8.8634,
+        "bigram_surprisal_boundary_bits": 9.9117,
+        "trigram_surprisal_bits": 9.3355,
+        "unseen_bigram_rate": 1.0,
+        "unseen_bigram_boundary_rate": 1.0,
+        "unseen_trigram_rate": 1.0,
+        "p_bigram_internal": 0.029412,
+        "p_bigram": 0.002451,
+        "p_trigram": 0.002451,
+        "z_bigram_internal": 2.1647,
+        "z_bigram_boundary": 3.4637,
+        "z_trigram": 3.0617,
+        "q_bigram_internal": 0.063726,
+        "q_bigram": 0.015932,
+        "q_trigram": 0.031863,
+        "classification": "Statistically Foreign-Syntax",
+        "strict_p01_and_q05": true,
+        "q_bh_le_05": true
+      },
+      {
+        "corpus_id": "M77:9905.0",
+        "m77_base_id": "M77:9905",
+        "dossier_seal_id": null,
+        "dossier_audit_status": null,
+        "dossier_morphology": "unlinked_external",
+        "group_role": "gulf_other_unlinked_ext",
+        "sign_sequence": [
+          "M77:059",
+          "M77:059",
+          "M77:167"
+        ],
+        "length": 3,
+        "n_loo_controls": 523,
+        "bigram_surprisal_internal_bits": 8.8943,
+        "bigram_surprisal_boundary_bits": 7.2535,
+        "trigram_surprisal_bits": 6.4996,
+        "unseen_bigram_rate": 0.5,
+        "unseen_bigram_boundary_rate": 0.25,
+        "unseen_trigram_rate": 0.5,
+        "p_bigram_internal": 0.108779,
+        "p_bigram": 0.112595,
+        "p_trigram": 0.198473,
+        "z_bigram_internal": 1.5,
+        "z_bigram_boundary": 1.4475,
+        "z_trigram": 0.9596,
+        "q_bigram_internal": 0.176766,
+        "q_bigram": 0.162637,
+        "q_trigram": 0.234559,
+        "classification": "Indus-Internal Diaspora",
+        "strict_p01_and_q05": false,
+        "q_bh_le_05": false
+      }
+    ],
+    "group_permutation_tests": {
+      "primary_gulf_round_susa": {
+        "label": "Primary Gulf/Round/Susa",
+        "n_target": 6,
+        "n_square": 2,
+        "vs_length_matched_domestic": {
+          "bigram_surprisal_internal_bits": {
+            "n_target": 6,
+            "n_control": 494,
+            "target_mean": 8.9495,
+            "control_mean": 5.0612,
+            "diff": 3.8883,
+            "perm_null_mean": -0.0213,
+            "perm_null_sd": 0.7377,
+            "p_value": 0.0004997501249375312
+          },
+          "bigram_surprisal_boundary_bits": {
+            "n_target": 6,
+            "n_control": 494,
+            "target_mean": 7.9011,
+            "control_mean": 4.7357,
+            "diff": 3.1655,
+            "perm_null_mean": 0.0019,
+            "perm_null_sd": 0.6245,
+            "p_value": 0.0004997501249375312
+          },
+          "trigram_surprisal_bits": {
+            "n_target": 6,
+            "n_control": 494,
+            "target_mean": 7.3902,
+            "control_mean": 4.9533,
+            "diff": 2.4369,
+            "perm_null_mean": 0.024,
+            "perm_null_sd": 0.6059,
+            "p_value": 0.0004997501249375312
+          }
+        },
+        "vs_classic_square_exported": {
+          "bigram_surprisal_internal_bits_raw": {
+            "n_a": 6,
+            "n_b": 2,
+            "mean_a": 8.9495,
+            "mean_b": 5.7374,
+            "diff": 3.2121,
+            "perm_null_mean": -0.0336,
+            "perm_null_sd": 1.6219,
+            "p_value": 0.03248375812093953
+          },
+          "bigram_surprisal_internal_bits_z_len_norm": {
+            "n_a": 6,
+            "n_b": 2,
+            "mean_a": 2.2679,
+            "mean_b": 0.3402,
+            "diff": 1.9277,
+            "perm_null_mean": -0.0173,
+            "perm_null_sd": 0.9504,
+            "p_value": 0.03398300849575212
+          },
+          "bigram_surprisal_boundary_bits_raw": {
+            "n_a": 6,
+            "n_b": 2,
+            "mean_a": 7.9011,
+            "mean_b": 5.3281,
+            "diff": 2.573,
+            "perm_null_mean": -0.0483,
+            "perm_null_sd": 1.3415,
+            "p_value": 0.06346826586706647
+          },
+          "bigram_surprisal_boundary_bits_z_len_norm": {
+            "n_a": 6,
+            "n_b": 2,
+            "mean_a": 2.1624,
+            "mean_b": 0.2932,
+            "diff": 1.8692,
+            "perm_null_mean": 0.0132,
+            "perm_null_sd": 0.9577,
+            "p_value": 0.07496251874062969
+          },
+          "trigram_surprisal_bits_raw": {
+            "n_a": 6,
+            "n_b": 2,
+            "mean_a": 7.3902,
+            "mean_b": 5.8751,
+            "diff": 1.5151,
+            "perm_null_mean": 0.0359,
+            "perm_null_sd": 0.9675,
+            "p_value": 0.07596201899050475
+          },
+          "trigram_surprisal_bits_z_len_norm": {
+            "n_a": 6,
+            "n_b": 2,
+            "mean_a": 1.7035,
+            "mean_b": 0.5775,
+            "diff": 1.126,
+            "perm_null_mean": 0.017,
+            "perm_null_sd": 0.7262,
+            "p_value": 0.07796101949025487
+          }
+        }
+      },
+      "sensitivity_incl_unlinked_or_prism": {
+        "label": "Sensitivity incl. unlinked external / prism",
+        "n_target": 10,
+        "n_square": 2,
+        "vs_length_matched_domestic": {
+          "bigram_surprisal_internal_bits": {
+            "n_target": 10,
+            "n_control": 1203,
+            "target_mean": 8.7845,
+            "control_mean": 5.0077,
+            "diff": 3.7767,
+            "perm_null_mean": 0.0426,
+            "perm_null_sd": 0.6241,
+            "p_value": 0.0004997501249375312
+          },
+          "bigram_surprisal_boundary_bits": {
+            "n_target": 10,
+            "n_control": 1203,
+            "target_mean": 7.9676,
+            "control_mean": 4.7081,
+            "diff": 3.2596,
+            "perm_null_mean": 0.0045,
+            "perm_null_sd": 0.4973,
+            "p_value": 0.0004997501249375312
+          },
+          "trigram_surprisal_bits": {
+            "n_target": 10,
+            "n_control": 1203,
+            "target_mean": 7.5526,
+            "control_mean": 4.9076,
+            "diff": 2.645,
+            "perm_null_mean": 0.0337,
+            "perm_null_sd": 0.4745,
+            "p_value": 0.0004997501249375312
+          }
+        },
+        "vs_classic_square_exported": {
+          "bigram_surprisal_internal_bits_raw": {
+            "n_a": 10,
+            "n_b": 2,
+            "mean_a": 8.7845,
+            "mean_b": 5.7374,
+            "diff": 3.0471,
+            "perm_null_mean": 0.0336,
+            "perm_null_sd": 1.2368,
+            "p_value": 0.017991004497751123
+          },
+          "bigram_surprisal_internal_bits_z_len_norm": {
+            "n_a": 10,
+            "n_b": 2,
+            "mean_a": 2.0823,
+            "mean_b": 0.3402,
+            "diff": 1.7421,
+            "perm_null_mean": 0.0038,
+            "perm_null_sd": 0.7532,
+            "p_value": 0.02048975512243878
+          },
+          "bigram_surprisal_boundary_bits_raw": {
+            "n_a": 10,
+            "n_b": 2,
+            "mean_a": 7.9676,
+            "mean_b": 5.3281,
+            "diff": 2.6395,
+            "perm_null_mean": -0.0017,
+            "perm_null_sd": 1.1797,
+            "p_value": 0.02848575712143928
+          },
+          "bigram_surprisal_boundary_bits_z_len_norm": {
+            "n_a": 10,
+            "n_b": 2,
+            "mean_a": 2.1813,
+            "mean_b": 0.2932,
+            "diff": 1.8882,
+            "perm_null_mean": -0.0189,
+            "perm_null_sd": 0.8413,
+            "p_value": 0.025987006496751622
+          },
+          "trigram_surprisal_bits_raw": {
+            "n_a": 10,
+            "n_b": 2,
+            "mean_a": 7.5526,
+            "mean_b": 5.8751,
+            "diff": 1.6775,
+            "perm_null_mean": -0.021,
+            "perm_null_sd": 0.9173,
+            "p_value": 0.04597701149425287
+          },
+          "trigram_surprisal_bits_z_len_norm": {
+            "n_a": 10,
+            "n_b": 2,
+            "mean_a": 1.8003,
+            "mean_b": 0.5775,
+            "diff": 1.2228,
+            "perm_null_mean": -0.0429,
+            "perm_null_sd": 0.6776,
+            "p_value": 0.041979010494752625
+          }
+        }
+      }
+    },
+    "structural_comparisons": {
+      "foreign_syntax_vs_domestic": {
+        "label": "Statistically Foreign-Syntax vs Domestic",
+        "n_subset": 6,
+        "n_domestic": 2658,
+        "metrics": {
+          "length": {
+            "unstratified": {
+              "n_a": 6,
+              "n_b": 2658,
+              "mean_a": 5.8333,
+              "mean_b": 4.1881,
+              "diff": 1.6452,
+              "perm_null_mean": -0.0004,
+              "perm_null_sd": 0.8076,
+              "p_value": 0.04897551224387806
+            },
+            "q_bh_unstratified": 0.073463
+          },
+          "adj_repetition": {
+            "unstratified": {
+              "n_a": 6,
+              "n_b": 2658,
+              "mean_a": 0.3333,
+              "mean_b": 0.0553,
+              "diff": 0.278,
+              "perm_null_mean": 0.0027,
+              "perm_null_sd": 0.0948,
+              "p_value": 0.043478260869565216
+            },
+            "length_matched": {
+              "n_target": 6,
+              "n_control": 680,
+              "target_mean": 0.3333,
+              "control_mean": 0.0985,
+              "diff": 0.2348,
+              "perm_null_mean": 0.0098,
+              "perm_null_sd": 0.1251,
+              "p_value": 0.12743628185907047
+            },
+            "q_bh_unstratified": 0.073463
+          },
+          "within_reduplication": {
+            "unstratified": {
+              "n_a": 6,
+              "n_b": 2658,
+              "mean_a": 0.5,
+              "mean_b": 0.0801,
+              "diff": 0.4199,
+              "perm_null_mean": 0.0029,
+              "perm_null_sd": 0.1134,
+              "p_value": 0.0074962518740629685
+            },
+            "length_matched": {
+              "n_target": 6,
+              "n_control": 680,
+              "target_mean": 0.5,
+              "control_mean": 0.1515,
+              "diff": 0.3485,
+              "perm_null_mean": 0.0095,
+              "perm_null_sd": 0.1418,
+              "p_value": 0.04097951024487756
+            },
+            "q_bh_unstratified": 0.044978
+          },
+          "jar_final": {
+            "unstratified": {
+              "n_a": 6,
+              "n_b": 2658,
+              "mean_a": 0.1667,
+              "mean_b": 0.3126,
+              "diff": -0.146,
+              "perm_null_mean": 0.0004,
+              "perm_null_sd": 0.1909,
+              "p_value": 0.39730134932533734
+            },
+            "length_matched": {
+              "n_target": 6,
+              "n_control": 680,
+              "target_mean": 0.1667,
+              "control_mean": 0.3779,
+              "diff": -0.2113,
+              "perm_null_mean": -0.0149,
+              "perm_null_sd": 0.1925,
+              "p_value": 0.29035482258870565
+            },
+            "q_bh_unstratified": 0.476762
+          },
+          "top5_final": {
+            "unstratified": {
+              "n_a": 6,
+              "n_b": 2658,
+              "mean_a": 0.1667,
+              "mean_b": 0.6264,
+              "diff": -0.4597,
+              "perm_null_mean": -0.0039,
+              "perm_null_sd": 0.1979,
+              "p_value": 0.03498250874562719
+            },
+            "length_matched": {
+              "n_target": 6,
+              "n_control": 680,
+              "target_mean": 0.1667,
+              "control_mean": 0.6456,
+              "diff": -0.4789,
+              "perm_null_mean": -0.0053,
+              "perm_null_sd": 0.1948,
+              "p_value": 0.02448775612193903
+            },
+            "q_bh_unstratified": 0.073463
+          },
+          "init_twins_man": {
+            "unstratified": {
+              "n_a": 6,
+              "n_b": 2658,
+              "mean_a": 0.0,
+              "mean_b": 0.0064,
+              "diff": -0.0064,
+              "perm_null_mean": 0.0007,
+              "perm_null_sd": 0.0341,
+              "p_value": 1.0
+            },
+            "length_matched": {
+              "n_target": 6,
+              "n_control": 680,
+              "target_mean": 0.0,
+              "control_mean": 0.0103,
+              "diff": -0.0103,
+              "perm_null_mean": 0.0018,
+              "perm_null_sd": 0.0435,
+              "p_value": 1.0
+            },
+            "q_bh_unstratified": 1.0
+          }
+        }
+      },
+      "gulf_round_susa_vs_domestic": {
+        "label": "Gulf/Round/Susa vs Domestic",
+        "n_subset": 6,
+        "n_domestic": 2658,
+        "metrics": {
+          "length": {
+            "unstratified": {
+              "n_a": 6,
+              "n_b": 2658,
+              "mean_a": 5.5,
+              "mean_b": 4.1881,
+              "diff": 1.3119,
+              "perm_null_mean": -0.0059,
+              "perm_null_sd": 0.7999,
+              "p_value": 0.10644677661169415
+            },
+            "q_bh_unstratified": 0.209145
+          },
+          "adj_repetition": {
+            "unstratified": {
+              "n_a": 6,
+              "n_b": 2658,
+              "mean_a": 0.3333,
+              "mean_b": 0.0553,
+              "diff": 0.278,
+              "perm_null_mean": 0.0012,
+              "perm_null_sd": 0.0936,
+              "p_value": 0.041979010494752625
+            },
+            "length_matched": {
+              "n_target": 6,
+              "n_control": 494,
+              "target_mean": 0.3333,
+              "control_mean": 0.1053,
+              "diff": 0.2281,
+              "perm_null_mean": -0.0048,
+              "perm_null_sd": 0.1195,
+              "p_value": 0.10694652673663169
+            },
+            "q_bh_unstratified": 0.125937
+          },
+          "within_reduplication": {
+            "unstratified": {
+              "n_a": 6,
+              "n_b": 2658,
+              "mean_a": 0.5,
+              "mean_b": 0.0801,
+              "diff": 0.4199,
+              "perm_null_mean": -0.0015,
+              "perm_null_sd": 0.1102,
+              "p_value": 0.006496751624187906
+            },
+            "length_matched": {
+              "n_target": 6,
+              "n_control": 494,
+              "target_mean": 0.5,
+              "control_mean": 0.1397,
+              "diff": 0.3603,
+              "perm_null_mean": -0.0067,
+              "perm_null_sd": 0.1331,
+              "p_value": 0.02948525737131434
+            },
+            "q_bh_unstratified": 0.038981
+          },
+          "jar_final": {
+            "unstratified": {
+              "n_a": 6,
+              "n_b": 2658,
+              "mean_a": 0.3333,
+              "mean_b": 0.3126,
+              "diff": 0.0207,
+              "perm_null_mean": 0.0043,
+              "perm_null_sd": 0.1917,
+              "p_value": 0.7096451774112944
+            },
+            "length_matched": {
+              "n_target": 6,
+              "n_control": 494,
+              "target_mean": 0.3333,
+              "control_mean": 0.3522,
+              "diff": -0.0189,
+              "perm_null_mean": -0.0074,
+              "perm_null_sd": 0.1956,
+              "p_value": 0.6591704147926037
+            },
+            "q_bh_unstratified": 0.851574
+          },
+          "top5_final": {
+            "unstratified": {
+              "n_a": 6,
+              "n_b": 2658,
+              "mean_a": 0.3333,
+              "mean_b": 0.6264,
+              "diff": -0.2931,
+              "perm_null_mean": 0.0023,
+              "perm_null_sd": 0.1964,
+              "p_value": 0.13943028485757122
+            },
+            "length_matched": {
+              "n_target": 6,
+              "n_control": 494,
+              "target_mean": 0.3333,
+              "control_mean": 0.6275,
+              "diff": -0.2942,
+              "perm_null_mean": -0.0034,
+              "perm_null_sd": 0.1933,
+              "p_value": 0.14742628685657172
+            },
+            "q_bh_unstratified": 0.209145
+          },
+          "init_twins_man": {
+            "unstratified": {
+              "n_a": 6,
+              "n_b": 2658,
+              "mean_a": 0.0,
+              "mean_b": 0.0064,
+              "diff": -0.0064,
+              "perm_null_mean": -0.0009,
+              "perm_null_sd": 0.0303,
+              "p_value": 1.0
+            },
+            "length_matched": {
+              "n_target": 6,
+              "n_control": 494,
+              "target_mean": 0.0,
+              "control_mean": 0.0142,
+              "diff": -0.0142,
+              "perm_null_mean": 0.0009,
+              "perm_null_sd": 0.0482,
+              "p_value": 1.0
+            },
+            "q_bh_unstratified": 1.0
+          }
+        }
+      }
+    }
+  },
+  "tier_1b_icit": {
+    "corpus": "ICIT",
+    "domestic_total_sequences": 3712,
+    "domestic_l_ge_2_sequences": 3325,
+    "domestic_vocab_size_incl_specials": 664,
+    "top5_domestic_finals": [
+      {
+        "sign": "ICIT:740",
+        "count": 945
+      },
+      {
+        "sign": "ICIT:700",
+        "count": 365
+      },
+      {
+        "sign": "ICIT:400",
+        "count": 330
+      },
+      {
+        "sign": "ICIT:520",
+        "count": 216
+      },
+      {
+        "sign": "ICIT:390",
+        "count": 108
+      }
+    ],
+    "loo_control_summary_by_length": {
+      "2": {
+        "n": 1009,
+        "bg_int_mean": 4.6294,
+        "bg_int_sd": 3.1694,
+        "bg_bnd_mean": 4.43,
+        "bg_bnd_sd": 2.182,
+        "tg_mean": 4.5332,
+        "tg_sd": 2.2168
+      },
+      "3": {
+        "n": 618,
+        "bg_int_mean": 5.7625,
+        "bg_int_sd": 2.6335,
+        "bg_bnd_mean": 5.3234,
+        "bg_bnd_sd": 1.9443,
+        "tg_mean": 5.5716,
+        "tg_sd": 1.7908
+      },
+      "4": {
+        "n": 567,
+        "bg_int_mean": 5.17,
+        "bg_int_sd": 2.1662,
+        "bg_bnd_mean": 4.8381,
+        "bg_bnd_sd": 1.7771,
+        "tg_mean": 5.106,
+        "tg_sd": 1.643
+      },
+      "5": {
+        "n": 475,
+        "bg_int_mean": 5.422,
+        "bg_int_sd": 2.0174,
+        "bg_bnd_mean": 5.064,
+        "bg_bnd_sd": 1.6844,
+        "tg_mean": 5.3204,
+        "tg_sd": 1.5886
+      },
+      "6": {
+        "n": 288,
+        "bg_int_mean": 5.7881,
+        "bg_int_sd": 1.8745,
+        "bg_bnd_mean": 5.3969,
+        "bg_bnd_sd": 1.6128,
+        "tg_mean": 5.6762,
+        "tg_sd": 1.5457
+      },
+      "7": {
+        "n": 207,
+        "bg_int_mean": 5.2836,
+        "bg_int_sd": 1.6929,
+        "bg_bnd_mean": 5.0549,
+        "bg_bnd_sd": 1.4888,
+        "tg_mean": 5.2921,
+        "tg_sd": 1.5446
+      },
+      "8": {
+        "n": 73,
+        "bg_int_mean": 5.8724,
+        "bg_int_sd": 1.6145,
+        "bg_bnd_mean": 5.6663,
+        "bg_bnd_sd": 1.4793,
+        "tg_mean": 5.8469,
+        "tg_sd": 1.5281
+      },
+      "9": {
+        "n": 43,
+        "bg_int_mean": 6.2009,
+        "bg_int_sd": 1.4951,
+        "bg_bnd_mean": 5.794,
+        "bg_bnd_sd": 1.3734,
+        "tg_mean": 6.1495,
+        "tg_sd": 1.1365
+      },
+      "10": {
+        "n": 20,
+        "bg_int_mean": 6.3011,
+        "bg_int_sd": 1.2939,
+        "bg_bnd_mean": 6.128,
+        "bg_bnd_sd": 1.3035,
+        "tg_mean": 6.3523,
+        "tg_sd": 1.1156
+      },
+      "11": {
+        "n": 18,
+        "bg_int_mean": 4.358,
+        "bg_int_sd": 1.2964,
+        "bg_bnd_mean": 4.3085,
+        "bg_bnd_sd": 1.205,
+        "tg_mean": 4.3712,
+        "tg_sd": 1.5016
+      },
+      "12": {
+        "n": 4,
+        "bg_int_mean": 7.6234,
+        "bg_int_sd": 1.7078,
+        "bg_bnd_mean": 7.2246,
+        "bg_bnd_sd": 1.5969,
+        "tg_mean": 7.0423,
+        "tg_sd": 1.2549
+      },
+      "13": {
+        "n": 3,
+        "bg_int_mean": 5.2645,
+        "bg_int_sd": 0.6453,
+        "bg_bnd_mean": 5.0604,
+        "bg_bnd_sd": 0.7031,
+        "tg_mean": 5.4284,
+        "tg_sd": 0.6568
+      }
+    },
+    "external_objects_scored": [
+      {
+        "corpus_id": "ICIT:16.1",
+        "site": "Altyn Depe",
+        "region": "Central Asia",
+        "type": "SEAL:S",
+        "shape": "square",
+        "dir": "L/R",
+        "cisi": "Alt-90",
+        "dossier_seal_id": "Altyn-Depe Inscribed Seal",
+        "dossier_morphology": "classic_square",
+        "group_role": "classic_square_exported",
+        "sign_sequence": [
+          "ICIT:415",
+          "ICIT:390"
+        ],
+        "length": 2,
+        "n_loo_controls": 1009,
+        "bigram_surprisal_internal_bits": 7.4579,
+        "bigram_surprisal_boundary_bits": 5.0497,
+        "trigram_surprisal_bits": 5.9915,
+        "unseen_bigram_rate": 0.0,
+        "unseen_bigram_boundary_rate": 0.0,
+        "unseen_trigram_rate": 0.3333,
+        "p_bigram_internal": 0.205941,
+        "p_bigram": 0.322772,
+        "p_trigram": 0.266337,
+        "z_bigram_internal": 0.8924,
+        "z_bigram_boundary": 0.284,
+        "z_trigram": 0.6578,
+        "q_bigram_internal": 0.269307,
+        "q_bigram": 0.391937,
+        "q_trigram": 0.323409,
+        "classification": "Indus-Internal Diaspora",
+        "strict_p01_and_q05": false,
+        "q_bh_le_05": false
+      },
+      {
+        "corpus_id": "ICIT:160.1",
+        "site": "Hajar",
+        "region": "Persian Gulf",
+        "type": "TAB:I",
+        "shape": "prism",
+        "dir": "R/L",
+        "cisi": "-",
+        "dossier_seal_id": null,
+        "dossier_morphology": "prism_tablet",
+        "group_role": "gulf_other_unlinked_ext",
+        "sign_sequence": [
+          "ICIT:117",
+          "ICIT:617"
+        ],
+        "length": 2,
+        "n_loo_controls": 1009,
+        "bigram_surprisal_internal_bits": 9.4179,
+        "bigram_surprisal_boundary_bits": 7.2952,
+        "trigram_surprisal_bits": 7.8799,
+        "unseen_bigram_rate": 1.0,
+        "unseen_bigram_boundary_rate": 0.3333,
+        "unseen_trigram_rate": 0.6667,
+        "p_bigram_internal": 0.150495,
+        "p_bigram": 0.121782,
+        "p_trigram": 0.09604,
+        "z_bigram_internal": 1.5108,
+        "z_bigram_boundary": 1.3131,
+        "z_trigram": 1.5097,
+        "q_bigram_internal": 0.213201,
+        "q_bigram": 0.174589,
+        "q_trigram": 0.139672,
+        "classification": "Indus-Internal Diaspora",
+        "strict_p01_and_q05": false,
+        "q_bh_le_05": false
+      },
+      {
+        "corpus_id": "ICIT:1971.1",
+        "site": "Kish",
+        "region": "Mesopotamia",
+        "type": "SEAL:S",
+        "shape": "square",
+        "dir": "R/L",
+        "cisi": "-",
+        "dossier_seal_id": "Kish Seal 2 (M77:9822)",
+        "dossier_morphology": "classic_square",
+        "group_role": "classic_square_exported",
+        "sign_sequence": [
+          "ICIT:416",
+          "ICIT:840",
+          "ICIT:060",
+          "ICIT:003",
+          "ICIT:220",
+          "ICIT:590",
+          "ICIT:390",
+          "ICIT:740"
+        ],
+        "length": 8,
+        "n_loo_controls": 73,
+        "bigram_surprisal_internal_bits": 5.1191,
+        "bigram_surprisal_boundary_bits": 4.8328,
+        "trigram_surprisal_bits": 5.1654,
+        "unseen_bigram_rate": 0.1429,
+        "unseen_bigram_boundary_rate": 0.1111,
+        "unseen_trigram_rate": 0.3333,
+        "p_bigram_internal": 0.648649,
+        "p_bigram": 0.702703,
+        "p_trigram": 0.689189,
+        "z_bigram_internal": -0.4665,
+        "z_bigram_boundary": -0.5635,
+        "z_trigram": -0.446,
+        "q_bigram_internal": 0.648649,
+        "q_bigram": 0.702703,
+        "q_trigram": 0.689189,
+        "classification": "Indus-Internal Diaspora",
+        "strict_p01_and_q05": false,
+        "q_bh_le_05": false
+      },
+      {
+        "corpus_id": "ICIT:2153.1",
+        "site": "Luristan",
+        "region": "Iranian Plateau",
+        "type": "SEAL:C",
+        "shape": "circular",
+        "dir": "R/L",
+        "cisi": "-",
+        "dossier_seal_id": "Luristan Round Seal",
+        "dossier_morphology": "round_gulf",
+        "group_role": "gulf_round_susa",
+        "sign_sequence": [
+          "ICIT:091",
+          "ICIT:840",
+          "ICIT:413",
+          "ICIT:831"
+        ],
+        "length": 4,
+        "n_loo_controls": 567,
+        "bigram_surprisal_internal_bits": 8.9885,
+        "bigram_surprisal_boundary_bits": 8.9401,
+        "trigram_surprisal_bits": 8.387,
+        "unseen_bigram_rate": 0.6667,
+        "unseen_bigram_boundary_rate": 0.6,
+        "unseen_trigram_rate": 0.8,
+        "p_bigram_internal": 0.070423,
+        "p_bigram": 0.040493,
+        "p_trigram": 0.051056,
+        "z_bigram_internal": 1.7628,
+        "z_bigram_boundary": 2.3082,
+        "z_trigram": 1.997,
+        "q_bigram_internal": 0.133021,
+        "q_bigram": 0.086048,
+        "q_trigram": 0.108494,
+        "classification": "Statistically Foreign-Syntax",
+        "strict_p01_and_q05": false,
+        "q_bh_le_05": false
+      },
+      {
+        "corpus_id": "ICIT:3863.1",
+        "site": "Qala'at al-Bahrain",
+        "region": "Persian Gulf",
+        "type": "SEAL:C",
+        "shape": "circular",
+        "dir": "L/R",
+        "cisi": "-",
+        "dossier_seal_id": "Qal'at al-Bahrain Seals",
+        "dossier_morphology": "round_gulf",
+        "group_role": "gulf_round_susa",
+        "sign_sequence": [
+          "ICIT:190",
+          "ICIT:060",
+          "ICIT:055",
+          "ICIT:090",
+          "ICIT:160"
+        ],
+        "length": 5,
+        "n_loo_controls": 475,
+        "bigram_surprisal_internal_bits": 10.4577,
+        "bigram_surprisal_boundary_bits": 10.1827,
+        "trigram_surprisal_bits": 8.9835,
+        "unseen_bigram_rate": 1.0,
+        "unseen_bigram_boundary_rate": 0.8333,
+        "unseen_trigram_rate": 0.8333,
+        "p_bigram_internal": 0.006303,
+        "p_bigram": 0.002101,
+        "p_trigram": 0.008403,
+        "z_bigram_internal": 2.4962,
+        "z_bigram_boundary": 3.039,
+        "z_trigram": 2.306,
+        "q_bigram_internal": 0.039213,
+        "q_bigram": 0.035717,
+        "q_trigram": 0.047617,
+        "classification": "Statistically Foreign-Syntax",
+        "strict_p01_and_q05": true,
+        "q_bh_le_05": true
+      },
+      {
+        "corpus_id": "ICIT:3865.1",
+        "site": "Ra's al-Junayz",
+        "region": "Persian Gulf",
+        "type": "POT:T:g",
+        "shape": "-",
+        "dir": "R/L",
+        "cisi": "-",
+        "dossier_seal_id": null,
+        "dossier_morphology": "POT:T:g",
+        "group_role": "other_object",
+        "sign_sequence": [
+          "ICIT:004",
+          "ICIT:405"
+        ],
+        "length": 2,
+        "n_loo_controls": 1009,
+        "bigram_surprisal_internal_bits": 4.5651,
+        "bigram_surprisal_boundary_bits": 4.4784,
+        "trigram_surprisal_bits": 5.3937,
+        "unseen_bigram_rate": 0.0,
+        "unseen_bigram_boundary_rate": 0.0,
+        "unseen_trigram_rate": 0.3333,
+        "p_bigram_internal": 0.428713,
+        "p_bigram": 0.414851,
+        "p_trigram": 0.339604,
+        "z_bigram_internal": -0.0203,
+        "z_bigram_boundary": 0.0222,
+        "z_trigram": 0.3882,
+        "q_bigram_internal": 0.485875,
+        "q_bigram": 0.470164,
+        "q_trigram": 0.384885,
+        "classification": "Indus-Internal Diaspora",
+        "strict_p01_and_q05": false,
+        "q_bh_le_05": false
+      },
+      {
+        "corpus_id": "ICIT:3882.1",
+        "site": "Susa",
+        "region": "Iranian Plateau",
+        "type": "SEAL:CY",
+        "shape": "cylindrical",
+        "dir": "R/L",
+        "cisi": "-",
+        "dossier_seal_id": "Susa Cylinder Seal (M77:9801)",
+        "dossier_morphology": "cylinder",
+        "group_role": "gulf_round_susa",
+        "sign_sequence": [
+          "ICIT:924",
+          "ICIT:001",
+          "ICIT:319",
+          "ICIT:031",
+          "ICIT:055",
+          "ICIT:002",
+          "ICIT:150",
+          "ICIT:416"
+        ],
+        "length": 8,
+        "n_loo_controls": 73,
+        "bigram_surprisal_internal_bits": 9.5266,
+        "bigram_surprisal_boundary_bits": 9.0676,
+        "trigram_surprisal_bits": 8.8592,
+        "unseen_bigram_rate": 0.7143,
+        "unseen_bigram_boundary_rate": 0.5556,
+        "unseen_trigram_rate": 0.8889,
+        "p_bigram_internal": 0.027027,
+        "p_bigram": 0.027027,
+        "p_trigram": 0.027027,
+        "z_bigram_internal": 2.2634,
+        "z_bigram_boundary": 2.2993,
+        "z_trigram": 1.9713,
+        "q_bigram_internal": 0.076577,
+        "q_bigram": 0.078432,
+        "q_trigram": 0.089287,
+        "classification": "Statistically Foreign-Syntax",
+        "strict_p01_and_q05": false,
+        "q_bh_le_05": false
+      },
+      {
+        "corpus_id": "ICIT:3884.1",
+        "site": "Tell Umma",
+        "region": "Mesopotamia",
+        "type": "TAG:L",
+        "shape": "-",
+        "dir": "R/L",
+        "cisi": "-",
+        "dossier_seal_id": "Umma Clay Sealing (M77:9811)",
+        "dossier_morphology": "sealing",
+        "group_role": "other_object",
+        "sign_sequence": [
+          "ICIT:127",
+          "ICIT:705",
+          "ICIT:002",
+          "ICIT:004",
+          "ICIT:390"
+        ],
+        "length": 5,
+        "n_loo_controls": 475,
+        "bigram_surprisal_internal_bits": 6.0254,
+        "bigram_surprisal_boundary_bits": 6.1917,
+        "trigram_surprisal_bits": 6.7316,
+        "unseen_bigram_rate": 0.25,
+        "unseen_bigram_boundary_rate": 0.1667,
+        "unseen_trigram_rate": 0.5,
+        "p_bigram_internal": 0.369748,
+        "p_bigram": 0.27521,
+        "p_trigram": 0.22479,
+        "z_bigram_internal": 0.2991,
+        "z_bigram_boundary": 0.6695,
+        "z_trigram": 0.8883,
+        "q_bigram_internal": 0.44898,
+        "q_bigram": 0.35989,
+        "q_trigram": 0.293956,
+        "classification": "Indus-Internal Diaspora",
+        "strict_p01_and_q05": false,
+        "q_bh_le_05": false
+      },
+      {
+        "corpus_id": "ICIT:3897.1",
+        "site": "Ur",
+        "region": "Mesopotamia",
+        "type": "SEAL:C",
+        "shape": "circular",
+        "dir": "R/L",
+        "cisi": "-",
+        "dossier_seal_id": null,
+        "dossier_morphology": "round_gulf",
+        "group_role": "gulf_round_susa",
+        "sign_sequence": [
+          "ICIT:528",
+          "ICIT:220",
+          "ICIT:924",
+          "ICIT:340",
+          "ICIT:093"
+        ],
+        "length": 5,
+        "n_loo_controls": 475,
+        "bigram_surprisal_internal_bits": 10.048,
+        "bigram_surprisal_boundary_bits": 9.6598,
+        "trigram_surprisal_bits": 9.2083,
+        "unseen_bigram_rate": 1.0,
+        "unseen_bigram_boundary_rate": 0.6667,
+        "unseen_trigram_rate": 0.8333,
+        "p_bigram_internal": 0.018908,
+        "p_bigram": 0.008403,
+        "p_trigram": 0.006303,
+        "z_bigram_internal": 2.2931,
+        "z_bigram_boundary": 2.7285,
+        "z_trigram": 2.4475,
+        "q_bigram_internal": 0.064287,
+        "q_bigram": 0.047617,
+        "q_trigram": 0.047617,
+        "classification": "Statistically Foreign-Syntax",
+        "strict_p01_and_q05": true,
+        "q_bh_le_05": true
+      },
+      {
+        "corpus_id": "ICIT:3898.1",
+        "site": "Ur",
+        "region": "Mesopotamia",
+        "type": "SEAL:C",
+        "shape": "circular",
+        "dir": "R/L",
+        "cisi": "-",
+        "dossier_seal_id": null,
+        "dossier_morphology": "round_gulf",
+        "group_role": "gulf_round_susa",
+        "sign_sequence": [
+          "ICIT:415",
+          "ICIT:803",
+          "ICIT:001",
+          "ICIT:328",
+          "ICIT:004",
+          "ICIT:002"
+        ],
+        "length": 6,
+        "n_loo_controls": 288,
+        "bigram_surprisal_internal_bits": 10.5356,
+        "bigram_surprisal_boundary_bits": 9.0043,
+        "trigram_surprisal_bits": 8.296,
+        "unseen_bigram_rate": 1.0,
+        "unseen_bigram_boundary_rate": 0.7143,
+        "unseen_trigram_rate": 0.8571,
+        "p_bigram_internal": 0.00692,
+        "p_bigram": 0.027682,
+        "p_trigram": 0.048443,
+        "z_bigram_internal": 2.5327,
+        "z_bigram_boundary": 2.2367,
+        "z_trigram": 1.6949,
+        "q_bigram_internal": 0.039213,
+        "q_bigram": 0.078432,
+        "q_trigram": 0.108494,
+        "classification": "Statistically Foreign-Syntax",
+        "strict_p01_and_q05": false,
+        "q_bh_le_05": false
+      },
+      {
+        "corpus_id": "ICIT:4155.1",
+        "site": "Gonur Depe",
+        "region": "Central Asia",
+        "type": "SEAL:S",
+        "shape": "square",
+        "dir": "R/L",
+        "cisi": "-",
+        "dossier_seal_id": "Gonur Tepe Elephant Seal",
+        "dossier_morphology": "classic_square",
+        "group_role": "classic_square_exported",
+        "sign_sequence": [
+          "ICIT:285",
+          "ICIT:002",
+          "ICIT:235",
+          "ICIT:220",
+          "ICIT:125",
+          "ICIT:590",
+          "ICIT:390",
+          "ICIT:740"
+        ],
+        "length": 8,
+        "n_loo_controls": 73,
+        "bigram_surprisal_internal_bits": 5.4943,
+        "bigram_surprisal_boundary_bits": 5.644,
+        "trigram_surprisal_bits": 6.2883,
+        "unseen_bigram_rate": 0.1429,
+        "unseen_bigram_boundary_rate": 0.1111,
+        "unseen_trigram_rate": 0.6667,
+        "p_bigram_internal": 0.567568,
+        "p_bigram": 0.5,
+        "p_trigram": 0.405405,
+        "z_bigram_internal": -0.2342,
+        "z_bigram_boundary": -0.0151,
+        "z_trigram": 0.2889,
+        "q_bigram_internal": 0.603041,
+        "q_bigram": 0.53125,
+        "q_trigram": 0.430743,
+        "classification": "Indus-Internal Diaspora",
+        "strict_p01_and_q05": false,
+        "q_bh_le_05": false
+      },
+      {
+        "corpus_id": "ICIT:4173.1",
+        "site": "Salut",
+        "region": "Persian Gulf",
+        "type": "SEAL:S",
+        "shape": "square",
+        "dir": "R/L",
+        "cisi": "-",
+        "dossier_seal_id": "Salut ST1 Chlorite Seal",
+        "dossier_morphology": "classic_square",
+        "group_role": "classic_square_exported",
+        "sign_sequence": [
+          "ICIT:595",
+          "ICIT:278",
+          "ICIT:002",
+          "ICIT:004",
+          "ICIT:392"
+        ],
+        "length": 5,
+        "n_loo_controls": 475,
+        "bigram_surprisal_internal_bits": 8.7679,
+        "bigram_surprisal_boundary_bits": 8.644,
+        "trigram_surprisal_bits": 8.5773,
+        "unseen_bigram_rate": 0.75,
+        "unseen_bigram_boundary_rate": 0.5,
+        "unseen_trigram_rate": 0.8333,
+        "p_bigram_internal": 0.069328,
+        "p_bigram": 0.033613,
+        "p_trigram": 0.021008,
+        "z_bigram_internal": 1.6585,
+        "z_bigram_boundary": 2.1254,
+        "z_trigram": 2.0502,
+        "q_bigram_internal": 0.133021,
+        "q_bigram": 0.081632,
+        "q_trigram": 0.089284,
+        "classification": "Statistically Foreign-Syntax",
+        "strict_p01_and_q05": false,
+        "q_bh_le_05": false
+      },
+      {
+        "corpus_id": "ICIT:5227.1",
+        "site": "Karzakan",
+        "region": "Persian Gulf",
+        "type": "SEAL:C",
+        "shape": "circular",
+        "dir": "R/L",
+        "cisi": "-",
+        "dossier_seal_id": null,
+        "dossier_morphology": "round_gulf",
+        "group_role": "gulf_round_susa",
+        "sign_sequence": [
+          "ICIT:091",
+          "ICIT:031",
+          "ICIT:455",
+          "ICIT:220"
+        ],
+        "length": 4,
+        "n_loo_controls": 567,
+        "bigram_surprisal_internal_bits": 8.2388,
+        "bigram_surprisal_boundary_bits": 7.3098,
+        "trigram_surprisal_bits": 7.4537,
+        "unseen_bigram_rate": 0.6667,
+        "unseen_bigram_boundary_rate": 0.4,
+        "unseen_trigram_rate": 0.6,
+        "p_bigram_internal": 0.100352,
+        "p_bigram": 0.112676,
+        "p_trigram": 0.098592,
+        "z_bigram_internal": 1.4167,
+        "z_bigram_boundary": 1.3908,
+        "z_trigram": 1.4289,
+        "q_bigram_internal": 0.155089,
+        "q_bigram": 0.174589,
+        "q_trigram": 0.139672,
+        "classification": "Indus-Internal Diaspora",
+        "strict_p01_and_q05": false,
+        "q_bh_le_05": false
+      },
+      {
+        "corpus_id": "ICIT:5228.1",
+        "site": "Karzakan",
+        "region": "Persian Gulf",
+        "type": "SEAL:C",
+        "shape": "circular",
+        "dir": "R/L",
+        "cisi": "-",
+        "dossier_seal_id": null,
+        "dossier_morphology": "round_gulf",
+        "group_role": "gulf_round_susa",
+        "sign_sequence": [
+          "ICIT:091",
+          "ICIT:032",
+          "ICIT:001",
+          "ICIT:033"
+        ],
+        "length": 4,
+        "n_loo_controls": 567,
+        "bigram_surprisal_internal_bits": 8.2376,
+        "bigram_surprisal_boundary_bits": 7.0929,
+        "trigram_surprisal_bits": 7.5316,
+        "unseen_bigram_rate": 0.3333,
+        "unseen_bigram_boundary_rate": 0.2,
+        "unseen_trigram_rate": 0.8,
+        "p_bigram_internal": 0.100352,
+        "p_bigram": 0.123239,
+        "p_trigram": 0.09331,
+        "z_bigram_internal": 1.4161,
+        "z_bigram_boundary": 1.2688,
+        "z_trigram": 1.4763,
+        "q_bigram_internal": 0.155089,
+        "q_bigram": 0.174589,
+        "q_trigram": 0.139672,
+        "classification": "Indus-Internal Diaspora",
+        "strict_p01_and_q05": false,
+        "q_bh_le_05": false
+      },
+      {
+        "corpus_id": "ICIT:5229.1",
+        "site": "Saar",
+        "region": "Persian Gulf",
+        "type": "SEAL:C",
+        "shape": "circular",
+        "dir": "R/L",
+        "cisi": "-",
+        "dossier_seal_id": null,
+        "dossier_morphology": "round_gulf",
+        "group_role": "gulf_round_susa",
+        "sign_sequence": [
+          "ICIT:055",
+          "ICIT:220",
+          "ICIT:091",
+          "ICIT:001",
+          "ICIT:093",
+          "ICIT:031"
+        ],
+        "length": 6,
+        "n_loo_controls": 288,
+        "bigram_surprisal_internal_bits": 9.0915,
+        "bigram_surprisal_boundary_bits": 8.1359,
+        "trigram_surprisal_bits": 8.0052,
+        "unseen_bigram_rate": 0.8,
+        "unseen_bigram_boundary_rate": 0.5714,
+        "unseen_trigram_rate": 0.8571,
+        "p_bigram_internal": 0.044983,
+        "p_bigram": 0.055363,
+        "p_trigram": 0.076125,
+        "z_bigram_internal": 1.7624,
+        "z_bigram_boundary": 1.6982,
+        "z_trigram": 1.5068,
+        "q_bigram_internal": 0.109244,
+        "q_bigram": 0.104575,
+        "q_trigram": 0.139672,
+        "classification": "Indus-Internal Diaspora",
+        "strict_p01_and_q05": false,
+        "q_bh_le_05": false
+      },
+      {
+        "corpus_id": "ICIT:5232.1",
+        "site": "Janabiyah",
+        "region": "Persian Gulf",
+        "type": "SEAL:C",
+        "shape": "circular",
+        "dir": "L/R",
+        "cisi": "-",
+        "dossier_seal_id": "Janabiyah Seal #10",
+        "dossier_morphology": "round_gulf",
+        "group_role": "gulf_round_susa",
+        "sign_sequence": [
+          "ICIT:071",
+          "ICIT:031",
+          "ICIT:831",
+          "ICIT:055",
+          "ICIT:121",
+          "ICIT:099",
+          "ICIT:055"
+        ],
+        "length": 7,
+        "n_loo_controls": 207,
+        "bigram_surprisal_internal_bits": 9.8725,
+        "bigram_surprisal_boundary_bits": 10.1329,
+        "trigram_surprisal_bits": 9.699,
+        "unseen_bigram_rate": 1.0,
+        "unseen_bigram_boundary_rate": 0.875,
+        "unseen_trigram_rate": 1.0,
+        "p_bigram_internal": 0.009615,
+        "p_bigram": 0.004808,
+        "p_trigram": 0.004808,
+        "z_bigram_internal": 2.7106,
+        "z_bigram_boundary": 3.4107,
+        "z_trigram": 2.853,
+        "q_bigram_internal": 0.040864,
+        "q_bigram": 0.040868,
+        "q_trigram": 0.047617,
+        "classification": "Statistically Foreign-Syntax",
+        "strict_p01_and_q05": true,
+        "q_bh_le_05": true
+      },
+      {
+        "corpus_id": "ICIT:6000.1",
+        "site": "Dilmun",
+        "region": "Persian Gulf",
+        "type": "SEAL:C",
+        "shape": "circular",
+        "dir": "R/L",
+        "cisi": "BM-123208",
+        "dossier_seal_id": "Gadd No. 16 (BM 123208 / M77:9846)",
+        "dossier_morphology": "round_gulf",
+        "group_role": "gulf_round_susa",
+        "sign_sequence": [
+          "ICIT:415",
+          "ICIT:803",
+          "ICIT:001",
+          "ICIT:717",
+          "ICIT:354"
+        ],
+        "length": 5,
+        "n_loo_controls": 475,
+        "bigram_surprisal_internal_bits": 10.7088,
+        "bigram_surprisal_boundary_bits": 9.0585,
+        "trigram_surprisal_bits": 8.4064,
+        "unseen_bigram_rate": 1.0,
+        "unseen_bigram_boundary_rate": 0.6667,
+        "unseen_trigram_rate": 0.8333,
+        "p_bigram_internal": 0.004202,
+        "p_bigram": 0.018908,
+        "p_trigram": 0.031513,
+        "z_bigram_internal": 2.6206,
+        "z_bigram_boundary": 2.3715,
+        "z_trigram": 1.9427,
+        "q_bigram_internal": 0.039213,
+        "q_bigram": 0.078432,
+        "q_trigram": 0.089287,
+        "classification": "Statistically Foreign-Syntax",
+        "strict_p01_and_q05": false,
+        "q_bh_le_05": false
+      }
+    ],
+    "group_permutation_tests": {
+      "primary_gulf_round_susa": {
+        "label": "Primary Gulf/Round/Susa",
+        "n_target": 10,
+        "n_square": 4,
+        "vs_length_matched_domestic": {
+          "bigram_surprisal_internal_bits": {
+            "n_target": 10,
+            "n_control": 1610,
+            "target_mean": 9.5706,
+            "control_mean": 5.4014,
+            "diff": 4.1692,
+            "perm_null_mean": 0.0612,
+            "perm_null_sd": 0.6416,
+            "p_value": 0.0004997501249375312
+          },
+          "bigram_surprisal_boundary_bits": {
+            "n_target": 10,
+            "n_control": 1610,
+            "target_mean": 8.8584,
+            "control_mean": 5.0702,
+            "diff": 3.7883,
+            "perm_null_mean": 0.0574,
+            "perm_null_sd": 0.5369,
+            "p_value": 0.0004997501249375312
+          },
+          "trigram_surprisal_bits": {
+            "n_target": 10,
+            "n_control": 1610,
+            "target_mean": 8.483,
+            "control_mean": 5.3288,
+            "diff": 3.1542,
+            "perm_null_mean": 0.047,
+            "perm_null_sd": 0.5163,
+            "p_value": 0.0004997501249375312
+          }
+        },
+        "vs_classic_square_exported": {
+          "bigram_surprisal_internal_bits_raw": {
+            "n_a": 10,
+            "n_b": 4,
+            "mean_a": 9.5706,
+            "mean_b": 6.7098,
+            "diff": 2.8608,
+            "perm_null_mean": -0.0047,
+            "perm_null_sd": 1.0487,
+            "p_value": 0.004497751124437781
+          },
+          "bigram_surprisal_internal_bits_z_len_norm": {
+            "n_a": 10,
+            "n_b": 4,
+            "mean_a": 2.1275,
+            "mean_b": 0.4626,
+            "diff": 1.6649,
+            "perm_null_mean": 0.0011,
+            "perm_null_sd": 0.5819,
+            "p_value": 0.001999000499750125
+          },
+          "bigram_surprisal_boundary_bits_raw": {
+            "n_a": 10,
+            "n_b": 4,
+            "mean_a": 8.8585,
+            "mean_b": 6.0426,
+            "diff": 2.8158,
+            "perm_null_mean": -0.0127,
+            "perm_null_sd": 1.034,
+            "p_value": 0.004497751124437781
+          },
+          "bigram_surprisal_boundary_bits_z_len_norm": {
+            "n_a": 10,
+            "n_b": 4,
+            "mean_a": 2.2752,
+            "mean_b": 0.4577,
+            "diff": 1.8175,
+            "perm_null_mean": 0.0292,
+            "perm_null_sd": 0.668,
+            "p_value": 0.0029985007496251873
+          },
+          "trigram_surprisal_bits_raw": {
+            "n_a": 10,
+            "n_b": 4,
+            "mean_a": 8.483,
+            "mean_b": 6.5056,
+            "diff": 1.9774,
+            "perm_null_mean": -0.031,
+            "perm_null_sd": 0.7724,
+            "p_value": 0.006496751624187906
+          },
+          "trigram_surprisal_bits_z_len_norm": {
+            "n_a": 10,
+            "n_b": 4,
+            "mean_a": 1.9624,
+            "mean_b": 0.6377,
+            "diff": 1.3247,
+            "perm_null_mean": -0.0065,
+            "perm_null_sd": 0.5312,
+            "p_value": 0.0079960019990005
+          }
+        }
+      },
+      "sensitivity_incl_unlinked_or_prism": {
+        "label": "Sensitivity incl. unlinked external / prism",
+        "n_target": 11,
+        "n_square": 4,
+        "vs_length_matched_domestic": {
+          "bigram_surprisal_internal_bits": {
+            "n_target": 11,
+            "n_control": 2619,
+            "target_mean": 9.5567,
+            "control_mean": 5.104,
+            "diff": 4.4527,
+            "perm_null_mean": 0.3035,
+            "perm_null_sd": 0.641,
+            "p_value": 0.0004997501249375312
+          },
+          "bigram_surprisal_boundary_bits": {
+            "n_target": 11,
+            "n_control": 2619,
+            "target_mean": 8.7163,
+            "control_mean": 4.8235,
+            "diff": 3.8928,
+            "perm_null_mean": 0.251,
+            "perm_null_sd": 0.5246,
+            "p_value": 0.0004997501249375312
+          },
+          "trigram_surprisal_bits": {
+            "n_target": 11,
+            "n_control": 2619,
+            "target_mean": 8.4282,
+            "control_mean": 5.0223,
+            "diff": 3.4059,
+            "perm_null_mean": 0.2776,
+            "perm_null_sd": 0.5054,
+            "p_value": 0.0004997501249375312
+          }
+        },
+        "vs_classic_square_exported": {
+          "bigram_surprisal_internal_bits_raw": {
+            "n_a": 11,
+            "n_b": 4,
+            "mean_a": 9.5567,
+            "mean_b": 6.7098,
+            "diff": 2.8469,
+            "perm_null_mean": -0.0353,
+            "perm_null_sd": 0.9789,
+            "p_value": 0.0024987506246876563
+          },
+          "bigram_surprisal_internal_bits_z_len_norm": {
+            "n_a": 11,
+            "n_b": 4,
+            "mean_a": 2.0714,
+            "mean_b": 0.4626,
+            "diff": 1.6089,
+            "perm_null_mean": 0.0029,
+            "perm_null_sd": 0.5728,
+            "p_value": 0.0034982508745627187
+          },
+          "bigram_surprisal_boundary_bits_raw": {
+            "n_a": 11,
+            "n_b": 4,
+            "mean_a": 8.7163,
+            "mean_b": 6.0426,
+            "diff": 2.6737,
+            "perm_null_mean": 0.0233,
+            "perm_null_sd": 0.9995,
+            "p_value": 0.004497751124437781
+          },
+          "bigram_surprisal_boundary_bits_z_len_norm": {
+            "n_a": 11,
+            "n_b": 4,
+            "mean_a": 2.1877,
+            "mean_b": 0.4577,
+            "diff": 1.73,
+            "perm_null_mean": -0.0206,
+            "perm_null_sd": 0.6413,
+            "p_value": 0.00399800099950025
+          },
+          "trigram_surprisal_bits_raw": {
+            "n_a": 11,
+            "n_b": 4,
+            "mean_a": 8.4282,
+            "mean_b": 6.5056,
+            "diff": 1.9225,
+            "perm_null_mean": -0.0015,
+            "perm_null_sd": 0.7417,
+            "p_value": 0.00849575212393803
+          },
+          "trigram_surprisal_bits_z_len_norm": {
+            "n_a": 11,
+            "n_b": 4,
+            "mean_a": 1.9213,
+            "mean_b": 0.6377,
+            "diff": 1.2836,
+            "perm_null_mean": -0.004,
+            "perm_null_sd": 0.4961,
+            "p_value": 0.0069965017491254375
+          }
+        }
+      }
+    },
+    "structural_comparisons": {
+      "foreign_syntax_vs_domestic": {
+        "label": "Statistically Foreign-Syntax vs Domestic",
+        "n_subset": 8,
+        "n_domestic": 3325,
+        "metrics": {
+          "length": {
+            "unstratified": {
+              "n_a": 8,
+              "n_b": 3325,
+              "mean_a": 5.625,
+              "mean_b": 3.9543,
+              "diff": 1.6707,
+              "perm_null_mean": -0.0031,
+              "perm_null_sd": 0.6858,
+              "p_value": 0.020989505247376312
+            },
+            "q_bh_unstratified": 0.062969
+          },
+          "adj_repetition": {
+            "unstratified": {
+              "n_a": 8,
+              "n_b": 3325,
+              "mean_a": 0.0,
+              "mean_b": 0.0078,
+              "diff": -0.0078,
+              "perm_null_mean": -0.0002,
+              "perm_null_sd": 0.0307,
+              "p_value": 1.0
+            },
+            "length_matched": {
+              "n_target": 8,
+              "n_control": 1610,
+              "target_mean": 0.0,
+              "control_mean": 0.0037,
+              "diff": -0.0037,
+              "perm_null_mean": 0.0007,
+              "perm_null_sd": 0.0236,
+              "p_value": 1.0
+            },
+            "q_bh_unstratified": 1.0
+          },
+          "within_reduplication": {
+            "unstratified": {
+              "n_a": 8,
+              "n_b": 3325,
+              "mean_a": 0.125,
+              "mean_b": 0.0316,
+              "diff": 0.0934,
+              "perm_null_mean": 0.0,
+              "perm_null_sd": 0.0617,
+              "p_value": 0.22938530734632684
+            },
+            "length_matched": {
+              "n_target": 8,
+              "n_control": 1610,
+              "target_mean": 0.125,
+              "control_mean": 0.0398,
+              "diff": 0.0852,
+              "perm_null_mean": 0.006,
+              "perm_null_sd": 0.0735,
+              "p_value": 0.3188405797101449
+            },
+            "q_bh_unstratified": 0.275262
+          },
+          "jar_final": {
+            "unstratified": {
+              "n_a": 8,
+              "n_b": 3325,
+              "mean_a": 0.0,
+              "mean_b": 0.2842,
+              "diff": -0.2842,
+              "perm_null_mean": 0.0044,
+              "perm_null_sd": 0.164,
+              "p_value": 0.06796601699150424
+            },
+            "length_matched": {
+              "n_target": 8,
+              "n_control": 1610,
+              "target_mean": 0.0,
+              "control_mean": 0.3863,
+              "diff": -0.3863,
+              "perm_null_mean": -0.0002,
+              "perm_null_sd": 0.1695,
+              "p_value": 0.01699150424787606
+            },
+            "q_bh_unstratified": 0.113943
+          },
+          "top5_final": {
+            "unstratified": {
+              "n_a": 8,
+              "n_b": 3325,
+              "mean_a": 0.0,
+              "mean_b": 0.5907,
+              "diff": -0.5907,
+              "perm_null_mean": 0.0032,
+              "perm_null_sd": 0.1728,
+              "p_value": 0.0009995002498750624
+            },
+            "length_matched": {
+              "n_target": 8,
+              "n_control": 1610,
+              "target_mean": 0.0,
+              "control_mean": 0.6373,
+              "diff": -0.6373,
+              "perm_null_mean": -0.0093,
+              "perm_null_sd": 0.1714,
+              "p_value": 0.0009995002498750624
+            },
+            "q_bh_unstratified": 0.005997
+          },
+          "init_twins_man": {
+            "unstratified": {
+              "n_a": 8,
+              "n_b": 3325,
+              "mean_a": 0.125,
+              "mean_b": 0.009,
+              "diff": 0.116,
+              "perm_null_mean": 0.0003,
+              "perm_null_sd": 0.0341,
+              "p_value": 0.07596201899050475
+            },
+            "length_matched": {
+              "n_target": 8,
+              "n_control": 1610,
+              "target_mean": 0.125,
+              "control_mean": 0.0081,
+              "diff": 0.1169,
+              "perm_null_mean": -0.0024,
+              "perm_null_sd": 0.0278,
+              "p_value": 0.050474762618690654
+            },
+            "q_bh_unstratified": 0.113943
+          }
+        }
+      },
+      "gulf_round_susa_vs_domestic": {
+        "label": "Gulf/Round/Susa vs Domestic",
+        "n_subset": 10,
+        "n_domestic": 3325,
+        "metrics": {
+          "length": {
+            "unstratified": {
+              "n_a": 10,
+              "n_b": 3325,
+              "mean_a": 5.4,
+              "mean_b": 3.9543,
+              "diff": 1.4457,
+              "perm_null_mean": -0.008,
+              "perm_null_sd": 0.6043,
+              "p_value": 0.022488755622188907
+            },
+            "q_bh_unstratified": 0.044978
+          },
+          "adj_repetition": {
+            "unstratified": {
+              "n_a": 10,
+              "n_b": 3325,
+              "mean_a": 0.0,
+              "mean_b": 0.0078,
+              "diff": -0.0078,
+              "perm_null_mean": 0.0005,
+              "perm_null_sd": 0.0284,
+              "p_value": 1.0
+            },
+            "length_matched": {
+              "n_target": 10,
+              "n_control": 1610,
+              "target_mean": 0.0,
+              "control_mean": 0.0037,
+              "diff": -0.0037,
+              "perm_null_mean": -0.0001,
+              "perm_null_sd": 0.0194,
+              "p_value": 1.0
+            },
+            "q_bh_unstratified": 1.0
+          },
+          "within_reduplication": {
+            "unstratified": {
+              "n_a": 10,
+              "n_b": 3325,
+              "mean_a": 0.1,
+              "mean_b": 0.0316,
+              "diff": 0.0684,
+              "perm_null_mean": -0.0019,
+              "perm_null_sd": 0.053,
+              "p_value": 0.26486756621689156
+            },
+            "length_matched": {
+              "n_target": 10,
+              "n_control": 1610,
+              "target_mean": 0.1,
+              "control_mean": 0.0398,
+              "diff": 0.0602,
+              "perm_null_mean": 0.002,
+              "perm_null_sd": 0.0622,
+              "p_value": 0.36031984007996004
+            },
+            "q_bh_unstratified": 0.317841
+          },
+          "jar_final": {
+            "unstratified": {
+              "n_a": 10,
+              "n_b": 3325,
+              "mean_a": 0.0,
+              "mean_b": 0.2842,
+              "diff": -0.2842,
+              "perm_null_mean": 0.0027,
+              "perm_null_sd": 0.1418,
+              "p_value": 0.037481259370314844
+            },
+            "length_matched": {
+              "n_target": 10,
+              "n_control": 1610,
+              "target_mean": 0.0,
+              "control_mean": 0.3863,
+              "diff": -0.3863,
+              "perm_null_mean": -0.0019,
+              "perm_null_sd": 0.1501,
+              "p_value": 0.005497251374312844
+            },
+            "q_bh_unstratified": 0.056222
+          },
+          "top5_final": {
+            "unstratified": {
+              "n_a": 10,
+              "n_b": 3325,
+              "mean_a": 0.0,
+              "mean_b": 0.5907,
+              "diff": -0.5907,
+              "perm_null_mean": -0.0027,
+              "perm_null_sd": 0.1541,
+              "p_value": 0.0004997501249375312
+            },
+            "length_matched": {
+              "n_target": 10,
+              "n_control": 1610,
+              "target_mean": 0.0,
+              "control_mean": 0.6373,
+              "diff": -0.6373,
+              "perm_null_mean": -0.0097,
+              "perm_null_sd": 0.1526,
+              "p_value": 0.0009995002498750624
+            },
+            "q_bh_unstratified": 0.001499
+          },
+          "init_twins_man": {
+            "unstratified": {
+              "n_a": 10,
+              "n_b": 3325,
+              "mean_a": 0.3,
+              "mean_b": 0.009,
+              "diff": 0.291,
+              "perm_null_mean": 0.0004,
+              "perm_null_sd": 0.0321,
+              "p_value": 0.0004997501249375312
+            },
+            "length_matched": {
+              "n_target": 10,
+              "n_control": 1610,
+              "target_mean": 0.3,
+              "control_mean": 0.0081,
+              "diff": 0.2919,
+              "perm_null_mean": -0.0002,
+              "perm_null_sd": 0.0314,
+              "p_value": 0.0004997501249375312
+            },
+            "q_bh_unstratified": 0.001499
+          }
+        }
+      }
+    }
+  },
+  "tier_2_secondary_sensitivity": {
+    "m77_excluded": [
+      {
+        "id": "M77:9821.0",
+        "raw_tokens": [
+          "MSg0",
+          "M77:067",
+          "M77:244",
+          "M77:342"
+        ],
+        "reason_excluded": "contains_MSg0_damage",
+        "damage_free_stretches_l_ge_2": [
+          {
+            "stretch": [
+              "M77:067",
+              "M77:244",
+              "M77:342"
+            ],
+            "length": 3,
+            "bigram_surprisal_internal_bits": 2.507,
+            "unseen_bigram_rate": 0.0
+          }
+        ]
+      },
+      {
+        "id": "M77:9833.0",
+        "raw_tokens": [
+          "MSg0",
+          "M77:001",
+          "MSg0",
+          "M77:157",
+          "M77:097",
+          "MSg0"
+        ],
+        "reason_excluded": "contains_MSg0_damage",
+        "damage_free_stretches_l_ge_2": [
+          {
+            "stretch": [
+              "M77:157",
+              "M77:097"
+            ],
+            "length": 2,
+            "bigram_surprisal_internal_bits": 8.6366,
+            "unseen_bigram_rate": 1.0
+          }
+        ]
+      },
+      {
+        "id": "M77:9834.0",
+        "raw_tokens": [
+          "MSg0",
+          "M77:075",
+          "MSg0"
+        ],
+        "reason_excluded": "contains_MSg0_damage",
+        "damage_free_stretches_l_ge_2": []
+      },
+      {
+        "id": "M77:9845.1",
+        "raw_tokens": [
+          "M77:175",
+          "M77:001",
+          "MSg0",
+          "M77:059",
+          "M77:051"
+        ],
+        "reason_excluded": "contains_MSg0_damage",
+        "damage_free_stretches_l_ge_2": [
+          {
+            "stretch": [
+              "M77:175",
+              "M77:001"
+            ],
+            "length": 2,
+            "bigram_surprisal_internal_bits": 9.6582,
+            "unseen_bigram_rate": 1.0
+          },
+          {
+            "stretch": [
+              "M77:059",
+              "M77:051"
+            ],
+            "length": 2,
+            "bigram_surprisal_internal_bits": 6.3729,
+            "unseen_bigram_rate": 0.0
+          }
+        ]
+      },
+      {
+        "id": "M77:9845.2",
+        "raw_tokens": [
+          "M77:374"
+        ],
+        "reason_excluded": "length_lt_2",
+        "damage_free_stretches_l_ge_2": []
+      }
+    ],
+    "icit_excluded": [
+      {
+        "id": "ICIT:147.1",
+        "site": "Failaka",
+        "type": "SEAL:C",
+        "shape": "circular",
+        "complete": "N",
+        "raw_text": "+317-817-000-090+",
+        "reason_excluded": "damaged_or_incomplete",
+        "damage_free_stretches_l_ge_2": [
+          {
+            "stretch": [
+              "ICIT:817",
+              "ICIT:317"
+            ],
+            "length": 2,
+            "bigram_surprisal_internal_bits": 11.1948,
+            "unseen_bigram_rate": 1.0
+          }
+        ]
+      },
+      {
+        "id": "ICIT:148.1",
+        "site": "Failaka",
+        "type": "SEAL:C",
+        "shape": "circular",
+        "complete": "?",
+        "raw_text": "]090-001-350-716+",
+        "reason_excluded": "damaged_or_incomplete",
+        "damage_free_stretches_l_ge_2": [
+          {
+            "stretch": [
+              "ICIT:716",
+              "ICIT:350",
+              "ICIT:001",
+              "ICIT:090"
+            ],
+            "length": 4,
+            "bigram_surprisal_internal_bits": 10.1876,
+            "unseen_bigram_rate": 1.0
+          }
+        ]
+      },
+      {
+        "id": "ICIT:935.1",
+        "site": "Ra's al-Junayz",
+        "type": "SEAL:S",
+        "shape": "square",
+        "complete": "N",
+        "raw_text": "+000+",
+        "reason_excluded": "damaged_or_incomplete",
+        "damage_free_stretches_l_ge_2": []
+      },
+      {
+        "id": "ICIT:1970.1",
+        "site": "Kish",
+        "type": "SEAL:S",
+        "shape": "square",
+        "complete": "N",
+        "raw_text": "+000-643-240+",
+        "reason_excluded": "damaged_or_incomplete",
+        "damage_free_stretches_l_ge_2": [
+          {
+            "stretch": [
+              "ICIT:240",
+              "ICIT:643"
+            ],
+            "length": 2,
+            "bigram_surprisal_internal_bits": 7.3659,
+            "unseen_bigram_rate": 0.0
+          }
+        ]
+      },
+      {
+        "id": "ICIT:3860.1",
+        "site": "Nippur",
+        "type": "SEAL:S",
+        "shape": "square",
+        "complete": "N",
+        "raw_text": "+151-000+",
+        "reason_excluded": "damaged_or_incomplete",
+        "damage_free_stretches_l_ge_2": []
+      },
+      {
+        "id": "ICIT:3864.1",
+        "site": "Ra's al-Junayz",
+        "type": "POT:T:g",
+        "shape": "-",
+        "complete": "N",
+        "raw_text": "+740-029-220-000[",
+        "reason_excluded": "damaged_or_incomplete",
+        "damage_free_stretches_l_ge_2": [
+          {
+            "stretch": [
+              "ICIT:220",
+              "ICIT:029",
+              "ICIT:740"
+            ],
+            "length": 3,
+            "bigram_surprisal_internal_bits": 10.6594,
+            "unseen_bigram_rate": 1.0
+          }
+        ]
+      },
+      {
+        "id": "ICIT:3866.1",
+        "site": "Ra's al-Junayz",
+        "type": "POT:T:g",
+        "shape": "-",
+        "complete": "?",
+        "raw_text": "]740-892-517+",
+        "reason_excluded": "damaged_or_incomplete",
+        "damage_free_stretches_l_ge_2": [
+          {
+            "stretch": [
+              "ICIT:517",
+              "ICIT:892",
+              "ICIT:740"
+            ],
+            "length": 3,
+            "bigram_surprisal_internal_bits": 6.8195,
+            "unseen_bigram_rate": 0.5
+          }
+        ]
+      },
+      {
+        "id": "ICIT:3881.1",
+        "site": "Susa",
+        "type": "SEAL:C",
+        "shape": "circular",
+        "complete": "N",
+        "raw_text": "+700-604-407-090-365-000+",
+        "reason_excluded": "damaged_or_incomplete",
+        "damage_free_stretches_l_ge_2": [
+          {
+            "stretch": [
+              "ICIT:365",
+              "ICIT:090",
+              "ICIT:407",
+              "ICIT:604",
+              "ICIT:700"
+            ],
+            "length": 5,
+            "bigram_surprisal_internal_bits": 10.2093,
+            "unseen_bigram_rate": 1.0
+          }
+        ]
+      },
+      {
+        "id": "ICIT:3885.1",
+        "site": "Tello",
+        "type": "SEAL:S",
+        "shape": "square",
+        "complete": "N",
+        "raw_text": "+000-220-390-440-384+",
+        "reason_excluded": "damaged_or_incomplete",
+        "damage_free_stretches_l_ge_2": [
+          {
+            "stretch": [
+              "ICIT:384",
+              "ICIT:440",
+              "ICIT:390",
+              "ICIT:220"
+            ],
+            "length": 4,
+            "bigram_surprisal_internal_bits": 10.4974,
+            "unseen_bigram_rate": 1.0
+          }
+        ]
+      },
+      {
+        "id": "ICIT:3886.1",
+        "site": "Tepe Yahya",
+        "type": "POT:T:s",
+        "shape": "-",
+        "complete": "N",
+        "raw_text": "+002-095-000[",
+        "reason_excluded": "damaged_or_incomplete",
+        "damage_free_stretches_l_ge_2": [
+          {
+            "stretch": [
+              "ICIT:095",
+              "ICIT:002"
+            ],
+            "length": 2,
+            "bigram_surprisal_internal_bits": 9.7879,
+            "unseen_bigram_rate": 1.0
+          }
+        ]
+      },
+      {
+        "id": "ICIT:3899.1",
+        "site": "Ur",
+        "type": "SEAL:C",
+        "shape": "circular",
+        "complete": "N",
+        "raw_text": "+000-000-004-090-350+",
+        "reason_excluded": "damaged_or_incomplete",
+        "damage_free_stretches_l_ge_2": [
+          {
+            "stretch": [
+              "ICIT:350",
+              "ICIT:090",
+              "ICIT:004"
+            ],
+            "length": 3,
+            "bigram_surprisal_internal_bits": 10.4874,
+            "unseen_bigram_rate": 1.0
+          }
+        ]
+      },
+      {
+        "id": "ICIT:4174.1",
+        "site": "Salut",
+        "type": "TAG",
+        "shape": "-",
+        "complete": "N",
+        "raw_text": "+921-000[",
+        "reason_excluded": "damaged_or_incomplete",
+        "damage_free_stretches_l_ge_2": []
+      },
+      {
+        "id": "ICIT:5222.1",
+        "site": "Girsu",
+        "type": "SEAL:C",
+        "shape": "circular",
+        "complete": "N",
+        "raw_text": "+740-000-744-013-255+",
+        "reason_excluded": "damaged_or_incomplete",
+        "damage_free_stretches_l_ge_2": [
+          {
+            "stretch": [
+              "ICIT:255",
+              "ICIT:013",
+              "ICIT:744"
+            ],
+            "length": 3,
+            "bigram_surprisal_internal_bits": 10.3889,
+            "unseen_bigram_rate": 1.0
+          }
+        ]
+      },
+      {
+        "id": "ICIT:5225.1",
+        "site": "Ur",
+        "type": "SEAL:C",
+        "shape": "circular",
+        "complete": "N",
+        "raw_text": "]000-001-000-090-000[",
+        "reason_excluded": "damaged_or_incomplete",
+        "damage_free_stretches_l_ge_2": []
+      },
+      {
+        "id": "ICIT:5230.1",
+        "site": "Karzakan",
+        "type": "SEAL:C",
+        "shape": "circular",
+        "complete": "Y",
+        "raw_text": "+740/740+",
+        "reason_excluded": "segment_length_lt_2",
+        "damage_free_stretches_l_ge_2": []
+      },
+      {
+        "id": "ICIT:5231.1",
+        "site": "Ur",
+        "type": "SEAL:C",
+        "shape": "-",
+        "complete": "?",
+        "raw_text": "]405-090[",
+        "reason_excluded": "damaged_or_incomplete",
+        "damage_free_stretches_l_ge_2": [
+          {
+            "stretch": [
+              "ICIT:090",
+              "ICIT:405"
+            ],
+            "length": 2,
+            "bigram_surprisal_internal_bits": 10.9469,
+            "unseen_bigram_rate": 1.0
+          }
+        ]
+      },
+      {
+        "id": "ICIT:5551.1",
+        "site": "Kalba",
+        "type": "SEAL:C",
+        "shape": "-",
+        "complete": "Y",
+        "raw_text": "+091+",
+        "reason_excluded": "segment_length_lt_2",
+        "damage_free_stretches_l_ge_2": []
+      },
+      {
+        "id": "ICIT:5556.1",
+        "site": "Murda Sang",
+        "type": "POT:T:g",
+        "shape": "-",
+        "complete": "N",
+        "raw_text": "+000+",
+        "reason_excluded": "damaged_or_incomplete",
+        "damage_free_stretches_l_ge_2": []
+      }
+    ],
+    "icit_unknown_circular_note": [
+      {
+        "id": "ICIT:3889.1",
+        "site": "Unknown",
+        "type": "SEAL:C",
+        "shape": "circular",
+        "sequence": [
+          "ICIT:467",
+          "ICIT:550",
+          "ICIT:001",
+          "ICIT:740",
+          "ICIT:740"
+        ],
+        "bigram_surprisal_internal_bits": 10.1696,
+        "bigram_surprisal_boundary_bits": 8.5194,
+        "trigram_surprisal_bits": 7.4344,
+        "note": "Unprovenanced circular seal (excluded from domestic training; cf. M77:9901 doubled jar)"
+      }
+    ]
+  },
+  "meluhha_structural_comparison": {
+    "groups": {
+      "verified_non_sumerian_meluhhan": {
+        "label": "Verified Non-Sumerian Meluhhan (n=2)",
+        "n": 2,
+        "records": [
+          {
+            "name_transliteration": "Na-na-za (rev. 2015) / Na-na-sa\u2083 (rev. 2017, Ozaki/Englund)",
+            "cuneiform_sign_count": 3,
+            "syllable_count_min": 3,
+            "syllable_count_max": 3,
+            "has_syllable_reduplication": true,
+            "is_damaged": false,
+            "audit_status": "verified"
+          },
+          {
+            "name_transliteration": "Sa\u2086-ma-ar / Sab-ma-ar",
+            "cuneiform_sign_count": 3,
+            "syllable_count_min": 3,
+            "syllable_count_max": 3,
+            "has_syllable_reduplication": false,
+            "is_damaged": false,
+            "audit_status": "verified"
+          }
+        ],
+        "mean_cuneiform_sign_count": 3.0,
+        "mean_syllable_count_max": 3.0,
+        "mean_syllable_count_min": 3.0,
+        "syllable_reduplication_rate": 0.5,
+        "syllable_reduplication_count": 1
+      },
+      "sensitivity_incl_damaged_ib_ra": {
+        "label": "Sensitivity incl. (...)ib-ra (n=3)",
+        "n": 3,
+        "records": [
+          {
+            "name_transliteration": "(...)ib-ra (damaged initial signs)",
+            "cuneiform_sign_count": null,
+            "syllable_count_min": 2,
+            "syllable_count_max": 2,
+            "has_syllable_reduplication": false,
+            "is_damaged": true,
+            "audit_status": "not_confirmed"
+          },
+          {
+            "name_transliteration": "Na-na-za (rev. 2015) / Na-na-sa\u2083 (rev. 2017, Ozaki/Englund)",
+            "cuneiform_sign_count": 3,
+            "syllable_count_min": 3,
+            "syllable_count_max": 3,
+            "has_syllable_reduplication": true,
+            "is_damaged": false,
+            "audit_status": "verified"
+          },
+          {
+            "name_transliteration": "Sa\u2086-ma-ar / Sab-ma-ar",
+            "cuneiform_sign_count": 3,
+            "syllable_count_min": 3,
+            "syllable_count_max": 3,
+            "has_syllable_reduplication": false,
+            "is_damaged": false,
+            "audit_status": "verified"
+          }
+        ],
+        "mean_cuneiform_sign_count": 3.0,
+        "mean_syllable_count_max": 2.6667,
+        "mean_syllable_count_min": 2.6667,
+        "syllable_reduplication_rate": 0.3333,
+        "syllable_reduplication_count": 1
+      },
+      "verified_assimilated_control": {
+        "label": "Verified Assimilated Sumerian/Akkadian Control (n=6)",
+        "n": 6,
+        "records": [
+          {
+            "name_transliteration": "A-li-a-hi (*Al\u012b-a\u1e2b\u012b*)",
+            "cuneiform_sign_count": 4,
+            "syllable_count_min": 4,
+            "syllable_count_max": 4,
+            "has_syllable_reduplication": false,
+            "is_damaged": false,
+            "audit_status": "verified"
+          },
+          {
+            "name_transliteration": "\u0160u-\u00ec-l\u00ed-\u0161u (*\u0160\u016b-il\u012b\u0161u*)",
+            "cuneiform_sign_count": 4,
+            "syllable_count_min": 4,
+            "syllable_count_max": 4,
+            "has_syllable_reduplication": false,
+            "is_damaged": false,
+            "audit_status": "verified"
+          },
+          {
+            "name_transliteration": "L\u00fa-s\u00fan-zi-da (*Lu-sunzida*)",
+            "cuneiform_sign_count": 4,
+            "syllable_count_min": 4,
+            "syllable_count_max": 4,
+            "has_syllable_reduplication": false,
+            "is_damaged": false,
+            "audit_status": "verified"
+          },
+          {
+            "name_transliteration": "Ur-dLamma (*Ur-Lama*)",
+            "cuneiform_sign_count": 2,
+            "syllable_count_min": 2,
+            "syllable_count_max": 2,
+            "has_syllable_reduplication": false,
+            "is_damaged": false,
+            "audit_status": "verified"
+          },
+          {
+            "name_transliteration": "L\u00fa-dDumu-zi (son of Ur-kisal, gudu\u2084 of Inanna) & Ur-gi\u0161gigir",
+            "cuneiform_sign_count": 3,
+            "syllable_count_min": 1,
+            "syllable_count_max": 3,
+            "has_syllable_reduplication": false,
+            "is_damaged": false,
+            "audit_status": "verified"
+          },
+          {
+            "name_transliteration": "dUtu-illat (*Utu-illat*)",
+            "cuneiform_sign_count": 2,
+            "syllable_count_min": 2,
+            "syllable_count_max": 2,
+            "has_syllable_reduplication": false,
+            "is_damaged": false,
+            "audit_status": "verified"
+          }
+        ],
+        "mean_cuneiform_sign_count": 3.1667,
+        "mean_syllable_count_max": 3.1667,
+        "mean_syllable_count_min": 2.8333,
+        "syllable_reduplication_rate": 0.0,
+        "syllable_reduplication_count": 0
+      }
+    },
+    "comparisons": {
+      "meluhhan_n2_vs_assimilated_n6": {
+        "length_two_sided_perm": {
+          "n_a": 2,
+          "n_b": 6,
+          "mean_a": 3.0,
+          "mean_b": 3.1667,
+          "diff": -0.1667,
+          "perm_null_mean": 0.0207,
+          "perm_null_sd": 0.6736,
+          "p_value": 1.0
+        },
+        "reduplication_exact_fisher_one_sided_p": 0.25,
+        "reduplication_sensitivity_n3_fisher_p": 0.333333
+      },
+      "meluhhan_n2_vs_m77_foreign_seals": {
+        "length_two_sided_perm": {
+          "n_a": 6,
+          "n_b": 2,
+          "mean_a": 5.8333,
+          "mean_b": 3.0,
+          "diff": 2.8333,
+          "perm_null_mean": -0.0317,
+          "perm_null_sd": 1.4065,
+          "p_value": 0.06796601699150424
+        },
+        "adj_rep_vs_syl_redup_two_sided_perm": {
+          "n_a": 6,
+          "n_b": 2,
+          "mean_a": 0.3333,
+          "mean_b": 0.5,
+          "diff": -0.1667,
+          "perm_null_mean": 0.008,
+          "perm_null_sd": 0.4224,
+          "p_value": 1.0
+        },
+        "within_redup_vs_syl_redup_two_sided_perm": {
+          "n_a": 6,
+          "n_b": 2,
+          "mean_a": 0.5,
+          "mean_b": 0.5,
+          "diff": 0.0,
+          "perm_null_mean": -0.0073,
+          "perm_null_sd": 0.4258,
+          "p_value": 1.0
+        }
+      },
+      "meluhhan_n2_vs_icit_foreign_seals": {
+        "length_two_sided_perm": {
+          "n_a": 8,
+          "n_b": 2,
+          "mean_a": 5.625,
+          "mean_b": 3.0,
+          "diff": 2.625,
+          "perm_null_mean": 0.0203,
+          "perm_null_sd": 1.2269,
+          "p_value": 0.038980509745127435
+        },
+        "adj_rep_vs_syl_redup_two_sided_perm": {
+          "n_a": 8,
+          "n_b": 2,
+          "mean_a": 0.0,
+          "mean_b": 0.5,
+          "diff": -0.5,
+          "perm_null_mean": -0.0013,
+          "perm_null_sd": 0.2509,
+          "p_value": 0.20239880059970014
+        },
+        "within_redup_vs_syl_redup_two_sided_perm": {
+          "n_a": 8,
+          "n_b": 2,
+          "mean_a": 0.125,
+          "mean_b": 0.5,
+          "diff": -0.375,
+          "perm_null_mean": 0.0,
+          "perm_null_sd": 0.3366,
+          "p_value": 0.375312343828086
+        }
+      }
+    },
+    "power_limitation_note": "With only n=2 verified non-Sumerian Meluhhan personal names (Na-na-za/Na-na-sa3 and Sa6-ma-ar/Sab-ma-ar), the minimum achievable exact Fisher one-sided p-value against n=6 verified Sumerian/Akkadian names (1/2 vs 0/6 reduplication) is p=0.2500. All Meluhhan-name vs seal structural tests are severely underpowered and must be reported as NULL / UNDERPOWERED."
+  }
+}
