@@ -477,9 +477,9 @@ def build_tab05() -> None:
         ["Exp 21 H2b: [Stem+741] Linker", "ICIT:741 chains standalone [Stem+740] inscriptions",
          f"4.1% vs 0.9% 002 (q_BH = {h2b['q_BH']:.4f}); 741 takes 920>060",
          "Leave-one-out self-match fix (68.0% -> 26.8% NS); unmodified medial 740 links stems"],
-        ["Exp 23C: Megalithic Continuity", "Complex Indus ligatures descend into Sulur / graffiti",
-         f"Tier-3 depleted (0.0%); Sulur 4! p={sulur['exact_L_factorial_test']['p_exact_forward_rawM77']:.4f} R->L / {sulur['exact_L_factorial_test']['p_exact_reversed_rawM77']:.4f} L->R",
-         "Post-1900 BCE geometric attrition + n=1 underpowered pareidolia"],
+        ["Exp 23C: Megalithic Graffiti Screen", "Complex Indus ligatures descend into Sulur / graffiti",
+         f"Preliminary n = 13 screen (full tngraffiti.in test pending): Tier-3 0.0%; Sulur 4! p={sulur['exact_L_factorial_test']['p_exact_forward_rawM77']:.4f} R->L / {sulur['exact_L_factorial_test']['p_exact_reversed_rawM77']:.4f} L->R",
+         "Post-1900 BCE geometric attrition + n=1 Sulur underpowered; 15,184-sherd tngraffiti.in scale-up open"],
     ]
 
     write_pair(

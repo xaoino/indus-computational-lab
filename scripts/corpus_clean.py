@@ -875,3 +875,35 @@ def stratified_permutation_test(
         "z_score": z_score(obs_diff, null_diffs),
         "p_perm": p_val,
     }
+
+
+def run_unit_tests() -> None:
+    """Verify core clean-corpus invariants when raw upstream CSVs are staged."""
+    signlist = load_signlist()
+    raw = load_icit_clean(signlist, inventory="Raw_ICIT", exclude_nonlinear=True)
+    assert all(not f["is_nonlinear"] for f in raw["faces_domestic_linear"]), (
+        "Non-linear face leaked into linear corpus"
+    )
+    assert all(f["is_intact_linear"] for f in raw["faces_domestic_linear"]), (
+        "Non-intact face leaked into faces_domestic_linear"
+    )
+    assert len(raw["excluded_nonlinear_domestic_intact"]) == 22, (
+        f"Expected 22 excluded non-linear domestic intact rows, got {len(raw['excluded_nonlinear_domestic_intact'])}"
+    )
+
+    seal_s = dedup_records_global(
+        [f for f in raw["faces_domestic_linear"] if f["artifact_class"] == "SEAL:S"]
+    )
+    assert len(seal_s) == len({tuple(r["seq"]) for r in seal_s}), "Global dedup failed uniqueness"
+    seal_s_ge2 = [r for r in seal_s if len(r["seq"]) >= 2]
+    term_740 = sum(1 for r in seal_s_ge2 if r["seq"][-1] == "ICIT:740") / len(seal_s_ge2)
+    init_740 = sum(1 for r in seal_s_ge2 if r["seq"][0] == "ICIT:740") / len(seal_s_ge2)
+    assert term_740 > 0.30 and term_740 > 10.0 * init_740, (
+        f"Unexpected ICIT R->L orientation rates: term_740={term_740:.3f}, init_740={init_740:.3f}"
+    )
+
+    m77 = load_m77_clean()
+    assert len(m77["single_face_0"]) > 1000, "Expected >1,000 intact M77 single-face .0 records"
+    assert all(r["is_intact"] and not r["has_msg0"] for r in m77["single_face_0"]), (
+        "Damaged or MSg0 record leaked into M77 single_face_0"
+    )

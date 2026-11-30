@@ -416,7 +416,7 @@ def eval_wrapper_anatomy(
     wrap_metrics = ["has_left_wrapper", "has_right_wrapper", "wrapped_both_sides", "right_starts_740", "right_ends_740", "right_ends_top5"]
 
     def benchmark_l1_wrappers_in_seals(label: str, toks: set[str]) -> dict[str, Any]:
-        active = [t for t in toks if t in seal_s_occs_by_tok]
+        active = sorted(t for t in toks if t in seal_s_occs_by_tok)
         obs_occs = [o for t in active for o in seal_s_occs_by_tok[t]]
         if not obs_occs:
             return {"label": label, "n_occ": 0, "tests": []}

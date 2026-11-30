@@ -86,3 +86,31 @@ Initial Carbon review (`CONDITIONAL PASS`) identified two mandatory fixes and th
    - `release_artifacts/manuscript.pdf` (`2,338,403` bytes, `20` pages): `author = "Indus Computational Lab"`, `0` `Administrator` or `@mtcc` bytes, clean extraction of Page 1 (Status/Abstract), Page 6 (`Table 2`), and Page 17 (`Table 6`).
 
 **`v1.0.1` VERDICT: PASS**
+
+---
+
+## 5. v1.0.2 Verification Addendum (Errata, Orientation Audit & Clean-Room --full Pass)
+
+**Audit Date:** `2026-11-30`  
+**Scope:** Fresh-context adversarial `Carbon` verification of Track A `v1.0.2` errata, live provenance URLs, Python `3.12+` pin, epistemic calibration, ICIT `R->L` orientation audit, isolated clean-room `reproduce.py --full` parity, `release_artifacts/manuscript.pdf`, and Track B isolation.
+
+### 5.1 Verified `v1.0.2` Gates & Checks
+1. **Provenance & Live URL Verification (`anshumanpandey` -> `yajnadevam/lipi`):**
+   - Recursive scan of `release_v1/` (excluding `.git/` and `__pycache__/`) confirmed `0` hits for `anshumanpandey`.
+   - `DATA_AND_LICENSING.md`, `REVIEWER_GUIDE.md`, `manuscript/manuscript.md`, `manuscript/manuscript.tex`, `manuscript/references.bib` (`wells_fuls_icit`), and `scripts/fetch_open_data.py` consistently attribute `yajnadevam/lipi` (`src/assets/data/inscriptions.csv`, commit `fc8813a52e183d19c441631dc26c33a4dccbea39`) with the explicit caveat that it is an unofficial community mirror, not an authenticated Wells & Fuls ICIT release.
+   - Live HTTP checks verified: (a) raw `yajnadevam/lipi` CSV (`HTTP 200`, `1,204,921` bytes, valid CSV header, SHA-256 `b8dcb325a2e2cd3cde12ac12e7a418b0348e45713c9ee28aad81b645d2ac5ee4` matching `SHA256SUMS.txt`); (b) `https://tngraffiti.in` (`HTTP 200`); and (c) `https://doi.org/10.5281/zenodo.21223519` (`HTTP 200` via CSL-JSON content negotiation, matching `Raghavendra & Kriger 2026`, `raghavendra_kriger2026` in `references.bib`).
+2. **Python Version Pin (`3.12+`):**
+   - Recursive scan for `3\.11` returned `26` hits, strictly limited to pinned package versions (`pandas==3.1.1` in `REPRODUCIBILITY.md`, `matplotlib==3.11.2` in `requirements.txt`) and `24` numeric statistics inside JSON outputs. `REPRODUCIBILITY.md` specifies `Python: 3.12+` (`numpy==2.5.5`, `scipy==1.18.1`).
+3. **Rhetoric, Epistemic Calibration & Live JSON Sync:**
+   - Verified `Bucket 1` renamed to `Internal Audit Passed (Un-Peer-Reviewed Preprint)` / `Audited (Preprint)`, `0` hits for `"Definitively Established"`, `"Settled"`, or `"structurally falsified"`, small-`n` contact cohorts (`Gulf v4 n=7/8`, `External SEAL:S n=5`) and `Exp 23` placed in `Preliminary / Small-n`, `Exp 23` downgraded to `Preliminary n = 13 Complexity Screen (Full-Scale Test Pending)` (citing `tngraffiti.in` March 2026 `15,184` sherds / `42` base signs and `Raghavendra & Kriger 2026`), and conditional spoken-morphology framing on `Para-Munda` / `Proto-Indo-Aryan`.
+   - Verified `Exp 17B` deterministic metrics against `results/json/exp17_bngl_bare_name_projection.json`: `Raw_ICIT` `has_right_wrapper` `92.6% vs. 82.7%` (`0.9263` vs. `0.8266`, `q_BH = 0.0010`), `right_ends_740` `44.7% vs. 37.7%` (`0.4474` vs. `0.3768`, `q_BH = 0.0045`), synced across `EXECUTIVE_BRIEF.md`, `README.md`, `manuscript.md`, `manuscript.tex`, and `results/master_experiment_registry.json`.
+4. **ICIT `R->L` Orientation & Clean-Room `--full` Verification:**
+   - Audited `scripts/corpus_clean.py` (`parse_icit_face_row` single reversal at `L294` + `run_unit_tests()` at `L880-909`) and all `43/43` scripts in `scripts/experiments/` (`cc=False` Phase 1–5 loaders `build_hybrid_signlist.py`, `exp01`–`exp09` reverse once on load; `cc=True` scripts use `corpus_clean` with intentional orientation-sensitivity, order-sensitivity, or plotting reversals only), plus the `sorted(...)` determinism fix at `exp17_bngl_bare_name_projection.py:419`.
+   - Verified clean-room `full_run.log` (`37` step timings, `5684.33s` / `94.74 min` total), independently confirmed `exp17` `PYTHONHASHSEED=1` vs. `999` exact equality (`0` diffs), and independently diffed all `31/31` pipeline JSONs in clean-room `results/json/` plus `canonical_hybrid_signlist.json` and `seals_gulf_primary_v4.json` against committed `release_v1/` outputs (`0` numerical/string/key diffs within `1e-9` float tolerance; only `6` `elapsed_sec` runtime fields differ). Verified `REPRODUCIBILITY.md` and `REVIEWER_GUIDE.md` logs match observed clean-room results.
+5. **PDF, Checksums, Smoke Gate & Track Isolation:**
+   - Verified `release_artifacts/manuscript.pdf` (`2,343,470` bytes, `20` pages, `author == "Indus Computational Lab"`, `0` `Administrator`/`@mtcc`/`anshumanpandey` raw bytes, updated `v1.0.2` content) and `0` `.pdf` files inside `release_v1/`.
+   - `python scripts/fetch_open_data.py --verify-sha256` -> `Verified 137 present files against SHA256SUMS.txt (0 mismatches).` (`exit 0`, prior to appending this addendum).
+   - `python reproduce.py --smoke` -> `SMOKE GATE PASSED` (`exit 0`, `46` JSONs, `8 passed`) in `release_v1/`, and `SMOKE GATE PASSED in 15.01s (exit 0)` (`44` JSONs, `2/4 Raw Corpus Clean Assertions` `corpus_clean unit tests PASSED`, `8 passed`) in the staged clean-room copy.
+   - `git status --short` and filesystem scan confirmed `0` Track B files (`probe_frontier2_modifier_power*`, `frontier2_power_probe*`), `0` `.pdf` files, and `0` `reports/`/`external_corpora/` files inside `release_v1/`, with `CITATION.cff` remaining at `"1.0.1"`.
+
+**v1.0.2 VERDICT: PASS**

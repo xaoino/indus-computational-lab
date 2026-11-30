@@ -44,7 +44,7 @@ This guide gives an external skeptic six fast, concrete checkpoints to audit the
 
 ## 5. Data Provenance & Small-`n` Boundaries
 
-- **`icit_lipi` provenance:** Our `ICIT` CSV derives from the `anshumanpandey/lipi` community mirror of Wells & Fuls's `ICIT` ([`DATA_AND_LICENSING.md`](DATA_AND_LICENSING.md)). Mirror transcription fidelity is cross-checked against independent `Raw_M77` (`Exp 10`, `Exp 24A-M77`) and direct visual inspection of excavation plates (`Laursen 2010`, `Gadd 1932`, `Susa Sb 2425`, `Kish Langdon 1931`).
+- **`icit_lipi` provenance:** Our `ICIT` CSV derives from the `yajnadevam/lipi` community mirror (commit `fc8813a`, `src/assets/data/inscriptions.csv`, [`DATA_AND_LICENSING.md`](DATA_AND_LICENSING.md)). **Caveat:** `yajnadevam/lipi` is an **unofficial community mirror** (intermixing metadata with community annotations), NOT an authenticated Wells & Fuls ICIT release. Mirror transcription fidelity is cross-checked against independent `Raw_M77` (`Exp 10`, `Exp 24A-M77`) and direct visual inspection of excavation plates (`Laursen 2010`, `Gadd 1932`, `Susa Sb 2425`, `Kish Langdon 1931`).
 - **Explicit small-`n` & quarantined cohorts:**
   - Verified Tier-1 Gulf `v4` circular seals: `SEAL:C` (`n = 7`), `SEAL:C+CY` (`n = 8`) — statistically significant inside the verified sample (`q_BH = 0.0054`) but small-`n` fragile pending museum-locked Gulf additions (`Kjærum 1983`).
   - Descriptive-only / underpowered cohorts: `External Square SEAL:S` (`n = 5`), `BMAC` (`n = 3`), `Iran` (`n = 4`), linear `IMPL` (`n = 7`), `Sulur` Dish (`n_seq = 1`), `ROD [Stroke]+700` (`n = 2/15`).
@@ -62,3 +62,10 @@ Automated fresh-context `Carbon` auditing caught and forced fixes for material b
 5. `Exp 21 H2b` leave-one-out `(id, i)` self-match inflation (`68.0% -> 26.8%` NS).
 
 **Boundary:** `Carbon` is **internal automated AI QA**, not external human peer review. Epigraphic sign readings on print-locked museum corpora, 3D/RTI carving stratigraphy, and specialist Indus/Elamite/Mesopotamian philological evaluation still require independent human review.
+
+---
+
+## 7. Clean-Room `--full` & ICIT `R->L` Orientation Verification Log (`v1.0.2`)
+
+- **Programmatic ICIT `R->L` Audit (`43/43` scripts in `scripts/experiments/`):** Confirmed `0` raw-order leaks and `0` double-reversals. [`scripts/corpus_clean.py`](scripts/corpus_clean.py#L294) (`parse_icit_face_row`) and all standalone Phase 1–5 loaders (`build_hybrid_signlist.py`, `exp01`–`exp09`) reverse raw ICIT CSV sign digits once on load (`pos 0` = initial, `pos -1` = terminal `ICIT:740`); all reversals in downstream `corpus_clean` scripts (`exp10`, `exp22`, `exp23`, `exp24`, renderers) are intentional `R->L`/`L->R` or plotting checks.
+- **Isolated Clean-Room `reproduce.py --full`:** Executed on `Python 3.14.0` after deleting all `33` files under `results/json/` and fetching open corpora fresh via `scripts/fetch_open_data.py` (`5684.33s` / `94.74 min` total runtime). `31/31` pipeline JSONs (`exp01`–`exp24a`, `phase6_preflight_audit.json`, `phase8_stratigraphy_audit.json`) matched committed outputs (`<= 1e-9` float tolerance; `phase2_baseline_verification.json` and `phase10_preflight_audit.json` are historical preflight logs outside `--full`), after fixing a `PYTHONHASHSEED` `set[str]` sorting bug caught in `exp17` (`L419`) and adding `corpus_clean.run_unit_tests()` for staged `--smoke` (`15.17s`, `exit 0`). Full digests and step timings are logged in [`REPRODUCIBILITY.md`](REPRODUCIBILITY.md).

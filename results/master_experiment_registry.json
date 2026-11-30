@@ -342,10 +342,10 @@
       "authoritative_verdict": "Mixed",
       "key_post_carbon_metrics": {
         "l1_right_wrapper_obs": 0.9263,
-        "l1_right_wrapper_ctrl": 0.8274,
-        "l1_right_wrapper_q": 0.0015
+        "l1_right_wrapper_ctrl": 0.8266,
+        "l1_right_wrapper_q": 0.001
       },
-      "carbon_audit_notes": "Carbon PASS (08b). Exp 17A pooled positional projection Falsified/Null (q>=0.4258); Exp 17B L=1 non-framing BNGL monograms take right wrappers (92.6% vs 82.7%, q=0.0015)."
+      "carbon_audit_notes": "Carbon PASS (08b; v1.0.2 PYTHONHASHSEED sorting fix at L419). Exp 17A pooled positional projection Falsified/Null (q>=0.4258); Exp 17B L=1 non-framing BNGL monograms take right wrappers (92.6% vs 82.7%, Raw_ICIT q=0.0010, HYB q=0.0015)."
     },
     {
       "exp_id": "Exp 18",

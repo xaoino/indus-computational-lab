@@ -13,8 +13,9 @@ This release adheres to strict copyright, open-science, and provenance hygiene:
 
 | Upstream Asset | Local Target Path (When Staged) | Upstream Source / Identifier | License / Attribution |
 | :--- | :--- | :--- | :--- |
-| **ICIT (`lipi`) Corpus CSV** | `external_corpora/raw_corpora/icit_lipi/inscriptions.csv` | Interactive Corpus of Indus Texts (Wells & Fuls; community mirror `anshumanpandey/lipi`) | Upstream mirror terms; cross-verified against independent `Raw_M77` & primary excavation plates (`Laursen 2010`, `Gadd 1932`) |
-| **M77 Corpus CSV** | `external_corpora/raw_corpora/m77/m77_indusscript_real_corpus.csv` | Mahadevan (1977) digitization (`joyboseroy/indus_decipher`) | Upstream repository terms; cite Mahadevan (1977) |
+| **ICIT (`lipi`) Corpus CSV** | `external_corpora/raw_corpora/icit_lipi/inscriptions.csv` | Interactive Corpus of Indus Texts (Wells & Fuls; **unofficial community mirror** `yajnadevam/lipi`, commit `fc8813a`, `src/assets/data/inscriptions.csv`) | Unofficial community mirror (intermixes metadata with community annotations, NOT an authenticated Wells & Fuls ICIT release); cross-verified against independent `Raw_M77` & primary excavation plates (`Laursen 2010`, `Gadd 1932`) |
+| **M77 Corpus CSV** | `external_corpora/raw_corpora/m77/m77_indusscript_real_corpus.csv` | Mahadevan (1977) digitization (`joyboseroy/indus_decipher`, commit `cd600349`) | Upstream repository terms; cite Mahadevan (1977) |
+| **Mayig Indus Corpus & Sign Features** | `external_corpora/indus-valley-script-corpus/` | `mayig/indus-valley-script-corpus` (`main`, `features/P*.json` & `corpus/`) | Open GitHub repository (`mayig/indus-valley-script-corpus`) |
 | **IM-417-150 Glyph PNGs** | `external_corpora/m77_pngs/1.png..417.png` | Kaggle `storesource/im-417-150` (derived from Mahadevan 1977, pp. 32–34) | `Apache 2.0` |
 | **Short Comparanda (`SA:`, `TA:`, `FI:`)** | `external_corpora/indus-valley-script/data_open/comparanda_short/` | `thewisecrab/indus-valley-script` (`main`) | `MIT` / `CC-BY-4.0` / open Wikipedia title lists |
 | **Linear B Dataset** | `external_corpora/bronze_age_comparanda/linear_b/` | `InsiderPhD/Linear-B-Dataset` (`master`) | Open GitHub dataset |

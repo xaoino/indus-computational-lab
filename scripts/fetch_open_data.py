@@ -26,8 +26,19 @@ SOURCES = [
         "url": "https://github.com/thewisecrab/indus-valley-script/archive/refs/heads/main.zip",
         "dest": "external_corpora/indus_valley_script_main.zip",
         "extract_dir": "external_corpora/indus-valley-script",
+        "strip_top_dir": True,
         "license": "MIT / CC-BY-4.0 (code/text); open comparanda_short",
         "notes": "Provides data_open/comparanda_short/ (SA:, TA:, FI: short Wikipedia titles) and benchmark suite.",
+    },
+    {
+        "key": "mayig_indus_valley_script_corpus",
+        "group": "corpora",
+        "url": "https://github.com/mayig/indus-valley-script-corpus/archive/refs/heads/main.zip",
+        "dest": "external_corpora/mayig_indus_valley_script_corpus_main.zip",
+        "extract_dir": "external_corpora/indus-valley-script-corpus",
+        "strip_top_dir": True,
+        "license": "Open GitHub repository (mayig/indus-valley-script-corpus)",
+        "notes": "Provides features/P*.json and corpus/ expected by build_hybrid_signlist.py and exp02_allograph_clustering.py.",
     },
     {
         "key": "linear_b_dataset",
@@ -35,6 +46,7 @@ SOURCES = [
         "url": "https://github.com/InsiderPhD/Linear-B-Dataset/archive/refs/heads/master.zip",
         "dest": "external_corpora/bronze_age_comparanda/linear_b_master.zip",
         "extract_dir": "external_corpora/bronze_age_comparanda/linear_b",
+        "strip_top_dir": False,
         "license": "Open GitHub dataset (InsiderPhD/Linear-B-Dataset)",
         "notes": "Mycenaean Linear B corpus parsed into LB_SYLL: and LB_FULL:.",
     },
@@ -57,20 +69,18 @@ SOURCES = [
     {
         "key": "icit_lipi_repo",
         "group": "corpora",
-        "url": "https://github.com/anshumanpandey/lipi/archive/refs/heads/main.zip",
-        "dest": "external_corpora/raw_corpora/lipi_main.zip",
-        "extract_dir": "external_corpora/raw_corpora/icit_lipi",
-        "license": "Upstream ICIT / lipi repository license (see DATA_AND_LICENSING.md)",
-        "notes": "Interactive Corpus of Indus Texts (ICIT) CSV mirror (inscriptions.csv). Alternatively mirror from upstream ICIT.",
+        "url": "https://raw.githubusercontent.com/yajnadevam/lipi/fc8813a52e183d19c441631dc26c33a4dccbea39/src/assets/data/inscriptions.csv",
+        "dest": "external_corpora/raw_corpora/icit_lipi/inscriptions.csv",
+        "license": "Unofficial community mirror (yajnadevam/lipi; see DATA_AND_LICENSING.md)",
+        "notes": "Commit-pinned CSV (fc8813a52e183d19c441631dc26c33a4dccbea39) from yajnadevam/lipi unofficial community mirror of ICIT (intermixes metadata with community annotations; NOT an authenticated Wells & Fuls ICIT release).",
     },
     {
         "key": "m77_corpus_repo",
         "group": "corpora",
-        "url": "https://github.com/joyboseroy/indus_decipher/archive/refs/heads/main.zip",
-        "dest": "external_corpora/raw_corpora/indus_decipher_main.zip",
-        "extract_dir": "external_corpora/raw_corpora/m77",
-        "license": "Upstream repository license (Mahadevan 1977 corpus digitization)",
-        "notes": "Contains m77_indusscript_real_corpus.csv.",
+        "url": "https://raw.githubusercontent.com/joyboseroy/indus_decipher/cd600349f6d3193a241c3eb87ff80a2a65377efc/data/m77_indusscript_real_corpus.csv",
+        "dest": "external_corpora/raw_corpora/m77/m77_indusscript_real_corpus.csv",
+        "license": "Upstream repository license (joyboseroy/indus_decipher; Mahadevan 1977 corpus digitization)",
+        "notes": "Commit-pinned raw CSV (cd600349f6d3193a241c3eb87ff80a2a65377efc) containing m77_indusscript_real_corpus.csv.",
     },
     # Primary Open-Access Archaeological & Epigraphic PDFs
     {
@@ -214,10 +224,26 @@ def download_source(src: dict, dry_run: bool = False) -> bool:
             print(f"  WARN: {src['key']} did not start with %PDF- magic bytes.", file=sys.stderr)
             return False
         if src["dest"].endswith(".zip") and src.get("extract_dir"):
-            ext_dir = ROOT / src["extract_dir"]
+            ext_dir = (ROOT / src["extract_dir"]).resolve()
             ext_dir.mkdir(parents=True, exist_ok=True)
+            strip_top = bool(src.get("strip_top_dir", False))
             with zipfile.ZipFile(dest, "r") as zf:
-                zf.extractall(ext_dir)
+                if not strip_top:
+                    zf.extractall(ext_dir)
+                else:
+                    for info in zf.infolist():
+                        if info.is_dir():
+                            continue
+                        parts = pathlib.PurePosixPath(info.filename).parts
+                        rel_parts = parts[1:] if len(parts) > 1 else parts
+                        if not rel_parts:
+                            continue
+                        target = (ext_dir.joinpath(*rel_parts)).resolve()
+                        if not target.is_relative_to(ext_dir):
+                            raise OSError(f"Unsafe zip entry path: {info.filename}")
+                        target.parent.mkdir(parents=True, exist_ok=True)
+                        with zf.open(info, "r") as src_f, target.open("wb") as dst_f:
+                            dst_f.write(src_f.read())
         print(f"  OK ({len(data):,} bytes, sha256={sha256_file(dest)[:12]}...)")
         return True
     except (urllib.error.URLError, zipfile.BadZipFile, OSError) as exc:

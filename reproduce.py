@@ -5,6 +5,7 @@ import argparse
 import json
 import math
 import pathlib
+import shutil
 import subprocess
 import sys
 import time
@@ -37,11 +38,15 @@ def scan_all_jsons() -> int:
     return len(jsons)
 
 
-def run_cmd(cmd: list[str], label: str) -> None:
-    print(f"\n=== {label} ===")
+def run_cmd(cmd: list[str], label: str) -> float:
+    print(f"\n=== {label} ===", flush=True)
+    t0 = time.perf_counter()
     res = subprocess.run(cmd, cwd=str(ROOT))
+    dt = time.perf_counter() - t0
     if res.returncode != 0:
-        raise SystemExit(f"FAILED ({res.returncode}): {' '.join(cmd)}")
+        raise SystemExit(f"FAILED ({res.returncode}) after {dt:.2f}s: {' '.join(cmd)}")
+    print(f"[STEP TIMING] {label}: {dt:.2f}s", flush=True)
+    return dt
 
 
 def mode_smoke() -> int:
@@ -118,7 +123,15 @@ def mode_full(dry_run: bool = False) -> int:
     raw_req = [
         ROOT / "external_corpora" / "raw_corpora" / "icit_lipi" / "inscriptions.csv",
         ROOT / "external_corpora" / "raw_corpora" / "m77" / "m77_indusscript_real_corpus.csv",
+        ROOT / "external_corpora" / "bronze_age_comparanda" / "cdli_ur3" / "cdli_cat.csv",
         ROOT / "external_corpora" / "bronze_age_comparanda" / "cdli_ur3" / "cdliatf_unblocked.atf",
+        ROOT / "external_corpora" / "bronze_age_comparanda" / "linear_b" / "Linear-B-Dataset-master" / "tablet-sets" / "tablets.csv",
+        ROOT / "external_corpora" / "indus-valley-script-corpus" / "features",
+        ROOT / "external_corpora" / "indus-valley-script-corpus" / "corpus",
+        ROOT / "external_corpora" / "indus-valley-script" / "data_open" / "comparanda_short",
+        ROOT / "external_corpora" / "indus-valley-script" / "outputs" / "anchors" / "m77_unicorn_vs_other_animals_fisher.csv",
+        ROOT / "external_corpora" / "indus-valley-script" / "positive_control" / "data_open",
+        ROOT / "external_corpora" / "m77_pngs" / "1.png",
     ]
     if dry_run:
         print("=== FULL REPRODUCTION PIPELINE (DRY RUN, n=2,000 fixed-seed) ===")
@@ -130,14 +143,33 @@ def mode_full(dry_run: bool = False) -> int:
         print("Missing staged raw inputs required for --full rerun:", file=sys.stderr)
         for m in missing:
             print(f"  - {m}", file=sys.stderr)
-        print("Run `python scripts/fetch_open_data.py` first (or use `--smoke` / `--tables`).", file=sys.stderr)
+        print("Run `python scripts/fetch_open_data.py` first (and stage m77_pngs/ for exp09/exp23), or use `--smoke` / `--tables`.", file=sys.stderr)
         return 1
+
+    (ROOT / "reports").mkdir(parents=True, exist_ok=True)
+    (ROOT / "reports" / "visuals").mkdir(parents=True, exist_ok=True)
+    (ROOT / "results" / "json").mkdir(parents=True, exist_ok=True)
+
+    t_all = time.perf_counter()
+    synced = False
     for sp, desc in pipeline:
+        if not synced and sp in ("scripts/generate_manuscript_tables.py", "scripts/audit_manuscript_numbers.py"):
+            reports_dir = ROOT / "reports"
+            results_json_dir = ROOT / "results" / "json"
+            copied: list[str] = []
+            for jp in sorted(reports_dir.glob("*.json")):
+                if jp.name.startswith("exp") or jp.name in {"phase6_preflight_audit.json", "phase8_stratigraphy_audit.json"}:
+                    shutil.copy2(jp, results_json_dir / jp.name)
+                    copied.append(jp.name)
+            print(f"\n[SYNC JSON] Copied {len(copied)} freshly computed JSONs from reports/ to results/json/.", flush=True)
+            synced = True
         if sp.endswith("exp21_autonomous_bridge_anatomy.py"):
             for cyc in ("1", "2", "3"):
                 run_cmd([sys.executable, str(ROOT / sp), "--cycle", cyc], f"{desc} (Cycle {cyc})")
         else:
             run_cmd([sys.executable, str(ROOT / sp)], desc)
+    total_dt = time.perf_counter() - t_all
+    print(f"\n[FULL PIPELINE COMPLETE] Total elapsed runtime: {total_dt:.2f}s ({total_dt / 60.0:.2f} min).", flush=True)
     return 0
 
 
