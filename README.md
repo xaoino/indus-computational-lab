@@ -1,4 +1,4 @@
-# Indus Computational Lab — Open-Science Release (v1.0.1)
+# Indus Computational Lab — Open-Science Release (v1.0.2)
 
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24650854-blue.svg)](https://doi.org/10.5281/zenodo.24650854)
 
